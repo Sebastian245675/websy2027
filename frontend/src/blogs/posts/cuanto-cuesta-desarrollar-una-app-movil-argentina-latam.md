@@ -107,6 +107,27 @@ Los precios entre desarrolladores varían mucho porque cada uno incluye cosas di
 
 Si una cotización es mucho más barata que las demás, revisa cuál de estos puntos deja afuera. Tienes más criterios en [cómo elegir una empresa de desarrollo de software](/blog/como-elegir-empresa-de-desarrollo-de-software-sin-ser-estafado).
 
+## Ejemplo de presupuesto de una app, desglosado
+
+Así se ve, partida por partida, el presupuesto orientativo de una app de turnos o pedidos para Android e iOS, con usuarios, panel de administración y notificaciones. Es un ejemplo para que veas dónde va el dinero; el precio real depende de las funciones de tu app.
+
+| Partida | Qué incluye | Precio orientativo (USD) |
+| --- | --- | --- |
+| Diseño de la app | Pantallas en Figma, flujo de uso y prototipo navegable, aprobado antes de programar | 500 |
+| App para Android e iOS | Una sola base de código multiplataforma: registro, reservas o pedidos, perfil y notificaciones | 1.600 |
+| Servidor y base de datos | Usuarios, reservas, pedidos y avisos; la parte que no se ve | 900 |
+| Panel de administración web | Para gestionar turnos, pedidos, contenido y usuarios sin depender del desarrollador | 600 |
+| Pruebas y publicación | Pruebas en teléfonos reales, ficha en las tiendas y revisión de Google y Apple | 400 |
+| **Total del desarrollo** | | **4.000** |
+
+**Costos que van aparte del presupuesto de desarrollo:**
+
+- Cuenta de desarrollador de Apple: USD 99 por año. La de Google: USD 25, por única vez.
+- Servidor: desde unos USD 20 a 60 por mes para una app que empieza, según el uso.
+- Mantenimiento: actualizaciones de Android e iOS, correcciones y mejoras. Lo vemos en [cuánto cuesta mantener una app](/blog/cuanto-cuesta-mantener-una-aplicacion-movil-servidores-y-licencias).
+
+Con este desglose puedes comparar cotizaciones partida por partida: si una no incluye el panel o el servidor, no es más barata, es más incompleta. Para un rango según tu caso, usa la [calculadora](#calculadora).
+
 ## Cuánto tarda desarrollar una app
 
 Una app sencilla suele estar lista en 4 a 6 semanas; una con pagos y operación en tiempo real, en 3 a 4 meses. A eso hay que sumar la revisión de las tiendas: Google suele aprobar en pocos días y Apple puede pedir cambios antes de publicar. Te contamos el proceso en [cómo publicar una app en Google Play y App Store](/blog/publicar-app-app-store-google-play-guia-paso-a-paso).

@@ -22,7 +22,7 @@ export const mobileDevelopmentPosts = [
     seoKeywords: 'cuanto cuesta crear una app, precio desarrollo app movil argentina, costo app ios android, presupuesto aplicacion movil',
     category: 'Apps Móviles',
     date: '2026-06-20',
-    updated: '2026-11-14',
+    updated: '2026-11-29',
     image: null,
     author: 'Agustín Dávila',
     relatedPosts: [201, 203, 205]
