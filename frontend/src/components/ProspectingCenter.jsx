@@ -31,6 +31,8 @@ const CAMPAIGNS = {
   prueba: 'Prueba',
 };
 const campaignLabel = (c) => CAMPAIGNS[c] || c || '—';
+// Prueba A/B del primer WhatsApp (extra.variante, la informa el servidor de campaña)
+const VARIANTS = { A: 'Versión A · con precio', B: 'Versión B · boceto gratis' };
 
 // Orden del embudo: cuántos llegaron al menos a cada etapa
 const REACHED = {
@@ -380,10 +382,13 @@ const Overview = ({ scoped, data, canal, onOpen, onView }) => {
   const queued = scoped.filter((p) => p.estado === 'programado');
   const nextDay = [...queued].sort((a, b) => String(a.programadoPara).localeCompare(String(b.programadoPara)))[0]?.programadoPara;
   const attention = scoped.filter((p) => NEEDS_ATTENTION.includes(p.estado) || p.estado === 'reunion').sort((a, b) => toDate(b.ultimoAt) - toDate(a.ultimoAt));
-  const byCampaign = [...new Set(scoped.map((p) => p.campana))].map((c) => {
-    const it = scoped.filter((p) => p.campana === c);
-    const n = (k) => it.filter((p) => REACHED[k].includes(p.estado)).length;
-    return { c, canales: [...new Set(it.map((p) => p.canal))], total: it.length, enviados: n('enviado'), resp: n('respondio'), int: n('interesado'), reu: n('reunion'), cola: it.filter((p) => p.estado === 'programado').length };
+  // Una fila por campaña y, si hay prueba A/B del primer mensaje, una por versión
+  const rowKey = (p) => `${p.campana}|${p.extra?.variante || ''}`;
+  const byCampaign = [...new Set(scoped.map(rowKey))].sort().map((k) => {
+    const [c, v] = k.split('|');
+    const it = scoped.filter((p) => rowKey(p) === k);
+    const n = (st) => it.filter((p) => REACHED[st].includes(p.estado)).length;
+    return { k, c, v, canales: [...new Set(it.map((p) => p.canal))], total: it.length, enviados: n('enviado'), resp: n('respondio'), int: n('interesado'), reu: n('reunion'), cola: it.filter((p) => p.estado === 'programado').length };
   });
 
   return (
@@ -406,7 +411,7 @@ const Overview = ({ scoped, data, canal, onOpen, onView }) => {
         <Card
           className="xl:col-span-2"
           title="Campañas"
-          sub="WhatsApp: 10 por día · correo: 8 por día · lunes a viernes de 9 a 16 h de Colombia"
+          sub="WhatsApp: 10 por día · correo: 8 por día · lunes a viernes de 9 a 16 h de Colombia. La respuesta cuenta solo personas, no respuestas automáticas."
         >
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
@@ -415,8 +420,11 @@ const Overview = ({ scoped, data, canal, onOpen, onView }) => {
               </thead>
               <tbody className="divide-y divide-slate-100">
                 {byCampaign.map((r) => (
-                  <tr key={r.c}>
-                    <td className="px-5 py-3"><span className="flex items-center gap-2 font-semibold text-[#182A2C]">{r.canales.map((c) => <ChannelIcon key={c} canal={c} />)} {campaignLabel(r.c)}</span></td>
+                  <tr key={r.k}>
+                    <td className="px-5 py-3">
+                      <span className="flex items-center gap-2 font-semibold text-[#182A2C]">{r.canales.map((c) => <ChannelIcon key={c} canal={c} />)} {campaignLabel(r.c)}</span>
+                      {r.v && <span className={`ml-6 mt-1 inline-block rounded-full px-2 py-0.5 text-[10px] font-bold ${r.v === 'B' ? 'bg-[#d9fb06] text-[#182A2C]' : 'bg-slate-100 text-slate-600'}`}>{VARIANTS[r.v] || `Versión ${r.v}`}</span>}
+                    </td>
                     <td className="px-3 py-3 text-right tabular-nums">{r.enviados}</td>
                     <td className="px-3 py-3 text-right tabular-nums">{pct(r.resp, r.enviados)}</td>
                     <td className="px-3 py-3 text-right tabular-nums">{r.int}</td>
