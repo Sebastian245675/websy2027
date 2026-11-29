@@ -22,7 +22,7 @@ En esta guía verás las secciones imprescindibles, cómo integrar turnos online
 | Sedes y horarios | Dirección, mapa, cómo llegar, estacionamiento |
 | Preguntas frecuentes | Preparación para estudios, documentación, cancelaciones |
 
-Un ejemplo real: la web de la [psicóloga Estefany Lozano](/casos-de-exito/pagina-web-psicologa-online-estefany-lozano), que atiende online, deja claro desde el inicio que la atención es en español y a distancia, y lleva al agendamiento por WhatsApp, que funciona igual desde cualquier país.
+Un ejemplo: si también atiendes online, la web tiene que dejarlo claro desde el inicio y llevar al agendamiento por WhatsApp, que funciona igual desde cualquier lugar.
 
 ## Turnos online
 
@@ -52,7 +52,7 @@ Ver [ley de protección de datos personales](/blog/como-proteger-datos-clientes-
 - Datos estructurados de tipo MedicalClinic o Physician.
 - Contenido que responda dudas de pacientes, sin reemplazar la consulta.
 
-Ver los [ejemplos de páginas web para psicólogos](/casos-de-exito/paginas-web-para-psicologos) y [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
+Ver la guía de [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
 
 ## Cuánto cuesta
 

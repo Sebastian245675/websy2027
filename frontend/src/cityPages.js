@@ -97,7 +97,7 @@ export const cityPages = [
     sectorsTitle: 'Diseño web para los sectores que más compiten en Bogotá',
     sectors: [
       { title: 'Firmas de abogados', text: 'En penal la consulta es urgente y se decide en minutos. La web de LM & Asociados pone el WhatsApp a un toque y separa cada servicio en su propia página.', to: '/casos-de-exito/paginas-web-para-abogados' },
-      { title: 'Psicología y salud', text: 'Pedir una cita cuesta: el primer contacto tiene que ser simple y privado, con la modalidad presencial o virtual explicada y el WhatsApp a un toque.', to: '/casos-de-exito/paginas-web-para-psicologos' },
+      { title: 'Psicología y salud', text: 'Pedir una cita cuesta: el primer contacto tiene que ser simple y privado, con la modalidad presencial o virtual explicada y el WhatsApp a un toque.', to: '/blog/pagina-web-para-medicos-clinicas-consultorios-turnos-online' },
       { title: 'Empresas B2B e industria', text: 'Una página por línea de producto o servicio y la cotización a un toque, para competir por búsquedas de compradores de empresas.', to: '/casos-de-exito/paginas-web-para-empresas' },
       { title: 'Tiendas virtuales', text: 'Catálogo, carrito y pagos con PSE, tarjeta o Nequi según la pasarela, con un panel para cargar productos.', to: '/casos-de-exito/ejemplos-de-tiendas-online' },
     ],
@@ -156,7 +156,7 @@ export const cityPages = [
     sectorsTitle: 'Páginas web para los negocios de Cali',
     sectors: [
       { title: 'Abogados y despachos', text: 'Como en la web de LM & Asociados en Bogotá: un mensaje que le habla a quien tiene el problema, cada servicio en su propia sección y la consulta por WhatsApp a un toque.', to: '/casos-de-exito/paginas-web-para-abogados' },
-      { title: 'Salud y estética', text: 'Cali recibe pacientes de otras ciudades y del exterior. La web tiene que explicar cada procedimiento por separado, mostrar al profesional y agendar la valoración por WhatsApp.', to: '/casos-de-exito/paginas-web-para-psicologos' },
+      { title: 'Salud y estética', text: 'Cali recibe pacientes de otras ciudades y del exterior. La web tiene que explicar cada procedimiento por separado, mostrar al profesional y agendar la valoración por WhatsApp.', to: '/blog/pagina-web-para-medicos-clinicas-consultorios-turnos-online' },
       { title: 'Industria y servicios', text: 'Para empresas de Cali, Yumbo o Palmira que venden a otras empresas: una página por servicio y la cotización a un toque, como hicimos con ABO Colombia.', to: '/casos-de-exito/paginas-web-para-empresas' },
       { title: 'Comercio y tiendas virtuales', text: 'Catálogo con buscador, carrito y pagos con PSE, tarjeta o Nequi según la pasarela, con un panel para cargar productos.', to: '/casos-de-exito/ejemplos-de-tiendas-online' },
     ],
@@ -273,7 +273,7 @@ export const cityPages = [
     sectorsTitle: 'Páginas web para los negocios de Medellín',
     sectors: [
       { title: 'Moda, confección y comercio', text: 'Tienda virtual con catálogo por talla y color, pagos con PSE, tarjeta o Nequi según la pasarela, y venta al por mayor con cotización por WhatsApp.', to: '/casos-de-exito/ejemplos-de-tiendas-online' },
-      { title: 'Salud y estética', text: 'Medellín recibe pacientes de otras ciudades y del exterior: una página por procedimiento, quién es el profesional y la valoración agendada por WhatsApp.', to: '/casos-de-exito/paginas-web-para-psicologos' },
+      { title: 'Salud y estética', text: 'Medellín recibe pacientes de otras ciudades y del exterior: una página por procedimiento, quién es el profesional y la valoración agendada por WhatsApp.', to: '/blog/pagina-web-para-medicos-clinicas-consultorios-turnos-online' },
       { title: 'Empresas B2B e industria', text: 'Una página por línea de producto o servicio y la cotización a un toque, como hicimos con ABO Colombia, fábrica de forros industriales.', to: '/casos-de-exito/paginas-web-para-empresas' },
       { title: 'Turismo y hospedaje', text: 'Reservas directas por WhatsApp o formulario, fotos de cada habitación y ubicación clara, para depender menos de las plataformas con comisión.', to: '/blog/pagina-web-para-hoteles-posadas-alojamientos-reservas-online' },
     ],

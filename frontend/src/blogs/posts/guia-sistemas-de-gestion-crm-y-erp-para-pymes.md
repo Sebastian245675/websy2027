@@ -62,7 +62,7 @@ Cada plataforma actualiza sus planes y precios; revisa sus páginas antes de dec
 ## Cuánto cuesta un sistema de gestión
 
 - **Sistemas estándar**: abonos mensuales, muchas veces por usuario, más la implementación y la capacitación.
-- **Sistemas a medida**: en Websy, un sistema de gestión para pymes va de USD 4.000 a 8.000 según los módulos, más hosting y mantenimiento. Por ejemplo, desarrollamos [un sistema ganadero completo en 2 meses](/casos-de-exito/software-gestion-ganadera-tambo-koziura) y [un sistema para farmacias](/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk) con punto de venta y alertas de stock.
+- **Sistemas a medida**: en Websy, un sistema de gestión para pymes va de USD 4.000 a 8.000 según los módulos, más hosting y mantenimiento. Por ejemplo, desarrollamos [un sistema ganadero completo en 2 meses](/casos-de-exito/software-gestion-ganadera-tambo-koziura) y [un sistema para una cadena de 4 sucursales en México](/casos-de-exito/sistema-gestion-sucursales-tienda-online-bicicleteria-mexico) conectado a su tienda online.
 
 Para comparar, suma el costo total a tres años: abono por usuario por la cantidad de usuarios por 36 meses, contra el desarrollo más el mantenimiento.
 

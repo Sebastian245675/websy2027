@@ -57,7 +57,7 @@ Antes de definir cómo se firma y conserva la historia clínica, consulta la nor
 | 4. Facturación | Convenios, autorizaciones y liquidaciones |
 | 5. Reportes e integraciones | Tableros, laboratorio, portal del paciente |
 
-Empezar por la agenda da resultados rápidos (menos ausencias, menos llamadas) mientras se desarrolla el resto. Un ejemplo de sistema a medida en el área de salud es [FarmaDesk](/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk), un sistema de gestión para farmacias.
+Empezar por la agenda da resultados rápidos (menos ausencias, menos llamadas) mientras se desarrolla el resto. Puedes ver cómo resolvimos sistemas a medida en otros rubros en los [ejemplos de sistemas de gestión](/casos-de-exito/ejemplos-de-sistemas-de-gestion-a-medida).
 
 ## Cuánto cuesta
 

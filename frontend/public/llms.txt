@@ -45,7 +45,6 @@
 ## Ejemplos por rubro
 
 - [Páginas web para abogados: ejemplos reales y qué tiene que tener la tuya](https://www.websysrl.com/casos-de-exito/paginas-web-para-abogados)
-- [Páginas web para psicólogos: un caso real y qué tiene que tener la tuya](https://www.websysrl.com/casos-de-exito/paginas-web-para-psicologos)
 - [Ejemplos de tiendas online hechas a medida](https://www.websysrl.com/casos-de-exito/ejemplos-de-tiendas-online)
 - [Ejemplos de sistemas de gestión a medida para pymes](https://www.websysrl.com/casos-de-exito/ejemplos-de-sistemas-de-gestion-a-medida)
 - [Páginas web para empresas e industria: ejemplos reales](https://www.websysrl.com/casos-de-exito/paginas-web-para-empresas)
@@ -55,7 +54,6 @@
 
 - [Página web para abogados penalistas en Bogotá: LM & Asociados](https://www.websysrl.com/casos-de-exito/pagina-web-abogados-penalistas-bogota-lm-asociados): Sitio para una firma de derecho penal con sede en Bogotá y cobertura nacional.
 - [Página web para estudio jurídico en Salta: Ruarte & Ruarte](https://www.websysrl.com/casos-de-exito/pagina-web-estudio-juridico-salta-ruarte): Landing page para un estudio de abogados de Salta que trabaja derecho penal y derecho canábico.
-- [Página web para psicóloga online internacional: Estefany Lozano](https://www.websysrl.com/casos-de-exito/pagina-web-psicologa-online-estefany-lozano): Plataforma para atención psicoterapéutica por videollamada dirigida a hispanohablantes de cualquier país.
 - [Tienda online para perfumería y regalería: VISFUM](https://www.websysrl.com/casos-de-exito/tienda-online-perfumeria-visfum): Tienda online de perfumería, regalería y productos para el hogar, hecha a medida.
 - [Tienda online con panel de administración: Regala Algo](https://www.websysrl.com/casos-de-exito/tienda-online-regalos-panel-admin-regala-algo): Tienda online de regalería y electrodomésticos con un panel administrativo propio para gestionar inventario, pedidos y análisis de ventas.
 - [E-commerce B2B de materiales eléctricos en Odoo: Covenant](https://www.websysrl.com/casos-de-exito/ecommerce-materiales-electricos-odoo-covenant): E-commerce de materiales eléctricos e iluminación profesional construido sobre Odoo.
@@ -63,7 +61,6 @@
 - [Tienda online para veterinaria y productos para mascotas: Animal Path](https://www.websysrl.com/casos-de-exito/tienda-online-veterinaria-animal-path): Sitio web de una clínica veterinaria con tienda online de productos para mascotas: collares, correas, pretales y ropa.
 - [Sistema de gestión para 4 sucursales con tienda online: bicicletería en México](https://www.websysrl.com/casos-de-exito/sistema-gestion-sucursales-tienda-online-bicicleteria-mexico): Sistema de gestión para una cadena de bicicletas con 4 sucursales en México, más una tienda online conectada al mismo sistema.
 - [Software de gestión ganadera a medida: Koziura](https://www.websysrl.com/casos-de-exito/software-gestion-ganadera-tambo-koziura): Sistema de gestión hecho a medida para una granja, con módulos de partos, registro de leche, control de movimientos, proveedores y otras funciones para administrar una operación ganadera completa.
-- [Sistema para farmacias con punto de venta e inventario: FarmaDesk](https://www.websysrl.com/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk): Sistema web para farmacias con punto de venta, control de inventario de medicamentos, alertas cuando un producto baja de su stock mínimo y reportes diarios.
 - [Página web para empresa de seguridad contra incendios: Jujuy MultiServicios](https://www.websysrl.com/casos-de-exito/pagina-web-seguridad-contra-incendios-jujuy-multiservicios): Sitio corporativo para una empresa de ingeniería y seguridad contra incendios que opera en Jujuy y el NOA. Presenta auditoría, ingeniería, montaje, mantenimiento NFPA y capacitación; organiza las soluciones por sector y recibe consultas por WhatsApp y formulario.
 - [Página web para empresa de logística minera: M Logística y Distribución](https://www.websysrl.com/casos-de-exito/pagina-web-empresa-logistica-litio-m-logistica): Sitio web corporativo para una empresa de Salta especializada en el transporte premium de litio, hidróxido y carbonato para exportación.
 - [Página web para fábrica de protección industrial: ABO Colombia](https://www.websysrl.com/casos-de-exito/pagina-web-fabrica-forros-industriales-abo-colombia): Sitio web para una empresa colombiana que fabrica forros y protección industrial y comercial.

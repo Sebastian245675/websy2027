@@ -12,7 +12,6 @@ const RUBRO_LINKS = {
   Perfumería: `${HUB}ejemplos-de-tiendas-online`,
   'Seguridad industrial': `${HUB}paginas-web-para-empresas`,
   Veterinaria: `${HUB}ejemplos-de-tiendas-online`,
-  'Salud mental': `${HUB}paginas-web-para-psicologos`,
   Farmacias: `${HUB}ejemplos-de-sistemas-de-gestion-a-medida`,
   Mueblería: `${HUB}ejemplos-de-tiendas-online`,
 };

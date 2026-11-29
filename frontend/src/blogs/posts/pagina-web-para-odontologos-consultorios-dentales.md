@@ -20,7 +20,7 @@ La web tiene que servir a los tres: contacto inmediato para el primero, resultad
 
 ### El profesional al frente
 
-Nombre, foto, formación, especialidades y años de experiencia. En salud, el paciente elige a la persona. Declarar esa información en datos estructurados ayuda a que Google y los asistentes de IA sepan quién es el profesional; lo hicimos así en la web de la [psicóloga Estefany Lozano](/casos-de-exito/pagina-web-psicologa-online-estefany-lozano), y el principio es el mismo.
+Nombre, foto, formación, especialidades y años de experiencia. En salud, el paciente elige a la persona. Declarar esa información en datos estructurados ayuda a que Google y los asistentes de IA sepan quién es el profesional.
 
 ### Fotos reales, con consentimiento
 
@@ -54,13 +54,9 @@ Los datos de un paciente son datos sensibles. El formulario de la web tiene que 
 
 En pesos, una web parte de unos COP 3.000.000 o MXN 15.000. El precio final depende de cuántos tratamientos y sedes hay, y queda por escrito antes de empezar.
 
-## Lo que ya hicimos en salud
+## Más guías de salud
 
-Todavía no tenemos un consultorio dental en el portafolio. Sí hicimos una web de salud con el mismo desafío: que el primer contacto sea simple y privado.
-
-- **[Psicóloga Estefany Lozano](/casos-de-exito/pagina-web-psicologa-online-estefany-lozano)**, terapia online para hispanohablantes de cualquier país, con agenda por WhatsApp.
-
-Puedes ver más en [páginas web para psicólogos](/casos-de-exito/paginas-web-para-psicologos) y en la guía de [página web para médicos y clínicas](/blog/pagina-web-para-medicos-clinicas-consultorios-turnos-online).
+Todavía no tenemos un consultorio dental en el portafolio. Puedes ver la guía de [página web para médicos y clínicas](/blog/pagina-web-para-medicos-clinicas-consultorios-turnos-online) y la de [sistema de turnos online](/blog/sistema-de-turnos-online-para-empresas-consultorios-clinicas).
 
 ## Errores comunes
 

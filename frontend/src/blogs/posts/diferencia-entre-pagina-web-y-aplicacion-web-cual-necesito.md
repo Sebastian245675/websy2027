@@ -24,7 +24,7 @@ En esta guía verás las diferencias con ejemplos, cómo saber cuál necesitas, 
 | "Quiero que mis clientes mayoristas vean su cuenta corriente" | Portal de clientes (aplicación web) |
 | "Quiero mostrar mis proyectos" | Página web con portafolio |
 
-Por ejemplo, la web del estudio [Ruarte & Ruarte](/casos-de-exito/pagina-web-estudio-juridico-salta-ruarte) es una página web; el sistema de [FarmaDesk](/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk), con punto de venta e inventario, es una aplicación web.
+Por ejemplo, la web del estudio [Ruarte & Ruarte](/casos-de-exito/pagina-web-estudio-juridico-salta-ruarte) es una página web; el [software ganadero de Koziura](/casos-de-exito/software-gestion-ganadera-tambo-koziura), con partos, producción de leche y proveedores, es una aplicación web.
 
 ## ¿Y una app móvil?
 

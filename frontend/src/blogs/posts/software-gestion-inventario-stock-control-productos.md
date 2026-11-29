@@ -35,7 +35,7 @@ En esta guía verás qué funciones debe tener un software de inventario, los ti
 - **Productos con vencimiento**: lotes y alertas de vencimiento son obligatorios.
 - **Mucho volumen**: lector de códigos, carga masiva y reportes de rotación.
 
-Un ejemplo real: para farmacias desarrollamos [FarmaDesk](/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk), un sistema con punto de venta, inventario de medicamentos, alertas de stock bajo y reportes diarios.
+Un ejemplo real: para una [cadena de bicicletas con 4 sucursales en México](/casos-de-exito/sistema-gestion-sucursales-tienda-online-bicicleteria-mexico) hicimos un solo sistema de gestión para las cuatro sucursales, conectado a la tienda online, así el stock es uno solo.
 
 ## Cómo implementarlo paso a paso
 

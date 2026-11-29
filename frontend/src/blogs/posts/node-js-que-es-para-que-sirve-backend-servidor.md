@@ -27,7 +27,7 @@ Node.js usa el motor V8 (el de Chrome) y un modelo de entrada y salida no bloque
 | Herramientas y automatizaciones | Scripts, tareas programadas, bots |
 | Renderizado de webs | Next.js usa Node.js para generar las páginas en el servidor |
 
-Por ejemplo, el sistema para farmacias [FarmaDesk](/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk) tiene su backend en Node.js con Express y PostgreSQL.
+Por ejemplo, la tienda de [Regala Algo](/casos-de-exito/tienda-online-regalos-panel-admin-regala-algo) tiene su backend en Node.js, con MongoDB y un panel propio para inventario y pedidos.
 
 ## Ventajas
 

@@ -212,28 +212,6 @@ export const portfolio = [
     year: "2026"
   },
   {
-    id: 'farmadesk',
-    title: "FarmaDesk Pharmacy System",
-    description: "Sistema web para farmacias con punto de venta, control de inventario de medicamentos, alertas por stock bajo y reportes diarios. Incluye backend en Node.js y Express y base de datos PostgreSQL.",
-    image: "/mv-portfolio/farmadesk.png",
-    url: "https://cozy-eclair-1d409d.netlify.app/",
-    category: "Sistema de gestión · Farmacias",
-    technologies: ["React", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
-    client: "FarmaDesk",
-    year: "2026"
-  },
-  {
-    id: 'psicologa-estefany-lozano',
-    title: "Psicóloga Estefany Lozano",
-    description: "Plataforma para atención psicoterapéutica en línea por videollamada, dirigida a pacientes hispanohablantes. Presenta las áreas terapéuticas y facilita el agendamiento por WhatsApp, con SEO internacional y datos estructurados.",
-    image: "/mv-portfolio/estefany-lozano.png",
-    url: "https://psicologaestefanylozano.com/",
-    category: "Terapia en línea · Internacional",
-    technologies: ["React", "Next.js", "Tailwind CSS", "SEO Internacional", "Schema.org"],
-    client: "Psicóloga Estefany Lozano",
-    year: "2026"
-  },
-  {
     id: 'lm-asociados-abogados-penalistas',
     title: "LM & Asociados Abogados Penalistas",
     description: "Sitio web para una firma penal con sede en Bogotá y cobertura nacional. Presenta servicios de defensa penal y consultas urgentes, con contacto por WhatsApp y SEO local respaldado por datos estructurados.",

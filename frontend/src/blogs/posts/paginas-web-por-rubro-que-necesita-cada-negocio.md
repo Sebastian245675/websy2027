@@ -40,10 +40,9 @@ Esta guía resume qué necesita la web de cada tipo de negocio y enlaza a la gu�
 
 ## Ejemplos reales por rubro
 
-En Websy hicimos webs para estudios jurídicos en Salta y Bogotá, una psicóloga que atiende online, una tienda para una veterinaria, una plataforma inmobiliaria, empresas industriales y de servicios. Puedes verlos agrupados por rubro:
+En Websy hicimos webs para estudios jurídicos en Salta y Bogotá, una tienda para una veterinaria, una plataforma inmobiliaria, empresas industriales y de servicios. Puedes verlos agrupados por rubro:
 
 - [Páginas web para abogados: ejemplos reales](/casos-de-exito/paginas-web-para-abogados)
-- [Páginas web para psicólogos: ejemplos reales](/casos-de-exito/paginas-web-para-psicologos)
 - [Ejemplos de tiendas online](/casos-de-exito/ejemplos-de-tiendas-online)
 - [Páginas web para inmobiliarias y arquitectos](/casos-de-exito/paginas-web-para-inmobiliarias)
 - [Páginas web para empresas e industria](/casos-de-exito/paginas-web-para-empresas)

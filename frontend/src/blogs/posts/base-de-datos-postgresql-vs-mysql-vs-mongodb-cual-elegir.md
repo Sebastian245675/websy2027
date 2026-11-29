@@ -35,7 +35,7 @@ En esta guía comparamos las tres en modelo de datos, consistencia, consultas, e
 | Registro de eventos o catálogos muy variables | MongoDB | Esquema flexible |
 | Asistente con IA sobre tus documentos | PostgreSQL con pgvector | Datos y vectores en la misma base |
 
-Ejemplos reales: [FarmaDesk](/casos-de-exito/sistema-farmacia-punto-de-venta-inventario-farmadesk) usa PostgreSQL para que cada venta y su descuento de stock se registren juntos; [Regala Algo](/casos-de-exito/tienda-online-regalos-panel-admin-regala-algo) usa MongoDB en su tienda.
+Ejemplos reales: [Covenant](/casos-de-exito/ecommerce-materiales-electricos-odoo-covenant) trabaja sobre Odoo, que guarda catálogo, stock y pedidos en PostgreSQL; [Regala Algo](/casos-de-exito/tienda-online-regalos-panel-admin-regala-algo) usa MongoDB en su tienda.
 
 ## Por qué la consistencia importa en un negocio
 

@@ -64,34 +64,6 @@ export const caseStudies = [
     ],
   },
 
-  // ---------------------------------------------------------------- Psicología y salud mental
-  {
-    slug: 'pagina-web-psicologa-online-estefany-lozano',
-    portfolioId: 'psicologa-estefany-lozano',
-    hub: 'psicologos',
-    service: 'seo-marketing',
-    h1: 'Página web para psicóloga online internacional: Estefany Lozano',
-    seoTitle: 'Web para psicóloga online con SEO internacional',
-    seoDescription: 'Web para terapia online en español para pacientes de cualquier país: SEO internacional declarado en Schema.org y agenda por WhatsApp.',
-    location: 'Atención online internacional',
-    type: 'Sitio web para terapia en línea',
-    summary: 'Plataforma para atención psicoterapéutica por videollamada dirigida a hispanohablantes de cualquier país. El sitio presenta las áreas terapéuticas, facilita agendar por WhatsApp y declara el idioma y los países de atención para el SEO internacional.',
-    challenge: 'Una psicóloga online no compite en una ciudad sino en todo el mundo hispanohablante, y muchos pacientes viven fuera de su país de origen y buscan terapia en su idioma. La web tiene que posicionar sin una dirección física y dejar claro desde el inicio que la atención es en español y a distancia.',
-    solution: [
-      'Mensaje principal emocional, centrado en lo que busca el paciente.',
-      'Áreas terapéuticas explicadas una por una.',
-      'Agendamiento por WhatsApp, que funciona igual desde cualquier país.',
-      'SEO internacional en lugar de SEO local.',
-    ],
-    decisions: [
-      { title: 'Idioma y países declarados en Schema.org', text: 'Como no hay dirección física que ancle la búsqueda, el sitio declara a la profesional (Person), el idioma de atención (Language) y los países que cubre (Country). Es la señal que reemplaza a la ficha de Google Maps.' },
-      { title: 'Contenido extenso en el HTML', text: 'La portada tiene unos 15.000 caracteres de texto servidos desde el servidor: suficiente contenido para que Google y los asistentes de IA entiendan a quién atiende y cómo.' },
-    ],
-    verified: { schema: ['Person', 'Language', 'Country', 'ContactPoint', 'WebSite'], sitemapUrls: 2, rendering: 'Servidor (Next.js)' },
-    faq: [
-      { q: '¿Cómo posiciona una psicóloga que atiende solo online?', a: 'Sin dirección física, la señal de ubicación se reemplaza por el idioma y los países de atención declarados en datos estructurados, más contenido que responda las búsquedas de pacientes que viven en el exterior.' },
-    ],
-  },
 
   // ---------------------------------------------------------------- Tiendas online
   {
@@ -286,32 +258,6 @@ export const caseStudies = [
     verified: null,
     faq: [
       { q: '¿Cuánto tarda un sistema de gestión a medida?', a: 'Depende de los módulos. Este sistema ganadero, con varios módulos especializados, se desarrolló en 2 meses.' },
-    ],
-  },
-  {
-    slug: 'sistema-farmacia-punto-de-venta-inventario-farmadesk',
-    portfolioId: 'farmadesk',
-    hub: 'sistemas-de-gestion',
-    service: 'sistemas-gestion',
-    h1: 'Sistema para farmacias con punto de venta e inventario: FarmaDesk',
-    seoTitle: 'Sistema para farmacia con punto de venta: FarmaDesk',
-    seoDescription: 'Sistema web para farmacias con punto de venta, inventario de medicamentos, alertas de stock bajo y reportes diarios.',
-    location: 'Proyecto propio',
-    type: 'Sistema de gestión',
-    summary: 'Sistema web para farmacias con punto de venta, control de inventario de medicamentos, alertas cuando un producto baja de su stock mínimo y reportes diarios. Frontend en React y backend en Node.js con Express y PostgreSQL.',
-    challenge: 'En una farmacia, quedarse sin un medicamento de rotación alta es perder la venta y, muchas veces, al cliente. El control de stock tiene que avisar antes de que el faltante pase, no cuando el cliente ya lo pidió.',
-    solution: [
-      'Punto de venta.',
-      'Inventario de medicamentos.',
-      'Alertas automáticas por stock bajo.',
-      'Reportes diarios.',
-    ],
-    decisions: [
-      { title: 'PostgreSQL para el inventario', text: 'Una base relacional asegura que una venta y su descuento de stock se registren juntos o no se registren, algo clave cuando varias cajas venden a la vez.' },
-    ],
-    verified: null,
-    faq: [
-      { q: '¿Se puede adaptar un sistema así a otro tipo de comercio?', a: 'Sí. Punto de venta, inventario con alertas y reportes son la base de cualquier comercio con stock; lo que cambia son los campos y reglas propias del rubro.' },
     ],
   },
 
@@ -559,23 +505,6 @@ export const rubroHubs = [
     posts: ['pagina-web-para-abogados-estudio-juridico-profesional', 'desarrollo-web-para-empresas-de-servicios-profesionales-abogados-contadores'],
   },
   {
-    slug: 'psicologos',
-    path: 'paginas-web-para-psicologos',
-    name: 'Psicólogos y salud mental',
-    h1: 'Páginas web para psicólogos: un caso real y qué tiene que tener la tuya',
-    seoTitle: 'Páginas web para psicólogos: caso real y claves | Websy',
-    seoDescription: 'Caso real de página web para una psicóloga que atiende online a hispanohablantes, y qué tiene que tener la web de un psicólogo.',
-    intro: 'Hicimos la web de una psicóloga que atiende online a hispanohablantes de todo el mundo. Pedir terapia cuesta, y la web tiene que hacer ese primer paso lo más fácil posible.',
-    mustHave: [
-      { title: 'Dónde y cómo atendés', text: 'Sedes, modalidad presencial u online, y a quién atendés: adolescentes, adultos, parejas.' },
-      { title: 'Un primer contacto privado y simple', text: 'WhatsApp suele funcionar mejor que un formulario: el paciente escribe cuando se anima.' },
-      { title: 'Quién es el profesional', text: 'Formación, enfoque y una foto real. El vínculo empieza en la web.' },
-      { title: 'Preguntas frecuentes sobre la primera sesión', text: 'Duración, valor, modalidad. Bajan la ansiedad de escribir por primera vez.' },
-      { title: 'SEO local u internacional, según el caso', text: 'Con consultorio, señal de ubicación. Online, idioma y países declarados en los datos estructurados.' },
-    ],
-    posts: ['pagina-web-para-medicos-clinicas-consultorios-turnos-online', 'sistema-de-turnos-online-para-empresas-consultorios-clinicas'],
-  },
-  {
     slug: 'tiendas-online',
     path: 'ejemplos-de-tiendas-online',
     name: 'Tiendas online',
@@ -598,11 +527,11 @@ export const rubroHubs = [
     name: 'Sistemas de gestión',
     h1: 'Ejemplos de sistemas de gestión a medida para pymes',
     seoTitle: 'Ejemplos de sistemas de gestión a medida | Websy',
-    seoDescription: 'Sistemas reales: una cadena de 4 sucursales en México con tienda online, software ganadero hecho en 2 meses y un sistema de farmacia.',
-    intro: 'Hicimos sistemas para una cadena de bicicletas con 4 sucursales en México, una operación ganadera y farmacias. Lo que tienen en común: reemplazar planillas y sistemas desconectados por una sola fuente de datos.',
+    seoDescription: 'Sistemas reales: una cadena de 4 sucursales en México con tienda online y un software ganadero hecho en 2 meses.',
+    intro: 'Hicimos sistemas para una cadena de bicicletas con 4 sucursales en México y una operación ganadera. Lo que tienen en común: reemplazar planillas y sistemas desconectados por una sola fuente de datos.',
     mustHave: [
       { title: 'Una sola base de datos', text: 'Sucursales, depósito y tienda online leyendo y escribiendo sobre lo mismo.' },
-      { title: 'Módulos del rubro, no genéricos', text: 'Partos y leche en un tambo, vencimientos en una farmacia. Lo que el software genérico no trae.' },
+      { title: 'Módulos del rubro, no genéricos', text: 'Partos y leche en un tambo, stock por sucursal en una cadena. Lo que el software genérico no trae.' },
       { title: 'Alertas antes del problema', text: 'Stock mínimo, vencimientos, pedidos demorados.' },
       { title: 'Acceso desde el celular', text: 'Una aplicación web funciona en la oficina y en el campo o el local.' },
     ],
