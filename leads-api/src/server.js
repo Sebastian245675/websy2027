@@ -149,7 +149,7 @@ const notify = async (lead) => {
 // ---------- prospección ----------
 // Los servidores de campaña (WhatsApp, correo) mandan su estado completo y los mensajes nuevos.
 const OUTREACH_TOKEN = process.env.OUTREACH_TOKEN || '';
-const OUTREACH_STATES = ['programado', 'enviado', 'respondio', 'interesado', 'reunion', 'no_interesado', 'requiere_humano', 'sin_whatsapp', 'rebote', 'baja', 'cliente'];
+const OUTREACH_STATES = ['programado', 'enviado', 'respondio', 'interesado', 'reunion', 'no_interesado', 'requiere_humano', 'sin_whatsapp', 'rebote', 'baja', 'cliente', 'omitido'];
 const tokenOk = (given) => {
   if (!OUTREACH_TOKEN) return false;
   const a = crypto.createHash('sha256').update(String(given || '')).digest();

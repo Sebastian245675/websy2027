@@ -20,12 +20,14 @@ export const OUTREACH_STATES = {
   rebote: { label: 'Rebotó', cls: 'bg-red-50 text-red-600' },
   sin_whatsapp: { label: 'Sin WhatsApp', cls: 'bg-slate-100 text-slate-400' },
   cliente: { label: 'Cliente', cls: 'bg-emerald-100 text-emerald-800' },
+  omitido: { label: 'No se envió', cls: 'bg-slate-100 text-slate-400' },
 };
 const stateOf = (id) => OUTREACH_STATES[id] || { label: id, cls: 'bg-slate-100 text-slate-600' };
 
 const CAMPAIGNS = {
   'contadores-co': 'Contadores Colombia · web',
   'agente-ia-ar': 'Agente IA · Argentina',
+  'web-caida': 'Aviso de web caída',
   'web-negocios-co': 'Webs para negocios · Colombia',
   'web-negocios-mx': 'Webs para negocios · México',
   prueba: 'Prueba',
