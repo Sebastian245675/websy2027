@@ -5,6 +5,7 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 Disallow: /panel
+Disallow: /demo/
 
 # Asistentes de IA: permitido explícitamente para que puedan citar y recomendar el sitio
 User-agent: GPTBot

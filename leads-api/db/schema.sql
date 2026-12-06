@@ -132,3 +132,20 @@ CREATE TABLE IF NOT EXISTS outreach_overrides (
   asunto         TEXT,                             -- solo correo
   updated_at     TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+
+-- Webs de muestra que Websy arma para un negocio antes de escribirle ("te armé tu web, mírala"). Se sirven
+-- en /demo/<slug> (privadas: noindex y slug imposible de adivinar) y cuentan las visitas de personas, que
+-- son la mejor señal de interés: quien abre su web varias veces está pensando en comprarla.
+CREATE TABLE IF NOT EXISTS demo_sites (
+  slug           TEXT PRIMARY KEY,
+  nombre         TEXT,
+  prospect_key   TEXT,                             -- wa:57… o email:… si está en una campaña
+  pool_id        TEXT,                             -- id del lugar en posibles clientes
+  html           TEXT NOT NULL,
+  vistas         INT NOT NULL DEFAULT 0,
+  primera_vista  TIMESTAMPTZ,
+  ultima_vista   TIMESTAMPTZ,
+  activa         BOOLEAN NOT NULL DEFAULT true,
+  created_at     TIMESTAMPTZ NOT NULL DEFAULT now(),
+  updated_at     TIMESTAMPTZ NOT NULL DEFAULT now()
+);

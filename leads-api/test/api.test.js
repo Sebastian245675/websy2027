@@ -219,3 +219,21 @@ test('reseñas: límite de 5 por hora por IP', async () => {
   }
   assert.strictEqual((await call('/reviews', { method: 'POST', ip: '10.0.0.60', body: { name: 'N6', rating: 4, text: 'Una más de las permitidas' } })).status, 429);
 });
+
+test('webs de muestra: se cargan con token, se sirven en /demo y solo cuentan visitas de navegadores', async () => {
+  const load = (body) => fetch(`${BASE}/outreach/demo`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Outreach-Token': 'token-de-prueba' }, body: JSON.stringify(body) });
+  assert.strictEqual((await call('/outreach/demo', { method: 'POST', body: { slug: 'veterinaria-x-a1b2c3', html: '<p>x</p>' } })).status, 401);
+  assert.strictEqual((await load({ slug: 'MAL', html: 'x' })).status, 400);
+  assert.strictEqual((await load({ slug: 'veterinaria-pet-a1b2c3', html: '<h1>Pet</h1>', nombre: 'Pet', prospect_key: 'wa:57300' })).status, 200);
+  const demo = (ua) => fetch('http://127.0.0.1:4199/demo/veterinaria-pet-a1b2c3', { headers: { 'User-Agent': ua } });
+  const r = await demo('Mozilla/5.0 (iPhone) Safari/604.1');
+  assert.strictEqual(r.status, 200);
+  assert.match(r.headers.get('x-robots-tag'), /noindex/);
+  assert.strictEqual(await r.text(), '<h1>Pet</h1>');
+  await demo('WhatsApp/2.23.20.0');
+  await demo('facebookexternalhit/1.1');
+  const list = await call('/panel/demos');
+  assert.strictEqual(list.body[0].vistas, 1);
+  assert.ok(list.body[0].ultimaVista);
+  assert.strictEqual((await fetch('http://127.0.0.1:4199/demo/no-existe-zzzzzz')).status, 404);
+});

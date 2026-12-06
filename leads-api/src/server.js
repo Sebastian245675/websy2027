@@ -16,7 +16,8 @@
 //   PUT /api/panel/outreach/message {key, mensaje, asunto}   (editar un mensaje en cola; mensaje vacío = volver al original)
 // Servidores de campaña (token X-Outreach-Token = OUTREACH_TOKEN):
 //   POST /api/outreach/ingest {prospects: [...], messages: [...]}
-//   POST /api/outreach/pool {items: [...]}  ·  GET /api/outreach/overrides
+//   POST /api/outreach/pool {items: [...]}  ·  GET /api/outreach/overrides  ·  POST /api/outreach/demo {slug, html, …}
+// Público: GET /demo/<slug>   (web de muestra para un prospecto; noindex)  ·  panel: GET /api/panel/demos
 const http = require('http');
 const crypto = require('crypto');
 const fs = require('fs');
@@ -465,6 +466,41 @@ const routes = {
     send(res, 200, poolRow(rows[0]));
   },
 
+  // Carga o reemplaza una web de muestra
+  'POST /api/outreach/demo': async (req, res) => {
+    if (!tokenOk(req.headers['x-outreach-token'])) return send(res, 401, { error: 'Token inválido' });
+    const body = await readJson(req, 8_000_000);
+    const slug = str(body.slug, 120);
+    if (!slug || !/^[a-z0-9-]{8,120}$/.test(slug) || !body.html) return send(res, 400, { error: 'Falta slug válido o html' });
+    await pool.query(
+      `INSERT INTO demo_sites (slug, nombre, prospect_key, pool_id, html) VALUES ($1, $2, $3, $4, $5)
+       ON CONFLICT (slug) DO UPDATE SET nombre = $2, prospect_key = $3, pool_id = $4, html = $5, activa = true, updated_at = now()`,
+      [slug, str(body.nombre, 300), str(body.prospect_key, 300), str(body.pool_id, 300), String(body.html).slice(0, 7_000_000)],
+    );
+    send(res, 200, { ok: true, url: `/demo/${slug}` });
+  },
+
+  // La web de muestra. Solo cuentan las visitas de navegadores: las vistas previas de WhatsApp y los robots no.
+  'GET /demo/:slug': async (req, res, slug) => {
+    const { rows } = await pool.query('SELECT html FROM demo_sites WHERE slug = $1 AND activa', [slug]);
+    if (!rows.length) {
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' });
+      return res.end('<!doctype html><meta charset="utf-8"><title>No disponible</title><p style="font-family:sans-serif;padding:2rem">Esta vista previa ya no está disponible.</p>');
+    }
+    const ua = String(req.headers['user-agent'] || '');
+    const bot = !ua || /(bot|crawl|spider|preview|whatsapp|facebookexternalhit|telegram|slack|discord|curl|wget|python|node|axios|headless|lighthouse)/i.test(ua);
+    if (!bot) {
+      await pool.query('UPDATE demo_sites SET vistas = vistas + 1, primera_vista = COALESCE(primera_vista, now()), ultima_vista = now() WHERE slug = $1', [slug]);
+    }
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow, noarchive' });
+    res.end(rows[0].html);
+  },
+
+  'GET /api/panel/demos': async (req, res) => {
+    const { rows } = await pool.query('SELECT slug, nombre, prospect_key, pool_id, vistas, primera_vista, ultima_vista, activa, created_at FROM demo_sites ORDER BY COALESCE(ultima_vista, created_at) DESC LIMIT 2000');
+    send(res, 200, rows.map((r) => ({ slug: r.slug, nombre: r.nombre, prospectKey: r.prospect_key, poolId: r.pool_id, vistas: r.vistas, primeraVista: r.primera_vista, ultimaVista: r.ultima_vista, activa: r.activa, createdAt: r.created_at, url: `/demo/${r.slug}` })));
+  },
+
   'GET /api/panel/archive': async (req, res) => {
     const counts = await pool.query('SELECT collection, count(*)::int AS n, min(created_at) AS desde, max(created_at) AS hasta FROM firestore_archive GROUP BY collection ORDER BY collection');
     const latest = await pool.query(`SELECT collection, firestore_id, created_at, data FROM (
@@ -479,6 +515,8 @@ const match = (method, url) => {
   if (routes[`${method} ${p}`]) return [routes[`${method} ${p}`]];
   const m = p.match(/^(\/api\/panel\/(?:leads|reviews))\/(\d+)$/);
   if (m && routes[`${method} ${m[1]}/:id`]) return [routes[`${method} ${m[1]}/:id`], m[2]];
+  const dm = p.match(/^\/demo\/([a-z0-9-]{8,120})$/);
+  if (dm && routes[`${method} /demo/:slug`]) return [routes[`${method} /demo/:slug`], dm[1]];
   const pm = p.match(/^\/api\/panel\/pool\/([A-Za-z0-9_-]{1,300})$/);
   if (pm && routes[`${method} /api/panel/pool/:id`]) return [routes[`${method} /api/panel/pool/:id`], pm[1]];
   return null;
