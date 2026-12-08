@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { withArgentina } from '../lib/argentinaView';
 import { portfolio } from '../mockData';
 import { SEOHead } from '../components/SEOHead';
-import { caseForPortfolio, rubroHubs } from '../caseStudies';
+import { rubroHubs } from '../caseStudies';
 import { ProjectCta } from '../components/CaseStudyParts';
 import { GeistFont, PortfolioCard, isDemo, orderPortfolio } from '../components/PortfolioGrid';
 
@@ -12,9 +12,6 @@ import { GeistFont, PortfolioCard, isDemo, orderPortfolio } from '../components/
 const stories = orderPortfolio(portfolio);
 const clients = portfolio.filter((p) => !isDemo(p)).length;
 const online = portfolio.filter((p) => !isDemo(p) && p.url).length;
-
-// Desde /argentina (?pais=argentina): solo los proyectos hechos en Argentina, sin demos
-const argentinaStories = stories.filter((s) => caseForPortfolio(s.id)?.location?.includes('Argentina'));
 
 const Seal = ({ value, label }) => (
   <div className="rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-4 text-left">
@@ -25,9 +22,10 @@ const Seal = ({ value, label }) => (
 
 export const SuccessStoriesPage = () => {
   const [params] = useSearchParams();
-  const onlyArgentina = params.get('pais') === 'argentina';
-  const list = onlyArgentina ? argentinaStories : stories;
-  const caseHref = (slug) => (onlyArgentina ? withArgentina(`/casos-de-exito/${slug}`) : `/casos-de-exito/${slug}`);
+  // Un solo portafolio para todos los países. Desde /argentina (?pais=argentina) solo cambia a dónde
+  // vuelven los enlaces (para no perder el menú de esa versión); los proyectos y el texto son los mismos.
+  const fromArgentina = params.get('pais') === 'argentina';
+  const caseHref = (slug) => (fromArgentina ? withArgentina(`/casos-de-exito/${slug}`) : `/casos-de-exito/${slug}`);
 
   return (
     <div className="font-geist min-h-screen bg-white">
@@ -43,7 +41,7 @@ export const SuccessStoriesPage = () => {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_85%_0%,rgba(217,251,6,0.14),transparent_70%),radial-gradient(50%_60%_at_0%_100%,rgba(31,75,70,0.7),transparent_70%)]" />
         <div className="relative mx-auto max-w-7xl px-5 text-center sm:px-6 lg:px-8">
           <nav className="mb-6 flex items-center justify-center gap-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-white/45">
-            <Link to={onlyArgentina ? '/argentina' : '/'} className="transition-colors hover:text-white">Inicio</Link>
+            <Link to={fromArgentina ? '/argentina' : '/'} className="transition-colors hover:text-white">Inicio</Link>
             <span>/</span>
             <span className="text-white/80">Casos de éxito</span>
           </nav>
@@ -51,26 +49,20 @@ export const SuccessStoriesPage = () => {
             Casos de <span className="text-[#D9FB06]">éxito</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70 md:text-xl">
-            {onlyArgentina
-              ? `${list.length} proyectos reales en Argentina, publicados y funcionando: entrá a cualquiera y comprobalo.`
-              : 'Webs, tiendas online y sistemas reales, publicados y funcionando: entra a cualquiera y compruébalo. Sin cifras infladas: cada caso tiene el nombre del cliente y el enlace a su web.'}
+            Webs, tiendas online y sistemas reales, publicados y funcionando: entra a cualquiera y compruébalo. Sin cifras infladas: cada caso tiene el nombre del cliente y el enlace a su web.
           </p>
-          {!onlyArgentina && (
-            <div className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-3 md:grid-cols-3">
-              <Seal value={clients} label="Proyectos de clientes" />
-              <Seal value="4" label="Países: AR · CO · MX · EE. UU." />
-              <Seal value={online} label="Webs online para visitar" />
-            </div>
-          )}
-          {!onlyArgentina && (
-            <nav aria-label="Ejemplos por rubro" className="mt-10 flex flex-wrap justify-center gap-2">
-              {rubroHubs.map((h) => (
-                <Link key={h.path} to={`/casos-de-exito/${h.path}`} className="rounded-full border border-white/15 px-4 py-2 text-sm font-semibold text-white/80 transition-colors hover:border-[#D9FB06] hover:bg-[#D9FB06] hover:text-[#0B1210]">
-                  {h.name}
-                </Link>
-              ))}
-            </nav>
-          )}
+          <div className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-3 md:grid-cols-3">
+            <Seal value={clients} label="Proyectos de clientes" />
+            <Seal value="4" label="Países: AR · CO · MX · EE. UU." />
+            <Seal value={online} label="Webs online para visitar" />
+          </div>
+          <nav aria-label="Ejemplos por rubro" className="mt-10 flex flex-wrap justify-center gap-2">
+            {rubroHubs.map((h) => (
+              <Link key={h.path} to={`/casos-de-exito/${h.path}`} className="rounded-full border border-white/15 px-4 py-2 text-sm font-semibold text-white/80 transition-colors hover:border-[#D9FB06] hover:bg-[#D9FB06] hover:text-[#0B1210]">
+                {h.name}
+              </Link>
+            ))}
+          </nav>
         </div>
       </section>
 
@@ -85,7 +77,7 @@ export const SuccessStoriesPage = () => {
             <p className="max-w-md text-slate-600">Primero los proyectos con resultados medidos. Toca cualquier tarjeta para ver qué problema tenía el cliente y cómo lo resolvimos.</p>
           </div>
           <div className="grid gap-x-8 gap-y-16 md:grid-cols-2">
-            {list.map((p) => <PortfolioCard key={p.id} project={p} caseHref={caseHref} showDescription />)}
+            {stories.map((p) => <PortfolioCard key={p.id} project={p} caseHref={caseHref} showDescription />)}
           </div>
         </div>
       </section>

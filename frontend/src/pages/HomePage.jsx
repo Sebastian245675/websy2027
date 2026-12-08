@@ -1,22 +1,15 @@
-import React, { Suspense, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import React, { Suspense } from "react";
 import { HeroSection } from "../components/HeroSection";
 import { LazyRenderSection } from "../components/LazyRenderSection";
 import { ArchitectureDemoSection } from "../components/ArchitectureDemoSection";
 import { SEOHead } from "../components/SEOHead";
 import { RubrosStrip } from "../components/RubrosStrip";
 import { FAQSection, HOME_FAQ, faqSchema } from "../components/FAQSection";
-import { COUNTRY_ALTERNATES, countryPageByCode } from "../countryPages";
-import useVisitorCountry from "../hooks/useVisitorCountry";
+import { COUNTRY_ALTERNATES } from "../countryPages";
 import { useLanguage } from "../LanguageContext";
 
 const HomeGuides = React.lazy(() =>
   import('../components/HomeGuides').then(module => ({ default: module.HomeGuides }))
-);
-
-// Casos del país del visitante: solo se descarga si viene de un país con versión propia
-const CountryHighlight = React.lazy(() =>
-  import('../components/CountryHighlight').then(module => ({ default: module.CountryHighlight }))
 );
 
 // Lazy load todos los componentes excepto Hero para mejor performance - con logs
@@ -83,14 +76,8 @@ const SectionLoader = () => (
 export const HomePage = () => {
   const { currentLanguage } = useLanguage();
   const isEnglish = currentLanguage === 'en';
-  const country = useVisitorCountry();
-  const navigate = useNavigate();
-  // Visitantes de un país con versión propia van a ella (en una carga directa ya lo hizo el script de
-  // public/index.html; esto cubre la navegación dentro del sitio, como tocar el logo). Buscadores: nunca.
-  const countryPath = countryPageByCode(country)?.path;
-  useEffect(() => {
-    if (countryPath) navigate(countryPath, { replace: true });
-  }, [countryPath, navigate]);
+  // Un solo inicio para todos: no se redirige ni se cambia el contenido según el país del visitante.
+  // Las versiones por país (/colombia, /mexico...) siguen existiendo para quien entra a ellas.
   const homeStart = performance.now();
   console.log('🏠 [HOME] HomePage rendering...');
 
@@ -110,13 +97,7 @@ export const HomePage = () => {
         jsonLd={homeFaqSchema}
         alternates={COUNTRY_ALTERNATES}
       />
-      <HeroSection country={country} />
-
-      {countryPageByCode(country) && (
-        <Suspense fallback={null}>
-          <CountryHighlight country={country} />
-        </Suspense>
-      )}
+      <HeroSection />
 
       <ArchitectureDemoSection />
 
