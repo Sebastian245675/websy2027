@@ -35,7 +35,7 @@ export const SuccessStoriesPage = () => {
         url="https://www.websysrl.com/casos-de-exito"
       />
 
-      <section className="pb-14 pt-[140px] md:pb-20 md:pt-[178px]">
+      <section className="pb-14 pt-[112px] md:pb-20 md:pt-[136px]">
         <div className="mx-auto max-w-[1300px] px-5 sm:px-8">
           <nav className="mb-6 flex items-center gap-2 text-[14px] text-[#26251E]/50">
             <Link to={fromArgentina ? '/argentina' : '/'} className="transition-colors hover:text-[#26251E]">Inicio</Link>

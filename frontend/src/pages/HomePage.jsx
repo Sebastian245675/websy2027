@@ -3,10 +3,13 @@ import { HeroSection } from "../components/HeroSection";
 import { LazyRenderSection } from "../components/LazyRenderSection";
 import { ArchitectureDemoSection } from "../components/ArchitectureDemoSection";
 import { SEOHead } from "../components/SEOHead";
-import { RubrosStrip } from "../components/RubrosStrip";
 import { FAQSection, HOME_FAQ, faqSchema } from "../components/FAQSection";
 import { COUNTRY_ALTERNATES } from "../countryPages";
 import { useLanguage } from "../LanguageContext";
+
+const ClientQuotes = React.lazy(() =>
+  import('../components/ClientQuotes').then(module => ({ default: module.ClientQuotes }))
+);
 
 const HomeGuides = React.lazy(() =>
   import('../components/HomeGuides').then(module => ({ default: module.HomeGuides }))
@@ -49,11 +52,8 @@ const WebsyVsEmployeeSection = React.lazy(() =>
 // FAQ schema only on the home page, generated from the same questions shown in the FAQ section
 const homeFaqSchema = faqSchema(HOME_FAQ);
 
-const SectionLoader = () => (
-  <div className="w-full flex items-center justify-center py-20 bg-white">
-    <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-brand-primary"></div>
-  </div>
-);
+// Mientras carga una sección: espacio vacío del mismo fondo (sin ruedita girando)
+const SectionLoader = () => <div className="w-full py-20" aria-busy="true" />;
 
 export const HomePage = () => {
   const { currentLanguage } = useLanguage();
@@ -81,18 +81,22 @@ export const HomePage = () => {
       />
       <HeroSection />
 
-      {/* Orden con la guía de diciembre 2026: proyectos reales primero, después servicios y cierre */}
+      {/* Orden como cursor.com: qué hacemos (con trabajo real), proyectos, testimonios y cierre */}
+      <LazyRenderSection rootMargin="200px" height="1400px">
+        <Suspense fallback={<SectionLoader />}>
+          <BenefitsSection />
+        </Suspense>
+      </LazyRenderSection>
+
       <LazyRenderSection rootMargin="200px" height="900px">
         <Suspense fallback={<SectionLoader />}>
           <PortfolioSection />
         </Suspense>
       </LazyRenderSection>
 
-      <RubrosStrip />
-
-      <LazyRenderSection rootMargin="100px" height="900px">
+      <LazyRenderSection rootMargin="100px" height="500px">
         <Suspense fallback={<SectionLoader />}>
-          <BenefitsSection />
+          <ClientQuotes />
         </Suspense>
       </LazyRenderSection>
 
