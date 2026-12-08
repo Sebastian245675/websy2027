@@ -46,41 +46,66 @@ export const ContactSection = () => {
       setFormData(EMPTY);
     } catch (err) {
       console.error(err);
-      alert('No pudimos enviar el mensaje. Probá de nuevo o escribinos por WhatsApp.');
+      alert('No pudimos enviar el mensaje. Prueba de nuevo o escríbenos por WhatsApp.');
     } finally {
       setIsSubmitting(false);
     }
   };
 
-  const selectCls = 'w-full bg-transparent border-b border-gray-600 py-4 text-lg focus:outline-none focus:border-[#d9fb06] transition-all duration-300 cursor-pointer';
+  const fieldCls = 'w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-base text-white placeholder-white/40 transition-colors focus:border-[#D9FB06] focus:outline-none';
+  const selectCls = `${fieldCls} cursor-pointer appearance-none`;
+  const STEPS = [
+    ['Nos cuentas qué necesitas', 'Cuatro datos, menos de un minuto.'],
+    ['Te escribimos por WhatsApp', 'En el día hábil, para entender tu proyecto.'],
+    ['Recibes la propuesta', 'Con precio cerrado y plazo por escrito.'],
+  ];
 
   return (
-    <section id="contacto" className="relative bg-[#1a1a1a] overflow-hidden">
-      {/* Precision Top Divider - Matches the "Inverse V / Angle" in the image */}
-      <div className="absolute -top-[2px] left-0 w-full h-24 bg-[#eeeeef] clip-path-v-peak z-20"></div>
-      
-      <div className="flex flex-col lg:flex-row min-h-[900px] relative z-10">
-        
-        {/* Left Side: Dark Form Area - Increased to 70% as requested */}
-        <div className="w-full lg:w-[70%] px-6 md:px-16 lg:px-24 py-32 md:py-48 flex flex-col items-center">
-          <div className="w-full max-w-2xl">
-            <span className="text-[#182A2C] font-black tracking-[0.3em] uppercase text-[10px] mb-8 block bg-[#d9fb06] w-fit px-2 py-1">
-              CONTACTO RÁPIDO
-            </span>
-            <h2 className="text-4xl md:text-5xl lg:text-5xl font-black text-white leading-[1.1] mb-10 tracking-tight">
-              Tu negocio está a un mensaje de transformarse
-            </h2>
-            <p className="text-gray-400 text-sm md:text-base leading-loose mb-16 max-w-xl font-medium opacity-80">
-              Cada consulta que recibimos la tratamos con compromiso y detalle: entendemos tu empresa, tus metas y tus desafíos para darte la estrategia exacta que necesitás para crecer.
-              <br /><br />
-              Dejanos un mensaje y nosotros nos encargamos del resto.
-            </p>
+    <section id="contacto" className="bg-white px-3 py-10 sm:px-5 md:py-16">
+      <div className="relative mx-auto max-w-[1360px] overflow-hidden rounded-[28px] bg-[#0B1210] text-white md:rounded-[36px]">
+        <div aria-hidden="true" className="pointer-events-none absolute -left-40 -top-40 h-[520px] w-[520px] rounded-full bg-[radial-gradient(closest-side,rgba(31,75,70,0.8),transparent)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute -bottom-48 -right-32 h-[480px] w-[480px] rounded-full bg-[radial-gradient(closest-side,rgba(217,251,6,0.10),transparent)]" />
 
+        <div className="relative grid gap-12 px-5 py-16 sm:px-10 md:py-24 lg:grid-cols-[1fr_1.05fr] lg:gap-16 lg:px-16">
+          {/* Pasos y contacto directo */}
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#D9FB06]">Contacto</p>
+            <h2 className="mt-4 text-4xl font-black uppercase leading-[0.95] tracking-[-0.03em] md:text-6xl">
+              Pide tu presupuesto <span className="text-white/45">en 3 pasos</span>
+            </h2>
+            <ol className="mt-10 space-y-6">
+              {STEPS.map(([title, text], i) => (
+                <li key={title} className="flex gap-5">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm font-bold text-[#D9FB06]">{String(i + 1).padStart(2, '0')}</span>
+                  <div>
+                    <p className="text-lg font-bold">{title}</p>
+                    <p className="text-sm text-white/55">{text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-10 grid gap-3 border-t border-white/10 pt-8 sm:grid-cols-2">
+              <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" data-wa-location="inicio_contacto" className="group rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-[#D9FB06]">
+                <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-white/45">WhatsApp</span>
+                <span className="mt-1 block font-bold group-hover:text-[#D9FB06]">{CONTACT.phoneDisplay}</span>
+              </a>
+              <a href={`mailto:${CONTACT.email}`} className="group rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-[#D9FB06]">
+                <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-white/45">Email</span>
+                <span className="mt-1 block break-words font-bold group-hover:text-[#D9FB06]">{CONTACT.email}</span>
+              </a>
+            </div>
+            {CONTACT_PHOTO && (
+              <img src={CONTACT_PHOTO} alt="Equipo de Websy" width="640" height="840" className="mt-8 h-56 w-full rounded-2xl object-cover" loading="lazy" decoding="async" />
+            )}
+          </div>
+
+          {/* Formulario */}
+          <div className="rounded-3xl border border-white/10 bg-[#12211E]/80 p-6 backdrop-blur-sm md:p-9">
             {sent ? (
-              <div className="border border-[#d9fb06]/40 p-8 md:p-10" role="status">
-                <p className="text-[#d9fb06] font-black uppercase tracking-[0.2em] text-[11px] mb-4">Consulta recibida</p>
-                <h3 className="text-2xl md:text-3xl font-black text-white mb-6">Gracias{sent.name ? `, ${sent.name}` : ''}. Esto es lo que sigue:</h3>
-                <ol className="space-y-3 text-gray-300 text-base mb-8 list-decimal list-inside">
+              <div role="status">
+                <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D9FB06]">Consulta recibida</p>
+                <h3 className="mt-4 text-2xl font-black md:text-3xl">Gracias{sent.name ? `, ${sent.name}` : ''}. Esto es lo que sigue:</h3>
+                <ol className="mt-6 list-inside list-decimal space-y-3 text-base text-white/70">
                   <li>Te escribimos por WhatsApp en el día hábil para entender tu proyecto.</li>
                   <li>Si hace falta, coordinamos una videollamada de 20 minutos.</li>
                   <li>Te enviamos la propuesta con precio cerrado y plazo por escrito.</li>
@@ -90,122 +115,62 @@ export const ContactSection = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   data-wa-location="inicio_gracias"
-                  className="inline-block bg-[#d9fb06] hover:bg-white text-[#182A2C] font-black py-4 px-8 uppercase tracking-[0.15em] text-[11px]"
+                  className="mt-8 inline-flex items-center justify-center rounded-full bg-[#D9FB06] px-7 py-4 text-sm font-bold uppercase tracking-[0.12em] text-[#0B1210] transition-colors hover:bg-white"
                 >
-                  ¿Apurado? Escribinos ahora por WhatsApp
+                  ¿Con prisa? Escríbenos por WhatsApp
                 </a>
               </div>
             ) : (
-            <form onSubmit={handleSubmit} className="space-y-12">
-              <div className="relative group">
-                <input
-                  type="text"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                  placeholder="* Nombre"
-                  autoComplete="name"
-                  className="w-full bg-transparent border-b border-gray-600 py-4 text-white text-lg placeholder-gray-400 focus:outline-none focus:border-[#d9fb06] transition-all duration-300"
-                />
-              </div>
+              <form onSubmit={handleSubmit} className="space-y-5">
+                <p className="text-lg font-bold">Cuéntanos de tu proyecto</p>
+                <label className="block">
+                  <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55">Nombre *</span>
+                  <input type="text" name="name" value={formData.name} onChange={handleChange} required placeholder="Tu nombre" autoComplete="name" className={fieldCls} />
+                </label>
 
-              <div className="relative group">
-                <div className="flex items-center border-b border-gray-600 focus-within:border-[#d9fb06] transition-all duration-300">
-                  <select
-                    name="country"
-                    value={formData.country}
-                    onChange={handleChange}
-                    aria-label="País"
-                    className="bg-transparent pr-2 py-4 text-[11px] font-bold text-gray-300 uppercase tracking-widest focus:outline-none cursor-pointer"
-                  >
-                    {COUNTRIES.filter((c) => c.dial).map((c) => (
-                      <option key={c.code} value={c.code} className="text-[#182A2C] normal-case">{c.code} ({c.dial})</option>
-                    ))}
-                  </select>
-                  <input
-                    type="tel"
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    required
-                    placeholder="* WhatsApp"
-                    autoComplete="tel-national"
-                    className="w-full bg-transparent py-4 text-white text-lg placeholder-gray-400 focus:outline-none"
-                  />
-                </div>
-              </div>
+                <label className="block">
+                  <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55">WhatsApp *</span>
+                  <div className="flex gap-2">
+                    <select name="country" value={formData.country} onChange={handleChange} aria-label="País" className="w-[112px] shrink-0 cursor-pointer appearance-none rounded-xl border border-white/10 bg-white/[0.04] px-3 py-3.5 text-sm font-semibold text-white transition-colors focus:border-[#D9FB06] focus:outline-none">
+                      {COUNTRIES.filter((c) => c.dial).map((c) => (
+                        <option key={c.code} value={c.code} className="text-[#0B1210]">{c.code} ({c.dial})</option>
+                      ))}
+                    </select>
+                    <input type="tel" name="phone" value={formData.phone} onChange={handleChange} required placeholder="Número" autoComplete="tel-national" className={`${fieldCls} min-w-0 flex-1`} />
+                  </div>
+                </label>
 
-              <div className="flex flex-col md:flex-row gap-12">
-                <div className="flex-1">
-                  <select name="need" value={formData.need} onChange={handleChange} required aria-label="Qué necesitás"
-                    className={`${selectCls} ${formData.need ? 'text-white' : 'text-gray-400'}`}>
-                    <option value="" disabled>* ¿Qué necesitás?</option>
-                    {PROJECT_NEEDS.map((n) => <option key={n} value={n} className="text-[#182A2C]">{n}</option>)}
-                  </select>
+                <div className="grid gap-5 sm:grid-cols-2">
+                  <label className="block">
+                    <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55">¿Qué necesitas? *</span>
+                    <select name="need" value={formData.need} onChange={handleChange} required aria-label="Qué necesitas" className={`${selectCls} ${formData.need ? 'text-white' : 'text-white/40'}`}>
+                      <option value="" disabled>Elige una opción</option>
+                      {PROJECT_NEEDS.map((n) => <option key={n} value={n} className="text-[#0B1210]">{n}</option>)}
+                    </select>
+                  </label>
+                  <label className="block">
+                    <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55">Presupuesto aproximado *</span>
+                    <select name="budget" value={formData.budget} onChange={handleChange} required aria-label="Presupuesto aproximado" className={`${selectCls} ${formData.budget ? 'text-white' : 'text-white/40'}`}>
+                      <option value="" disabled>Elige un rango</option>
+                      {BUDGET_RANGES.map((b) => <option key={b} value={b} className="text-[#0B1210]">{b}</option>)}
+                    </select>
+                  </label>
                 </div>
-                <div className="flex-1">
-                  <select name="budget" value={formData.budget} onChange={handleChange} required aria-label="Presupuesto aproximado"
-                    className={`${selectCls} ${formData.budget ? 'text-white' : 'text-gray-400'}`}>
-                    <option value="" disabled>* Presupuesto aproximado</option>
-                    {BUDGET_RANGES.map((b) => <option key={b} value={b} className="text-[#182A2C]">{b}</option>)}
-                  </select>
-                </div>
-              </div>
 
-              <div className="pt-8">
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="bg-[#d9fb06] hover:bg-white text-[#182A2C] font-black py-4 px-12 transition-all duration-500 uppercase tracking-[0.2em] text-[11px] shadow-2xl relative overflow-hidden group"
+                  className="group mt-2 inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#D9FB06] px-8 py-4 text-sm font-bold uppercase tracking-[0.14em] text-[#0B1210] transition-colors hover:bg-white disabled:cursor-wait disabled:opacity-70"
                 >
-                  <span className="relative z-10">{isSubmitting ? 'ENVIANDO...' : 'PEDIR PROPUESTA'}</span>
-                  <div className="absolute inset-0 bg-[#182A2C] transform translate-y-[100%] group-hover:translate-y-0 transition-transform duration-500"></div>
+                  {isSubmitting ? 'Enviando…' : 'Pedir propuesta'}
+                  {!isSubmitting && <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true" className="transition-transform group-hover:translate-x-1"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>}
                 </button>
-                <p className="mt-4 text-xs text-gray-500">Te respondemos por WhatsApp en el día hábil. Sin compromiso.</p>
-              </div>
-            </form>
+                <p className="text-center text-xs text-white/45">Te respondemos por WhatsApp en el día hábil. Sin compromiso.</p>
+              </form>
             )}
           </div>
         </div>
-
-        {/* Right Side: real photo of the team once available (siteConfig.CONTACT_PHOTO), otherwise direct contact data */}
-        <div className="w-full lg:w-[30%] relative min-h-[420px] bg-[#35affb]/80">
-          {CONTACT_PHOTO && (
-            <>
-              <img src={CONTACT_PHOTO} alt="Equipo de Websy" width="640" height="840" className="absolute inset-0 w-full h-full object-cover" loading="lazy" decoding="async" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/85 via-[#1a1a1a]/20 to-transparent" />
-            </>
-          )}
-          {!CONTACT_PHOTO && (
-            <div className="absolute inset-0 opacity-30 pointer-events-none" style={{
-              backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)',
-              backgroundSize: '24px 24px'
-            }} />
-          )}
-          <div className="relative h-full flex flex-col justify-end p-10 lg:p-12 lg:pb-48 text-white">
-            <p className="text-[10px] font-black uppercase tracking-[0.3em] mb-6 text-white/80">Contacto directo</p>
-            <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" data-wa-location="inicio_contacto" className="block text-2xl font-black tracking-tight mb-1 hover:underline">
-              {CONTACT.phoneDisplay}
-            </a>
-            <p className="text-sm text-white/80 mb-6">WhatsApp · respondemos en el día hábil</p>
-            <a href={`mailto:${CONTACT.email}`} className="block text-lg font-bold mb-1 break-words hover:underline">{CONTACT.email}</a>
-            <p className="text-sm text-white/80">{CONTACT.location}</p>
-          </div>
-        </div>
       </div>
-
-      <style>{`
-        /* Dynamic "Inverse V" Clip Path for the top section boundary */
-        .clip-path-v-peak {
-          clip-path: polygon(0 0, 100% 0, 100% 15%, 50% 100%, 0 15%);
-        }
-        @media (min-width: 1024px) {
-          .clip-path-v-peak {
-            clip-path: polygon(0 0, 100% 0, 100% 45%, 50% 100%, 0 45%);
-          }
-        }
-      `}</style>
     </section>
   );
 };

@@ -18,7 +18,7 @@ export const es = {
     hero: {
         title: 'Webs y sistemas que le traen clientes a tu empresa',
         subtitle: 'Impulsá el crecimiento de tu negocio con desarrollo a medida',
-        eyebrow: 'Agencia de desarrollo web y automatización con IA en Argentina y México',
+        eyebrow: 'Agencia de desarrollo web, sistemas y automatización con IA',
         description: 'Tu web la diseña un equipo técnico y la piensa un contador: medimos ventas, no entregables. Páginas web, tiendas online y automatizaciones para que tus visitas se conviertan en clientes.',
         brandTagline: 'desarrollo & tecnología',
         quoteCta: '¿Cuánto cuesta mi web?',

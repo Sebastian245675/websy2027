@@ -100,10 +100,10 @@ export const Navigation = () => {
 
   // Contact item separate for right side
   const contactItem = useMemo(() => ({
-    name: t('nav.contact'),
+    name: isArgentina ? t('nav.contact') : currentLanguage === 'en' ? 'Get a quote' : 'Pedir presupuesto',
     href: isArgentina ? '/argentina#plan' : '/contacto',
     isRoute: true
-  }), [t, isArgentina]);
+  }), [t, isArgentina, currentLanguage]);
 
   // Sin banderas: el español del sitio es para toda Latinoamérica (una bandera de un país confunde al resto)
   // y así no se descargan imágenes de un sitio externo en cada página
@@ -166,38 +166,29 @@ export const Navigation = () => {
 
   return (
     <nav className="fixed top-0 w-full z-50">
-      {/* Top Info Bar - RE-ENABLED for Mobile & Desktop (CIMA STYLE) */}
+      {/* Franja superior (guía de diciembre 2026: menú oscuro, nunca texto lima sobre fondo claro) */}
       {/* Sin overflow-hidden: recortaba el desplegable de idiomas y al hacer clic no se veía nada */}
-      <div className="w-full text-white relative h-[50px] md:h-[40px] bg-white border-b border-gray-100">
-        {/* Polygon background - Websy Lime for high impact */}
-        <div
-          className="absolute left-0 top-0 h-full z-10"
-          style={{
-            width: '65%',
-            background: 'linear-gradient(90deg, #d9fb06 0%, #aeca04 100%)',
-            clipPath: 'polygon(0 0, 100% 0, 90% 100%, 0% 100%)'
-          }}
-        />
+      <div className="w-full text-white relative h-[50px] md:h-[40px] bg-[#0B1210] border-b border-white/[0.07]">
 
         <div className="container relative z-20 h-full flex justify-between items-center text-[10px] md:text-[11px] font-black tracking-tighter sm:tracking-wider">
-          <div className="flex items-center space-x-2 pl-2 sm:pl-4 text-[#182A2C]">
+          <div className="flex items-center space-x-2 pl-2 sm:pl-4 text-white/75">
             <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" data-wa-location="encabezado" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-              <div className="bg-[#182A2C]/10 p-1.5 rounded-full">
+              <div className="bg-white/10 p-1.5 rounded-full text-[#D9FB06]">
                 <PhoneIcon size={12} />
               </div>
               <div className="flex flex-col leading-[1.1]">
-                <span className="opacity-70 text-[8px]">WHATSAPP</span>
-                <span className="font-bold">{regionalContact.phoneDisplay}</span>
+                <span className="opacity-60 text-[8px] tracking-[0.2em]">WHATSAPP</span>
+                <span className="font-semibold text-white tracking-wide">{regionalContact.phoneDisplay}</span>
               </div>
             </a>
           </div>
 
-          <div className="flex items-center space-x-3 text-[#182A2C] pr-2 sm:pr-4">
-            <div className="flex items-center space-x-2.5 border-r border-gray-300/80 pr-3">
-              <a href="https://www.instagram.com/websyar" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Websy" className="hover:text-[#556902] transition-colors"><InstagramIcon size={14} /></a>
-              <a href="https://www.facebook.com/share/18nU64kL9y/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Websy" className="hover:text-[#556902] transition-colors"><FacebookIcon size={14} /></a>
-              <a href="https://www.tiktok.com/@websyarg1" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Websy" className="hover:text-[#556902] transition-colors"><TikTokIcon size={14} /></a>
-              <a href="https://www.linkedin.com/company/websy-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Websy" className="hover:text-[#556902] transition-colors"><LinkedInIcon size={14} /></a>
+          <div className="flex items-center space-x-3 text-white/60 pr-2 sm:pr-4">
+            <div className="flex items-center space-x-2.5 border-r border-white/15 pr-3">
+              <a href="https://www.instagram.com/websyar" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Websy" className="hover:text-[#D9FB06] transition-colors"><InstagramIcon size={14} /></a>
+              <a href="https://www.facebook.com/share/18nU64kL9y/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Websy" className="hover:text-[#D9FB06] transition-colors"><FacebookIcon size={14} /></a>
+              <a href="https://www.tiktok.com/@websyarg1" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Websy" className="hover:text-[#D9FB06] transition-colors"><TikTokIcon size={14} /></a>
+              <a href="https://www.linkedin.com/company/websy-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Websy" className="hover:text-[#D9FB06] transition-colors"><LinkedInIcon size={14} /></a>
             </div>
 
             {/* Language Selector Dropdown */}
@@ -205,7 +196,7 @@ export const Navigation = () => {
               <button
                 onClick={toggleLanguageDropdown}
                 disabled={isLoading}
-                className="flex items-center gap-1.5 font-extrabold text-[10px] md:text-[11px] text-[#182A2C] hover:opacity-80 transition-opacity cursor-pointer uppercase tracking-tight py-1"
+                className="flex items-center gap-1.5 font-bold text-[10px] md:text-[11px] text-white/80 hover:text-white transition-colors cursor-pointer uppercase tracking-[0.12em] py-1"
                 aria-label="Seleccionar idioma"
                 aria-haspopup="listbox"
                 aria-expanded={isLanguageOpen}
@@ -215,7 +206,7 @@ export const Navigation = () => {
               </button>
 
               {isLanguageOpen && (
-                <div role="listbox" aria-label="Idioma" className="absolute right-0 top-full mt-1.5 w-48 bg-white rounded-none shadow-2xl border border-gray-200 overflow-hidden z-[100] py-1 animate-fadeIn">
+                <div role="listbox" aria-label="Idioma" className="absolute right-0 top-full mt-2 w-48 bg-white rounded-xl shadow-2xl border border-gray-200 overflow-hidden z-[100] py-1 animate-fadeIn">
                   {languages.map((lang) => (
                     <button
                       key={lang.code}
@@ -239,7 +230,7 @@ export const Navigation = () => {
       </div>
 
       {/* Main Nav Bar */}
-      <div className="w-full bg-white border-b shadow-sm" style={{ borderColor: '#f0f0f0' }}>
+      <div className="w-full bg-[#0B1210]/95 backdrop-blur-md border-b border-white/10">
         <div className="container">
           <div className="flex items-center justify-between py-2 md:py-3 h-[60px] md:h-[75px]">
             {/* Logo */}
@@ -255,10 +246,10 @@ export const Navigation = () => {
                 height="60"
               />
               <div className="flex flex-col">
-                <span className="text-xl md:text-2xl font-black tracking-tighter uppercase" style={{ color: '#182A2C', lineHeight: '0.8' }}>
+                <span className="text-xl md:text-2xl font-black tracking-tight uppercase text-white" style={{ lineHeight: '0.85' }}>
                   Websy
                 </span>
-                <span className="text-[8px] md:text-[10px] font-bold text-gray-400 tracking-widest">
+                <span className="mt-1 text-[8px] md:text-[9px] font-semibold uppercase text-white/45 tracking-[0.22em]">
                   {t('nav.tagline')}
                 </span>
               </div>
@@ -280,7 +271,7 @@ export const Navigation = () => {
                         e.preventDefault();
                         scrollToSection(item.href, item.isRoute, item.base);
                       }}
-                      className={`relative transition-all duration-300 font-bold text-sm px-4 py-3 group ${isActive ? 'text-[#d9fb06]' : 'text-[#182A2C] hover:text-[#d9fb06]'
+                      className={`relative transition-colors duration-300 font-semibold text-[13px] uppercase tracking-[0.12em] px-4 py-3 group ${isActive ? 'text-white' : 'text-white/65 hover:text-white'
                         }`}
                     >
                       {item.name}
@@ -299,22 +290,23 @@ export const Navigation = () => {
                   e.preventDefault();
                   scrollToSection(contactItem.href, contactItem.isRoute);
                 }}
-                className="ml-6 flex items-center justify-center bg-[#d9fb06] hover:bg-[#aeca04] text-[#182A2C] px-8 py-4 rounded-none font-bold text-sm transition-all shadow-lg hover:shadow-lime-100 tracking-wide"
+                className="group ml-4 flex items-center justify-center gap-2 rounded-full bg-[#D9FB06] px-6 py-3 text-[13px] font-bold uppercase tracking-[0.1em] text-[#0B1210] transition-colors hover:bg-white"
               >
-                {contactItem.name.toUpperCase()}
+                {contactItem.name}
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true" className="transition-transform group-hover:translate-x-0.5"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
               </a>
             </div>
 
             {/* Mobile/Tablet Menu Button - CIMA Style but Websy Colors */}
             <button
-              className="lg:hidden flex items-center justify-center w-12 h-12 bg-[#d9fb06] hover:bg-[#aeca04] text-[#182A2C] transition-all duration-300 ml-auto border-none shadow-sm"
+              className="lg:hidden flex items-center justify-center w-11 h-11 rounded-full bg-[#D9FB06] hover:bg-white text-[#0B1210] transition-colors duration-300 ml-auto border-none"
               onClick={(e) => {
                 e.stopPropagation();
                 setIsOpen(!isOpen);
               }}
               aria-label={t('nav.toggleMenu')}
             >
-              {isOpen ? <XIcon size={28} /> : <MenuIcon size={28} />}
+              {isOpen ? <XIcon size={22} /> : <MenuIcon size={22} />}
             </button>
           </div>
         </div>
@@ -326,7 +318,7 @@ export const Navigation = () => {
           {/* Background overlay */}
           <div
             className="absolute inset-0 backdrop-blur-xl"
-            style={{ backgroundColor: 'rgba(24, 42, 44, 0.98)', height: '100%', width: '100%' }}
+            style={{ backgroundColor: 'rgba(11, 18, 16, 0.98)', height: '100%', width: '100%' }}
             onClick={(e) => {
               e.stopPropagation();
               setIsOpen(false);

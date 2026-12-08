@@ -18,7 +18,7 @@ export const en = {
     hero: {
         title: 'Websites and systems that bring customers to your business',
         subtitle: 'Grow your business with custom development',
-        eyebrow: 'Web development and AI automation agency serving Argentina and Mexico',
+        eyebrow: 'Web development, systems and AI automation agency',
         description: 'Your website is designed by a technical team with a business mindset: we measure sales, not deliverables. Websites, online stores and automations that turn visits into customers.',
         brandTagline: 'development & technology',
         quoteCta: 'How much will my website cost?',

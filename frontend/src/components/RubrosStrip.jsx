@@ -18,25 +18,25 @@ const RUBRO_LINKS = {
 
 // Franja "Portafolio por rubro": rubros reales trabajados, cada uno enlazado a sus ejemplos.
 export const RubrosStrip = () => (
-  <section aria-labelledby="rubros-title" className="bg-[#182A2C] py-10 md:py-12">
+  <section aria-labelledby="rubros-title" className="border-y border-slate-200 bg-white py-10 md:py-12">
     <div className="container mx-auto px-5 lg:px-8 max-w-7xl flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10">
-      <h2 id="rubros-title" className="shrink-0 text-xs font-black uppercase tracking-[.22em] text-[#d9fb06]">
+      <h2 id="rubros-title" className="shrink-0 text-[11px] font-bold uppercase tracking-[.3em] text-[#1F4B46]">
         Rubros en los que ya trabajamos
       </h2>
       <ul className="flex flex-wrap gap-2.5">
         {RUBROS.map((rubro) => (
           <li key={rubro}>
             {RUBRO_LINKS[rubro] ? (
-              <Link to={RUBRO_LINKS[rubro]} className="block rounded-full border border-white/20 px-4 py-2 text-sm font-semibold text-white hover:border-[#d9fb06] hover:text-[#d9fb06] transition-colors">
+              <Link to={RUBRO_LINKS[rubro]} className="block rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-[#0B1210] transition-colors hover:border-[#0B1210] hover:bg-[#0B1210] hover:text-white">
                 {rubro}
               </Link>
             ) : (
-              <span className="block rounded-full border border-white/20 px-4 py-2 text-sm font-semibold text-white">{rubro}</span>
+              <span className="block rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-[#0B1210]">{rubro}</span>
             )}
           </li>
         ))}
         <li>
-          <Link to="/blog/pagina-web-para-hoteles-posadas-alojamientos-reservas-online" className="block rounded-full border border-white/20 px-4 py-2 text-sm font-semibold text-white hover:border-[#d9fb06] hover:text-[#d9fb06] transition-colors">
+          <Link to="/blog/pagina-web-para-hoteles-posadas-alojamientos-reservas-online" className="block rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-[#0B1210] transition-colors hover:border-[#0B1210] hover:bg-[#0B1210] hover:text-white">
             Hoteles y turismo
           </Link>
         </li>

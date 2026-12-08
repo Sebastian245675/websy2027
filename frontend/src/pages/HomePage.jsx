@@ -33,24 +33,6 @@ const BenefitsSection = React.lazy(() => {
 
 
 
-const AboutSection = React.lazy(() => {
-  const start = performance.now();
-  console.log('📥 [LAZY] Loading AboutSection...');
-  return import('../components/AboutSection').then(module => {
-    console.log('✅ [LAZY] AboutSection loaded in', Math.round(performance.now() - start), 'ms');
-    return { default: module.AboutSection };
-  });
-});
-
-const TestimonialsSection = React.lazy(() => {
-  const start = performance.now();
-  console.log('📥 [LAZY] Loading TestimonialsSection...');
-  return import('../components/TestimonialsSection').then(module => {
-    console.log('✅ [LAZY] TestimonialsSection loaded in', Math.round(performance.now() - start), 'ms');
-    return { default: module.TestimonialsSection };
-  });
-});
-
 const ContactSection = React.lazy(() => {
   const start = performance.now();
   console.log('📥 [LAZY] Loading ContactSection...');
@@ -99,23 +81,16 @@ export const HomePage = () => {
       />
       <HeroSection />
 
-      <ArchitectureDemoSection />
-
-      <LazyRenderSection rootMargin="100px" height="600px">
+      {/* Orden con la guía de diciembre 2026: proyectos reales primero, después servicios y cierre */}
+      <LazyRenderSection rootMargin="200px" height="900px">
         <Suspense fallback={<SectionLoader />}>
-          <AboutSection />
+          <PortfolioSection />
         </Suspense>
       </LazyRenderSection>
 
       <RubrosStrip />
 
-      <LazyRenderSection rootMargin="100px" height="300px">
-        <Suspense fallback={<SectionLoader />}>
-          <TestimonialsSection />
-        </Suspense>
-      </LazyRenderSection>
-
-      <LazyRenderSection rootMargin="50px" height="600px">
+      <LazyRenderSection rootMargin="100px" height="900px">
         <Suspense fallback={<SectionLoader />}>
           <BenefitsSection />
         </Suspense>
@@ -127,11 +102,7 @@ export const HomePage = () => {
         </Suspense>
       </LazyRenderSection>
 
-      <LazyRenderSection rootMargin="50px" height="600px">
-        <Suspense fallback={<SectionLoader />}>
-          <PortfolioSection />
-        </Suspense>
-      </LazyRenderSection>
+      <ArchitectureDemoSection />
 
       <LazyRenderSection rootMargin="200px" height="600px">
         <Suspense fallback={<SectionLoader />}>

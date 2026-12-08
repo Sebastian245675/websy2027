@@ -51,11 +51,15 @@ export const FAQSection = ({ items, title = 'Preguntas frecuentes', id = 'pregun
   return (
   <section id={id} className={`py-16 md:py-24 ${cards ? 'bg-[#faffdc] border-y border-[#d9fb06]/60' : 'bg-white'}`} style={cards ? { scrollMarginTop: '120px' } : undefined}>
     <div className="container mx-auto px-5 lg:px-8 max-w-4xl">
-      <div className="flex items-center gap-3 text-xs font-bold uppercase tracking-[.2em] text-[#52645d] mb-5">
-        <span className="h-2 w-2 rounded-full bg-[#d9fb06] ring-4 ring-[#d9fb06]/25" />
-        Antes de empezar
-      </div>
-      <h2 className="text-[30px] md:text-[42px] font-extrabold text-[#182A2C] leading-[1.1] tracking-tight mb-10">
+      {cards ? (
+        <div className="flex items-center gap-3 text-xs font-bold uppercase tracking-[.2em] text-[#52645d] mb-5">
+          <span className="h-2 w-2 rounded-full bg-[#d9fb06] ring-4 ring-[#d9fb06]/25" />
+          Antes de empezar
+        </div>
+      ) : (
+        <p className="mb-4 text-[11px] font-bold uppercase tracking-[.3em] text-[#1F4B46]">Antes de empezar</p>
+      )}
+      <h2 className={cards ? 'text-[30px] md:text-[42px] font-extrabold text-[#182A2C] leading-[1.1] tracking-tight mb-10' : 'text-4xl md:text-6xl font-black uppercase text-[#0B1210] leading-[0.95] tracking-[-0.03em] mb-10'}>
         {title}
       </h2>
 
@@ -65,7 +69,7 @@ export const FAQSection = ({ items, title = 'Preguntas frecuentes', id = 'pregun
             <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-lg md:text-xl font-bold text-[#182A2C] [&::-webkit-details-marker]:hidden">
               {q}
               <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-transform duration-300 group-open:rotate-45 ${
-                cards ? 'bg-[#182A2C] text-[#d9fb06] group-open:bg-[#d9fb06] group-open:text-[#182A2C]' : 'border border-slate-200 group-open:bg-[#d9fb06] group-open:border-[#d9fb06]'
+                cards ? 'bg-[#182A2C] text-[#d9fb06] group-open:bg-[#d9fb06] group-open:text-[#182A2C]' : 'border border-slate-200 group-open:bg-[#0B1210] group-open:border-[#0B1210] group-open:text-[#D9FB06]'
               }`}>
                 <Plus size={18} />
               </span>

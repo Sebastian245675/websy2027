@@ -1,118 +1,162 @@
-import React from 'react';
-import { Link, useNavigate } from 'react-router-dom';
-import {
-  ArrowRight, Globe, MessageSquare, Instagram, Bot, Smartphone, ShoppingBag,
-  TrendingUp, Zap, Cpu, Database, Sparkles, MapPin
-} from 'lucide-react';
-import { countryPageByCode, countryPages } from '../countryPages';
-import { COUNTRIES } from '../siteConfig';
+import React, { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Sparkles } from 'lucide-react';
+import { countryPages } from '../countryPages';
+import { caseResults, portfolio } from '../mockData';
 import { useLanguage } from '../LanguageContext';
 
-// Países de la franja inferior; los que tienen versión propia enlazan a ella
+// Héroe de websysrl.com con la guía de diciembre 2026 (estilo NexoSmart): fondo negro, título en
+// mayúsculas, sellos reales y, a la derecha, capturas reales de webs de clientes en marco de navegador,
+// con profundidad y un movimiento suave que sigue al cursor (nada se mueve con "reducir movimiento").
+
 const STRIP = countryPages.map(({ code, name, path }) => ({ code, name, path }));
+const isDemo = (p) => /demo|plantilla/i.test(`${p.id} ${p.title}`);
+const CLIENTS = portfolio.filter((p) => !isDemo(p)).length;
+const result = (id) => caseResults.find((r) => r.portfolioId === id);
 
-// Aviso sobre el título según el país del visitante (null = buscadores, prerender o Argentina).
-// Ocupa siempre el mismo alto para que el cambio de texto al detectar el país no mueva la página.
-const CountryPill = ({ country }) => {
-  const { currentLanguage } = useLanguage();
-  const page = countryPageByCode(country);
-  const other = !page && country && country !== 'AR' && COUNTRIES.find((c) => c.code === country);
-  const text = currentLanguage === 'en'
-    ? page ? `Web development for businesses in ${page.name}`
-      : other ? `We work remotely with businesses in ${other.name}`
-      : 'Projects delivered in Argentina, Colombia, Mexico and the United States'
-    : page ? page.pill
-      : other ? `Trabajamos a distancia con empresas de ${other.name}`
-      : 'Proyectos publicados en Argentina, Colombia, México y EE. UU.';
-  return (
-    <Link
-      to={page ? page.path : '/casos-de-exito'}
-      className="mb-6 inline-flex h-9 max-w-full items-center gap-2 rounded-full border border-[#d9fb06]/40 bg-white/5 px-4 text-xs sm:text-sm font-semibold text-white/90 backdrop-blur-sm transition-colors hover:border-[#d9fb06] hover:text-white"
-    >
-      <MapPin size={14} className="shrink-0 text-[#d9fb06]" />
-      <span className="truncate">{text}</span>
-      <ArrowRight size={14} className="shrink-0 text-[#d9fb06]" />
-    </Link>
-  );
-};
+// Las tres capturas del héroe: Estados Unidos, Argentina y Colombia (lo internacional primero)
+const SHOTS = [
+  { id: 'r-repuestos-24-7', host: '24-7rrepuestos.com.co', src: '/portfolio/r-repuestos-24-7-marketplace-de-repuesto.webp', alt: 'Marketplace de repuestos R. Repuestos 24/7, Colombia' },
+  { id: 3, host: 'regalaalgosrl.com', src: '/portfolio/regala-algo-srl.webp', alt: 'Tienda online de Regala Algo, Argentina' },
+  { id: 9, host: 'stlgoldlandscaping.com', src: '/portfolio/stl-gold-landscaping.webp', alt: 'Web de STL Gold Landscaping, Estados Unidos' },
+];
 
-export const HeroSection = ({ country = null }) => {
+const Frame = ({ shot, className = '', eager = false }) => (
+  <div className={`overflow-hidden rounded-[14px] border border-white/10 bg-[#12211E] shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)] ${className}`}>
+    <div className="flex items-center gap-2 border-b border-white/[0.07] bg-[#0f1a18] px-3 py-2">
+      <span className="h-2 w-2 rounded-full bg-[#ff5f57]" /><span className="h-2 w-2 rounded-full bg-[#febc2e]" /><span className="h-2 w-2 rounded-full bg-[#28c840]" />
+      <span className="ml-2 flex min-w-0 items-center gap-1.5 truncate rounded-full bg-white/[0.06] px-2.5 py-0.5 text-[10px] text-white/55">
+        <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>
+        {shot.host}
+      </span>
+    </div>
+    <img src={shot.src} alt={shot.alt} width="1200" height="750" loading={eager ? 'eager' : 'lazy'} decoding="async" className="block aspect-[16/10] w-full object-cover object-top" />
+  </div>
+);
+
+const Seal = ({ value, label }) => (
+  <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-3 py-3.5 backdrop-blur-sm sm:px-4">
+    <div className="text-xl font-black tracking-tight text-white md:text-2xl">{value}</div>
+    <div className="mt-0.5 text-[10px] font-semibold uppercase leading-snug tracking-[0.1em] text-white/50 sm:tracking-[0.16em]">{label}</div>
+  </div>
+);
+
+export const HeroSection = () => {
   const { currentLanguage, t } = useLanguage();
-  const navigate = useNavigate();
-  // El país del visitante va primero en la franja
-  const strip = [...STRIP].sort((a, b) => (b.code === country) - (a.code === country));
+  const en = currentLanguage === 'en';
+  const stage = useRef(null);
 
-  const automationLabels = t('hero.automationLabels');
-  const productLabels = t('hero.productLabels');
-  const colUpItems = [
-    { label: automationLabels[0], icon: MessageSquare, badge: 'AI 24/7' },
-    { label: automationLabels[1], icon: Instagram, badge: 'Auto' },
-    { label: automationLabels[2], icon: Zap, badge: 'Flows' },
-    { label: automationLabels[3], icon: Bot, badge: 'AI Engine' },
-    { label: automationLabels[4], icon: Cpu, badge: 'AI' },
-  ];
+  // El conjunto de capturas se inclina hacia el cursor (solo con mouse y sin "reducir movimiento")
+  useEffect(() => {
+    const el = stage.current;
+    if (!el || !window.matchMedia('(pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    let frame = 0;
+    const onMove = (e) => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const x = e.clientX / window.innerWidth - 0.5;
+        const y = e.clientY / window.innerHeight - 0.5;
+        el.style.setProperty('--rx', `${(-y * 6).toFixed(2)}deg`);
+        el.style.setProperty('--ry', `${(x * 8).toFixed(2)}deg`);
+      });
+    };
+    window.addEventListener('pointermove', onMove, { passive: true });
+    return () => { cancelAnimationFrame(frame); window.removeEventListener('pointermove', onMove); };
+  }, []);
 
-  const colDownItems = [
-    { label: productLabels[0], icon: Globe, badge: 'Top Design' },
-    { label: productLabels[1], icon: ShoppingBag, badge: currentLanguage === 'en' ? 'Sales' : 'Ventas' },
-    { label: productLabels[2], icon: Smartphone, badge: 'Mobile' },
-    { label: productLabels[3], icon: TrendingUp, badge: currentLanguage === 'en' ? 'Traffic' : 'Tráfico' },
-    { label: productLabels[4], icon: Database, badge: currentLanguage === 'en' ? 'Custom' : 'A Medida' },
-  ];
+  // La palabra clave del título va en lima
+  const title = t('hero.title');
+  const parts = title.split(/(clientes|customers)/i);
+  const stl = result(9);
+  const regala = result(3);
 
   return (
-    <section id="inicio" className="relative w-full min-h-screen flex flex-col justify-start sm:justify-center items-center bg-[#182A2C] text-white overflow-hidden pb-16">
-      <div className="hidden xl:flex absolute inset-y-0 right-2 lg:right-4 h-full flex-row gap-2.5 items-center overflow-hidden pointer-events-none z-20 opacity-90">
-        <div className="flex flex-col gap-3 overflow-hidden h-full">
-          <div className="flex flex-col gap-3 animate-marquee-v-up shrink-0">
-            {[...colUpItems, ...colUpItems, ...colUpItems, ...colUpItems, ...colUpItems, ...colUpItems].map((item, idx) => {
-              const IconComp = item.icon;
-              return <div key={idx} className="py-1.5 px-2 flex items-center gap-2.5 w-40 shrink-0 transition-opacity hover:opacity-100 opacity-80"><div className="w-6 h-6 rounded-md bg-[#d9fb06]/20 flex items-center justify-center text-[#d9fb06] shrink-0"><IconComp size={13} /></div><div className="flex flex-col min-w-0"><span className="text-[11px] font-bold text-white tracking-tight truncate leading-tight">{item.label}</span><span className="text-[8px] font-black text-[#d9fb06] uppercase tracking-widest leading-none mt-0.5">{item.badge}</span></div></div>;
-            })}
+    <section id="inicio" className="relative isolate overflow-hidden bg-[#0B1210] text-white">
+      <style>{`
+        .hero-grid { background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); background-size: 72px 72px; -webkit-mask-image: radial-gradient(70% 60% at 70% 35%, #000 20%, transparent 75%); mask-image: radial-gradient(70% 60% at 70% 35%, #000 20%, transparent 75%); }
+        .hero-stage { transform: perspective(1400px) rotateX(var(--rx, 4deg)) rotateY(var(--ry, -8deg)); transition: transform .6s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
+        @keyframes hero-float { 0%,100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-10px,0); } }
+        @keyframes hero-glow { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: .8; transform: scale(1.08); } }
+        @keyframes hero-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+        .hero-float-a { animation: hero-float 7s ease-in-out infinite; }
+        .hero-float-b { animation: hero-float 8s ease-in-out -2s infinite; }
+        .hero-float-c { animation: hero-float 9s ease-in-out -4s infinite; }
+        .hero-glow { animation: hero-glow 9s ease-in-out infinite; }
+        .hero-in { animation: hero-in .8s cubic-bezier(.2,.7,.2,1) both; }
+        @media (prefers-reduced-motion: reduce) { .hero-float-a, .hero-float-b, .hero-float-c, .hero-glow, .hero-in { animation: none; } .hero-stage { transition: none; } }
+      `}</style>
+
+      {/* Fondo: cuadrícula fina, brillo lima y verde petróleo */}
+      <div aria-hidden="true" className="hero-grid pointer-events-none absolute inset-0 -z-10" />
+      <div aria-hidden="true" className="hero-glow pointer-events-none absolute -right-40 -top-40 -z-10 h-[640px] w-[640px] rounded-full bg-[radial-gradient(closest-side,rgba(217,251,6,0.16),transparent)]" />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-56 -left-40 -z-10 h-[620px] w-[620px] rounded-full bg-[radial-gradient(closest-side,rgba(31,75,70,0.75),transparent)]" />
+
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 px-5 pb-16 pt-[150px] sm:px-6 md:pt-[170px] lg:grid-cols-[1.08fr_1fr] lg:gap-10 lg:px-8 lg:pb-24">
+        {/* Texto */}
+        <div className="hero-in min-w-0">
+          <p className="inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">
+            <span className="relative flex h-2 w-2 shrink-0"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#D9FB06] opacity-60 motion-reduce:hidden" /><span className="relative inline-flex h-2 w-2 rounded-full bg-[#D9FB06]" /></span>
+            <span className="truncate">{t('hero.eyebrow')}</span>
+          </p>
+
+          <h1 className="mt-7 text-[40px] font-black uppercase leading-[0.95] tracking-[-0.035em] sm:text-6xl lg:text-[58px] xl:text-[66px]">
+            {parts.map((part, i) => (/^(clientes|customers)$/i.test(part)
+              ? <span key={i} className="text-[#D9FB06]">{part}</span>
+              : <React.Fragment key={i}>{part}</React.Fragment>))}
+          </h1>
+
+          <p className="mt-7 max-w-xl text-base leading-relaxed text-white/65 md:text-lg">{t('hero.description')}</p>
+
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Link to="/cotizador" className="group inline-flex items-center justify-center gap-3 whitespace-nowrap rounded-full bg-[#D9FB06] px-7 py-4 text-sm font-bold uppercase tracking-[0.1em] text-[#0B1210] transition-colors hover:bg-white">
+              {t('hero.quoteCta')}
+              <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+            </Link>
+            <Link to="/auditoria-gratis" className="group inline-flex flex-col items-center justify-center rounded-full border border-white/20 px-7 py-3 text-center transition-colors hover:border-[#D9FB06]">
+              <span className="flex items-center gap-2 whitespace-nowrap text-sm font-bold uppercase tracking-[0.1em] text-white"><Sparkles size={15} className="text-[#D9FB06]" />{t('hero.auditCta')}</span>
+              <span className="text-[11px] text-white/50">{t('hero.auditDetail')}</span>
+            </Link>
+          </div>
+
+          <div className="mt-10 grid max-w-xl grid-cols-3 gap-2.5 sm:gap-3">
+            <Seal value={CLIENTS} label={en ? 'Client projects' : 'Proyectos de clientes'} />
+            <Seal value="4" label={en ? 'Countries' : 'Países'} />
+            <Seal value={en ? '1 day' : '1 día'} label={en ? 'To reply' : 'De respuesta'} />
           </div>
         </div>
-        <div className="flex flex-col gap-3 overflow-hidden h-full">
-          <div className="flex flex-col gap-3 animate-marquee-v-down shrink-0">
-            {[...colDownItems, ...colDownItems, ...colDownItems, ...colDownItems, ...colDownItems, ...colDownItems].map((item, idx) => {
-              const IconComp = item.icon;
-              return <div key={idx} className="py-1.5 px-2 flex items-center gap-2.5 w-40 shrink-0 transition-opacity hover:opacity-100 opacity-70"><div className="w-6 h-6 rounded-md bg-white/15 flex items-center justify-center text-white shrink-0"><IconComp size={13} /></div><div className="flex flex-col min-w-0"><span className="text-[11px] font-bold text-white tracking-tight truncate leading-tight">{item.label}</span><span className="text-[8px] font-black text-gray-400 uppercase tracking-widest leading-none mt-0.5">{item.badge}</span></div></div>;
-            })}
+
+        {/* Capturas reales con profundidad */}
+        <div className="relative mx-auto w-full min-w-0 max-w-[640px] lg:max-w-none">
+          <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[70%] w-[80%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#D9FB06]/10 blur-[90px]" />
+          <div ref={stage} className="hero-stage relative aspect-[1/0.86]">
+            <div className="hero-float-c absolute right-0 top-0 w-[68%] opacity-70"><Frame shot={SHOTS[0]} /></div>
+            <div className="hero-float-b absolute left-0 top-[18%] w-[70%] opacity-90"><Frame shot={SHOTS[1]} /></div>
+            <div className="hero-float-a absolute bottom-0 right-[6%] w-[74%]"><Frame shot={SHOTS[2]} eager /></div>
+
+            {stl && (
+              <div className="hero-float-b absolute -left-2 bottom-[10%] z-10 rounded-2xl bg-[#D9FB06] px-4 py-3 text-[#0B1210] shadow-[0_20px_40px_-15px_rgba(217,251,6,0.45)] sm:-left-4">
+                <div className="text-lg font-black leading-none sm:text-xl">{stl.metric}</div>
+                <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] opacity-70">{en ? 'Net revenue · USA' : 'Facturación · EE. UU.'}</div>
+              </div>
+            )}
+            {regala && (
+              <div className="hero-float-c absolute right-[2%] top-[6%] z-10 hidden rounded-2xl border border-white/15 bg-[#12211E]/90 px-4 py-3 backdrop-blur-md sm:block">
+                <div className="text-lg font-black leading-none text-white">{regala.metric}</div>
+                <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-white/55">{en ? 'In sales · Argentina' : 'En ventas · Argentina'}</div>
+              </div>
+            )}
           </div>
         </div>
       </div>
 
-      <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Outfit:wght@800;900&display=swap');
-        .font-brand-bold { font-family: 'Outfit', sans-serif; }
-        .font-cursive { font-family: 'Caveat', cursive; }
-        @keyframes marquee-vertical-up { 0% { transform: translateY(0%); } 100% { transform: translateY(-50%); } }
-        @keyframes marquee-vertical-down { 0% { transform: translateY(-50%); } 100% { transform: translateY(0%); } }
-        .animate-marquee-v-up { animation: marquee-vertical-up 55s linear infinite; }
-        .animate-marquee-v-down { animation: marquee-vertical-down 55s linear infinite; }
-        #inicio { padding-top: 195px !important; }
-        @media (min-width: 640px) { #inicio { padding-top: 130px !important; } }
-      `}</style>
-
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-[#244246]/60 via-[#182A2C]/90 to-[#0e1b1d] pointer-events-none" />
-      <div className="container mx-auto px-4 relative z-20 text-center flex flex-col items-center justify-center max-w-5xl">
-        <CountryPill country={country} />
-        <div aria-hidden="true" className="font-brand-bold text-7xl sm:text-9xl lg:text-[160px] font-black text-white leading-none tracking-tight uppercase drop-shadow-2xl">WEBSY</div>
-        <p aria-hidden="true" className="font-cursive text-4xl sm:text-6xl lg:text-7xl text-[#d9fb06] -mt-2 sm:-mt-6 lg:-mt-10 mb-6 sm:mb-8 font-normal tracking-wide drop-shadow-lg rotate-[-2deg]">{t('hero.brandTagline')}</p>
-        <h1 className="max-w-[44rem] text-3xl sm:text-5xl lg:text-[3.4rem] font-black text-white leading-[1.08] tracking-tight mb-4">{t('hero.title')}</h1>
-        <p className="mb-6 text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-[#d9fb06]">{t('hero.eyebrow')}</p>
-        <p className="max-w-3xl text-base sm:text-xl text-gray-100 font-medium leading-relaxed mb-10 opacity-95">{t('hero.description')}</p>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-          <button onClick={() => navigate('/cotizador')} className="w-full sm:w-auto bg-[#d9fb06] hover:bg-white text-[#182A2C] font-black px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.15em] transition-all duration-300 shadow-2xl hover:scale-105 flex items-center justify-center gap-3 group"><span>{t('hero.quoteCta')}</span><ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" /></button>
-          <button onClick={() => navigate('/auditoria-gratis')} className="w-full sm:w-auto bg-black/50 hover:bg-black/80 text-white font-black px-8 py-3.5 text-xs sm:text-sm border border-[#d9fb06]/60 hover:border-[#d9fb06] backdrop-blur-md transition-all duration-300 hover:scale-105 flex flex-col items-center justify-center group"><div className="flex items-center gap-2 uppercase tracking-[0.15em] text-white group-hover:text-[#d9fb06] transition-colors"><Sparkles size={16} className="text-[#d9fb06]" /><span>{t('hero.auditCta')}</span></div><span className="text-[11px] font-medium text-gray-300 normal-case tracking-normal opacity-90 mt-0.5">{t('hero.auditDetail')}</span></button>
-        </div>
-        <div className="mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center justify-center gap-6 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-white/70">
-          {strip.map((c, i) => (
-            <React.Fragment key={c.code}>
-              {i > 0 && <span aria-hidden="true">•</span>}
-              {c.path
-                ? <Link to={c.path} className={`hover:text-[#d9fb06] transition-colors ${c.code === country ? 'text-[#d9fb06]' : ''}`}>{currentLanguage === 'en' && c.code === 'MX' ? 'Mexico' : currentLanguage === 'en' && c.code === 'US' ? 'United States' : c.name}</Link>
-                : <span className={c.code === country ? 'text-[#d9fb06]' : ''}>{c.name}</span>}
-            </React.Fragment>
+      {/* Países */}
+      <div className="border-t border-white/[0.07]">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-8 gap-y-3 px-5 py-6 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/45 sm:px-6 lg:justify-between lg:px-8">
+          <span className="text-white/30">{en ? 'Projects published in' : 'Proyectos publicados en'}</span>
+          {STRIP.map((c) => (
+            <Link key={c.code} to={c.path} className="transition-colors hover:text-white">
+              {en && c.code === 'MX' ? 'Mexico' : en && c.code === 'US' ? 'United States' : c.name}
+            </Link>
           ))}
         </div>
       </div>

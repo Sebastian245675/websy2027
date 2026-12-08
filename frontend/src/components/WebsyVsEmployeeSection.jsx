@@ -45,11 +45,8 @@ export const WebsyVsEmployeeSection = () => {
       <div className="container mx-auto px-5 lg:px-8 max-w-6xl">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 lg:mb-12">
           <div className="max-w-2xl">
-            <div className="flex items-center gap-3 text-xs font-bold uppercase tracking-[.2em] text-[#52645d] mb-5">
-              <span className="h-2 w-2 rounded-full bg-[#d9fb06] ring-4 ring-[#d9fb06]/25" />
-              Costos
-            </div>
-            <h2 className="text-[32px] md:text-[42px] font-extrabold text-[#182A2C] leading-[1.1] tracking-tight">
+            <p className="mb-4 text-[11px] font-bold uppercase tracking-[.3em] text-[#1F4B46]">Costos</p>
+            <h2 className="text-4xl md:text-6xl font-black uppercase text-[#0B1210] leading-[0.95] tracking-[-0.03em]">
               Websy vs. un empleado
             </h2>
           </div>
@@ -59,7 +56,7 @@ export const WebsyVsEmployeeSection = () => {
         </div>
 
         {/* Desktop table */}
-        <div className="hidden md:block overflow-hidden rounded-2xl border border-slate-200">
+        <div className="hidden md:block overflow-hidden rounded-[22px] border border-slate-200">
           <table className="w-full text-left">
             <thead>
               <tr className="text-xs font-black uppercase tracking-[.16em]">
@@ -67,18 +64,18 @@ export const WebsyVsEmployeeSection = () => {
                 <th scope="col" className="w-[36%] px-6 py-5 bg-[#f8fafc] text-slate-500">
                   <span className="inline-flex items-center gap-2"><UserRound size={15} /> Con un empleado</span>
                 </th>
-                <th scope="col" className="w-[36%] px-6 py-5 bg-[#182A2C] text-[#d9fb06]">Con Websy</th>
+                <th scope="col" className="w-[36%] px-6 py-5 bg-[#0B1210] text-[#D9FB06]">Con Websy</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
               {rows.map((row) => (
                 <tr key={row.task} className="align-top">
-                  <th scope="row" className="px-6 py-6 text-lg font-bold text-[#182A2C]">{row.task}</th>
+                  <th scope="row" className="px-6 py-6 text-lg font-bold text-[#0B1210]">{row.task}</th>
                   <td className="px-6 py-6 text-[15px] leading-relaxed text-slate-600">
                     {row.employee}
                     <Cost value={row.employeeCost} />
                   </td>
-                  <td className="px-6 py-6 text-[15px] leading-relaxed text-[#182A2C] font-medium bg-[#d9fb06]/10">
+                  <td className="px-6 py-6 text-[15px] leading-relaxed text-white font-medium bg-[#12211E]">
                     {row.websy}
                     <Cost value={row.websyCost} />
                   </td>
@@ -98,8 +95,8 @@ export const WebsyVsEmployeeSection = () => {
                 {row.employee}
                 <Cost value={row.employeeCost} />
               </div>
-              <div className="px-5 py-4 text-sm text-[#182A2C] font-medium bg-[#d9fb06]/15">
-                <span className="block text-[10px] font-black uppercase tracking-[.16em] text-[#52645d] mb-1">Con Websy</span>
+              <div className="px-5 py-4 text-sm text-white font-medium bg-[#12211E]">
+                <span className="block text-[10px] font-black uppercase tracking-[.16em] text-[#D9FB06] mb-1">Con Websy</span>
                 {row.websy}
                 <Cost value={row.websyCost} />
               </div>
@@ -110,7 +107,7 @@ export const WebsyVsEmployeeSection = () => {
         <div className="mt-10 flex justify-center">
           <button
             onClick={() => navigate('/auditoria-gratis')}
-            className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#182A2C] px-8 py-4 text-[15px] font-bold text-white transition-colors hover:bg-black"
+            className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#0B1210] px-8 py-4 text-sm font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#1F4B46]"
           >
             Calcular cuánto ahorra mi empresa
             <ArrowRight size={18} className="text-[#d9fb06] transition-transform group-hover:translate-x-1" />
