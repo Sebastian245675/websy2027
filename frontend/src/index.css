@@ -7,6 +7,8 @@
 body {
     margin: 0;
     font-family: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background-color: #F7F7F4;
+    color: #26251E;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }

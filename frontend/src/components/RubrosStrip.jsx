@@ -18,25 +18,25 @@ const RUBRO_LINKS = {
 
 // Franja "Portafolio por rubro": rubros reales trabajados, cada uno enlazado a sus ejemplos.
 export const RubrosStrip = () => (
-  <section aria-labelledby="rubros-title" className="border-y border-slate-200 bg-white py-10 md:py-12">
-    <div className="container mx-auto px-5 lg:px-8 max-w-7xl flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10">
-      <h2 id="rubros-title" className="shrink-0 text-[11px] font-bold uppercase tracking-[.3em] text-[#1F4B46]">
+  <section aria-labelledby="rubros-title" className="border-t border-[#26251E]/[0.08] bg-[#F7F7F4] py-10 md:py-12">
+    <div className="mx-auto max-w-[1300px] px-5 sm:px-8 flex flex-col lg:flex-row lg:items-baseline gap-4 lg:gap-10">
+      <h2 id="rubros-title" className="shrink-0 text-[14px] font-normal text-[#26251E]/55">
         Rubros en los que ya trabajamos
       </h2>
-      <ul className="flex flex-wrap gap-2.5">
+      <ul className="flex flex-wrap gap-x-6 gap-y-2">
         {RUBROS.map((rubro) => (
           <li key={rubro}>
             {RUBRO_LINKS[rubro] ? (
-              <Link to={RUBRO_LINKS[rubro]} className="block rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-[#0B1210] transition-colors hover:border-[#0B1210] hover:bg-[#0B1210] hover:text-white">
+              <Link to={RUBRO_LINKS[rubro]} className="block text-[15px] text-[#26251E]/80 transition-colors hover:text-[#26251E] hover:underline hover:underline-offset-4">
                 {rubro}
               </Link>
             ) : (
-              <span className="block rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-[#0B1210]">{rubro}</span>
+              <span className="block text-[15px] text-[#26251E]/80">{rubro}</span>
             )}
           </li>
         ))}
         <li>
-          <Link to="/blog/pagina-web-para-hoteles-posadas-alojamientos-reservas-online" className="block rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-[#0B1210] transition-colors hover:border-[#0B1210] hover:bg-[#0B1210] hover:text-white">
+          <Link to="/blog/pagina-web-para-hoteles-posadas-alojamientos-reservas-online" className="block text-[15px] text-[#26251E]/80 transition-colors hover:text-[#26251E] hover:underline hover:underline-offset-4">
             Hoteles y turismo
           </Link>
         </li>

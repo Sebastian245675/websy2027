@@ -168,27 +168,26 @@ export const Navigation = () => {
     <nav className="fixed top-0 w-full z-50">
       {/* Franja superior (guía de diciembre 2026: menú oscuro, nunca texto lima sobre fondo claro) */}
       {/* Sin overflow-hidden: recortaba el desplegable de idiomas y al hacer clic no se veía nada */}
-      <div className="w-full text-white relative h-[50px] md:h-[40px] bg-[#0B1210] border-b border-white/[0.07]">
+      <div className="w-full relative h-[50px] md:h-[40px] bg-[#F7F7F4]">
 
         <div className="container relative z-20 h-full flex justify-between items-center text-[10px] md:text-[11px] font-black tracking-tighter sm:tracking-wider">
-          <div className="flex items-center space-x-2 pl-2 sm:pl-4 text-white/75">
+          <div className="flex items-center space-x-2 pl-2 sm:pl-4 text-[#26251E]/60">
             <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" data-wa-location="encabezado" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-              <div className="bg-white/10 p-1.5 rounded-full text-[#D9FB06]">
+              <div className="p-1 text-[#26251E]/50">
                 <PhoneIcon size={12} />
               </div>
-              <div className="flex flex-col leading-[1.1]">
-                <span className="opacity-60 text-[8px] tracking-[0.2em]">WHATSAPP</span>
-                <span className="font-semibold text-white tracking-wide">{regionalContact.phoneDisplay}</span>
+              <div className="flex items-center leading-none">
+                <span className="whitespace-nowrap text-[12px] font-normal tracking-normal"><span className="hidden sm:inline">WhatsApp </span><span className="text-[#26251E]">{regionalContact.phoneDisplay}</span></span>
               </div>
             </a>
           </div>
 
-          <div className="flex items-center space-x-3 text-white/60 pr-2 sm:pr-4">
-            <div className="flex items-center space-x-2.5 border-r border-white/15 pr-3">
-              <a href="https://www.instagram.com/websyar" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Websy" className="hover:text-[#D9FB06] transition-colors"><InstagramIcon size={14} /></a>
-              <a href="https://www.facebook.com/share/18nU64kL9y/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Websy" className="hover:text-[#D9FB06] transition-colors"><FacebookIcon size={14} /></a>
-              <a href="https://www.tiktok.com/@websyarg1" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Websy" className="hover:text-[#D9FB06] transition-colors"><TikTokIcon size={14} /></a>
-              <a href="https://www.linkedin.com/company/websy-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Websy" className="hover:text-[#D9FB06] transition-colors"><LinkedInIcon size={14} /></a>
+          <div className="flex items-center space-x-3 text-[#26251E]/50 pr-2 sm:pr-4">
+            <div className="flex items-center space-x-2.5 border-r border-[#26251E]/15 pr-3">
+              <a href="https://www.instagram.com/websyar" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Websy" className="hover:text-[#26251E] transition-colors"><InstagramIcon size={14} /></a>
+              <a href="https://www.facebook.com/share/18nU64kL9y/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Websy" className="hover:text-[#26251E] transition-colors"><FacebookIcon size={14} /></a>
+              <a href="https://www.tiktok.com/@websyarg1" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Websy" className="hover:text-[#26251E] transition-colors"><TikTokIcon size={14} /></a>
+              <a href="https://www.linkedin.com/company/websy-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Websy" className="hover:text-[#26251E] transition-colors"><LinkedInIcon size={14} /></a>
             </div>
 
             {/* Language Selector Dropdown */}
@@ -196,7 +195,7 @@ export const Navigation = () => {
               <button
                 onClick={toggleLanguageDropdown}
                 disabled={isLoading}
-                className="flex items-center gap-1.5 font-bold text-[10px] md:text-[11px] text-white/80 hover:text-white transition-colors cursor-pointer uppercase tracking-[0.12em] py-1"
+                className="flex items-center gap-1.5 text-[12px] text-[#26251E]/70 hover:text-[#26251E] transition-colors cursor-pointer py-1"
                 aria-label="Seleccionar idioma"
                 aria-haspopup="listbox"
                 aria-expanded={isLanguageOpen}
@@ -230,7 +229,7 @@ export const Navigation = () => {
       </div>
 
       {/* Main Nav Bar */}
-      <div className="w-full bg-[#0B1210]/95 backdrop-blur-md border-b border-white/10">
+      <div className="w-full bg-[#F7F7F4]/95 backdrop-blur-md border-b border-[#26251E]/[0.08]">
         <div className="container">
           <div className="flex items-center justify-between py-2 md:py-3 h-[60px] md:h-[75px]">
             {/* Logo */}
@@ -241,16 +240,13 @@ export const Navigation = () => {
               <img
                 src="/websy-logo.png"
                 alt="Websy"
-                className="h-10 md:h-14 w-auto object-contain"
+                className="h-9 md:h-10 w-auto object-contain"
                 width="60"
                 height="60"
               />
               <div className="flex flex-col">
-                <span className="text-xl md:text-2xl font-black tracking-tight uppercase text-white" style={{ lineHeight: '0.85' }}>
+                <span className="text-lg md:text-xl font-bold tracking-[0.04em] uppercase text-[#26251E]" style={{ lineHeight: '1' }}>
                   Websy
-                </span>
-                <span className="mt-1 text-[8px] md:text-[9px] font-semibold uppercase text-white/45 tracking-[0.22em]">
-                  {t('nav.tagline')}
                 </span>
               </div>
             </div>
@@ -271,12 +267,10 @@ export const Navigation = () => {
                         e.preventDefault();
                         scrollToSection(item.href, item.isRoute, item.base);
                       }}
-                      className={`relative transition-colors duration-300 font-semibold text-[13px] uppercase tracking-[0.12em] px-4 py-3 group ${isActive ? 'text-white' : 'text-white/65 hover:text-white'
+                      className={`relative transition-colors duration-200 text-[15px] px-4 py-3 ${isActive ? 'text-[#26251E]' : 'text-[#26251E]/70 hover:text-[#26251E]'
                         }`}
                     >
                       {item.name}
-                      <span className={`absolute bottom-2 left-4 right-4 h-0.5 bg-[#d9fb06] transition-transform duration-300 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
-                        }`} />
                     </a>
                   );
                 })}
@@ -290,16 +284,15 @@ export const Navigation = () => {
                   e.preventDefault();
                   scrollToSection(contactItem.href, contactItem.isRoute);
                 }}
-                className="group ml-4 flex items-center justify-center gap-2 rounded-full bg-[#D9FB06] px-6 py-3 text-[13px] font-bold uppercase tracking-[0.1em] text-[#0B1210] transition-colors hover:bg-white"
+                className="ml-4 flex items-center justify-center rounded-full bg-[#26251E] px-5 py-2.5 text-[15px] text-[#F7F7F4] transition-colors hover:bg-black"
               >
                 {contactItem.name}
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true" className="transition-transform group-hover:translate-x-0.5"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
               </a>
             </div>
 
             {/* Mobile/Tablet Menu Button - CIMA Style but Websy Colors */}
             <button
-              className="lg:hidden flex items-center justify-center w-11 h-11 rounded-full bg-[#D9FB06] hover:bg-white text-[#0B1210] transition-colors duration-300 ml-auto border-none"
+              className="lg:hidden flex items-center justify-center w-10 h-10 rounded-full text-[#26251E] hover:bg-[#26251E]/[0.07] transition-colors duration-200 ml-auto border-none"
               onClick={(e) => {
                 e.stopPropagation();
                 setIsOpen(!isOpen);
@@ -318,7 +311,7 @@ export const Navigation = () => {
           {/* Background overlay */}
           <div
             className="absolute inset-0 backdrop-blur-xl"
-            style={{ backgroundColor: 'rgba(11, 18, 16, 0.98)', height: '100%', width: '100%' }}
+            style={{ backgroundColor: 'rgba(247, 247, 244, 0.99)', height: '100%', width: '100%' }}
             onClick={(e) => {
               e.stopPropagation();
               setIsOpen(false);
@@ -331,9 +324,9 @@ export const Navigation = () => {
             style={{ height: '100vh', width: '100vw' }}
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="w-full max-w-2xl mx-auto px-6 py-8 pt-32 pb-12 min-h-full flex flex-col justify-center">
+            <div className="w-full max-w-2xl mx-auto px-6 pt-32 pb-12 min-h-full flex flex-col">
               {/* Navigation items */}
-              <div className="space-y-4 mb-20">
+              <div className="mb-12">
                 {navItems.map((item, index) => {
                   const sectionId = item.href.replace('#', '');
                   const isActive = activeSection === sectionId;
@@ -347,14 +340,10 @@ export const Navigation = () => {
                         e.stopPropagation();
                         scrollToSection(item.href, item.isRoute, item.base);
                       }}
-                      className={`block w-full text-right px-8 py-4 text-2xl md:text-4xl font-black uppercase tracking-tighter transition-all duration-300 ${
-                        isActive ? 'text-[#d9fb06] border-r-8' : 'text-white hover:text-[#d9fb06] hover:border-r-8'
+                      className={`block w-full text-left px-2 py-3 text-2xl md:text-3xl font-normal tracking-[-0.01em] border-b border-[#26251E]/[0.08] transition-colors duration-200 ${
+                        isActive ? 'text-[#26251E]' : 'text-[#26251E]/75 hover:text-[#26251E]'
                       }`}
-                      style={{
-                        animationDelay: `${index * 0.1}s`,
-                        borderRightColor: isActive ? '#d9fb06' : 'transparent',
-                        opacity: 0.9
-                      }}
+
                     >
                       {item.name}
                     </a>
@@ -375,14 +364,10 @@ export const Navigation = () => {
                         e.stopPropagation();
                         scrollToSection(contactItem.href, contactItem.isRoute);
                       }}
-                      className={`block w-full text-right px-8 py-4 text-2xl md:text-4xl font-black uppercase tracking-tighter transition-all duration-300 ${
-                        isActive ? 'text-[#d9fb06] border-r-8' : 'text-white hover:text-[#d9fb06] hover:border-r-8'
+                      className={`block w-full text-left px-2 py-3 text-2xl md:text-3xl font-normal tracking-[-0.01em] border-b border-[#26251E]/[0.08] transition-colors duration-200 ${
+                        isActive ? 'text-[#26251E]' : 'text-[#26251E]/75 hover:text-[#26251E]'
                       }`}
-                      style={{
-                        animationDelay: `${navItems.length * 0.1}s`,
-                        borderRightColor: isActive ? '#d9fb06' : 'transparent',
-                        opacity: 0.9
-                      }}
+
                     >
                       {contactItem.name}
                     </a>
@@ -391,8 +376,8 @@ export const Navigation = () => {
               </div>
 
               {/* Mobile Language Selector */}
-              <div className="border-t pt-8" style={{ borderColor: 'rgba(255,255,255,0.18)' }}>
-                <p className="mb-4 text-right text-xs font-black uppercase tracking-[0.2em] text-white/60">
+              <div className="pt-2">
+                <p className="mb-3 text-sm text-[#26251E]/55">
                   {currentLanguage === 'es' ? 'Idioma' : 'Language'}
                 </p>
                 <div className="grid grid-cols-2 gap-3" role="listbox" aria-label="Idioma">
@@ -404,10 +389,10 @@ export const Navigation = () => {
                       aria-selected={currentLanguage === lang.code}
                       disabled={isLoading}
                       onClick={() => handleLanguageChange(lang)}
-                      className={`border px-4 py-3 text-sm font-black uppercase tracking-wider transition-colors ${
+                      className={`rounded-full border px-4 py-2.5 text-sm transition-colors ${
                         currentLanguage === lang.code
-                          ? 'border-[#d9fb06] bg-[#d9fb06] text-[#182A2C]'
-                          : 'border-white/30 text-white hover:border-[#d9fb06] hover:text-[#d9fb06]'
+                          ? 'border-[#26251E] bg-[#26251E] text-[#F7F7F4]'
+                          : 'border-[#26251E]/20 text-[#26251E] hover:border-[#26251E]'
                       } disabled:cursor-wait disabled:opacity-60`}
                     >
                       {lang.name}

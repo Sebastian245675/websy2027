@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useLocation } from 'react-router-dom';
 import { isArgentinaView } from '../lib/argentinaView';
 import { openWhatsApp } from '../lib/tracking';
@@ -19,7 +19,6 @@ const WhatsAppIcon = ({ size = 24, className = "" }) => (
 );
 
 export const WhatsAppButton = () => {
-  const [isHovered, setIsHovered] = useState(false);
   const country = useVisitorCountry();
   const { pathname, search } = useLocation();
   const compact = isArgentinaView(pathname, search);
@@ -32,49 +31,17 @@ export const WhatsAppButton = () => {
       : '¡Hola! Me interesa conocer más sobre sus servicios. ¿Me pasan más información?', 'boton_flotante');
   };
 
-  // Versión Argentina: botón chico, solo el ícono
-  if (compact) {
-    return (
-      <div className="fixed bottom-5 right-5 z-[60]">
-        <button
-          onClick={handleWhatsAppClick}
-          className="flex items-center justify-center w-12 h-12 rounded-full bg-[#2ecc71] hover:bg-[#27ae60] text-white shadow-[0_8px_20px_rgba(46,204,113,0.35)] transition-transform hover:-translate-y-0.5"
-          aria-label="Contactar por WhatsApp"
-          title="Escribinos por WhatsApp"
-        >
-          <WhatsAppIcon size={24} />
-        </button>
-      </div>
-    );
-  }
-
+  // Botón chico, solo el ícono, en todo el sitio (diseño sobrio del 7-dic-2026)
   return (
-    <div className="fixed bottom-6 right-6 z-[60]">
+    <div className={`fixed z-[60] ${compact ? 'bottom-5 right-5' : 'bottom-6 right-6'}`}>
       <button
         onClick={handleWhatsAppClick}
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-        className={`
-          flex items-center justify-center gap-3 
-          w-14 h-14 md:w-auto md:h-auto md:px-6 md:py-3.5
-          bg-[#2ecc71] hover:bg-[#27ae60] 
-          text-white font-bold text-sm
-          rounded-full transition-all duration-500
-          shadow-[0_10px_30px_rgba(46,204,113,0.3)]
-          hover:shadow-[0_15px_40px_rgba(46,204,113,0.5)]
-          hover:-translate-y-1 group
-        `}
+        className="flex items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_6px_18px_rgba(38,37,30,0.18)] transition-colors hover:bg-[#1fb857]"
+        style={{ width: 52, height: 52 }}
         aria-label="Contactar por WhatsApp"
+        title={countryName ? 'Escríbenos por WhatsApp' : 'Escribinos por WhatsApp'}
       >
-        <div className="flex items-center justify-center transform group-hover:rotate-12 transition-transform shrink-0">
-          <WhatsAppIcon size={28} />
-        </div>
-        <span className="tracking-wide hidden md:inline whitespace-nowrap">{countryName ? 'Escríbenos por WhatsApp' : 'Escribinos por WhatsApp'}</span>
-        
-        {/* Particle effect on hover */}
-        {isHovered && (
-          <div className="absolute inset-0 rounded-full animate-ping opacity-20 bg-white pointer-events-none" />
-        )}
+        <WhatsAppIcon size={26} />
       </button>
     </div>
   );

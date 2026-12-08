@@ -77,12 +77,10 @@ export const ArchitectureDemoSection = () => {
   const go = (step) => setIndex((i) => (i + step + demos.length) % demos.length);
 
   return (
-    <section aria-roledescription="carrusel" aria-label="Demos Websy por rubro" className="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28">
-      <div className="container relative mx-auto max-w-7xl px-5 lg:px-8">
-        <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-[#d9d8d1] pb-5">
-          <div className="flex items-center gap-3 text-xs font-bold uppercase tracking-[.2em] text-[#52645d]">
-            <span className="h-2 w-2 rounded-full bg-[#d9fb06]" /> Demos Websy
-          </div>
+    <section aria-roledescription="carrusel" aria-label="Demos Websy por rubro" className="relative overflow-hidden border-t border-[#26251E]/[0.08] bg-[#F7F7F4] py-20 text-[#26251E] sm:py-24 lg:py-28">
+      <div className="relative mx-auto max-w-[1300px] px-5 sm:px-8">
+        <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-[#26251E]/10 pb-5">
+          <p className="text-[14px] text-[#26251E]/55">Demos de Websy por rubro</p>
           <div className="flex items-center gap-2">
             {demos.map((d, i) => (
               <button
@@ -90,11 +88,11 @@ export const ArchitectureDemoSection = () => {
                 type="button"
                 onClick={() => setIndex(i)}
                 aria-current={i === index}
-                className={`rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-[.14em] transition-colors ${
-                  i === index ? 'bg-[#182a2c] text-[#d9fb06]' : 'bg-transparent text-[#8a8e85] hover:text-[#182a2c]'
+                className={`rounded-full px-3.5 py-1.5 text-[14px] transition-colors ${
+                  i === index ? 'bg-[#26251E]/[0.08] text-[#26251E]' : 'bg-transparent text-[#26251E]/50 hover:text-[#26251E]'
                 }`}
               >
-                {String(i + 1).padStart(2, '0')} / {d.rubro}
+                {d.rubro}
               </button>
             ))}
           </div>
@@ -102,38 +100,38 @@ export const ArchitectureDemoSection = () => {
 
         <div key={demo.id} className="grid items-center gap-12 lg:grid-cols-[.9fr_1.1fr] lg:gap-16 animate-[fadeIn_.4s_ease-out]">
           <div className="relative z-10">
-            <p className="text-sm font-semibold text-[#a2674d]">{demo.eyebrow}</p>
-            <h2 className="mt-4 max-w-xl text-4xl font-semibold leading-[1.08] tracking-[-.045em] text-[#182a2c] sm:text-5xl lg:text-[3.7rem]">
+            <p className="text-[14px] text-[#26251E]/55">{demo.eyebrow}</p>
+            <h2 className="mt-3 max-w-xl text-[26px] font-normal leading-[1.25] tracking-[-0.015em] text-[#26251E] md:text-[30px]">
               {demo.title}
             </h2>
-            <p className="mt-6 max-w-xl text-base leading-8 text-[#586b66] sm:text-lg">{demo.intro}</p>
+            <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-[#26251E]/60">{demo.intro}</p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {demo.details.map(({ icon: Icon, title, copy }) => (
-                <div key={title} className="border-l-2 border-[#d9fb06] py-1 pl-4">
-                  <div className="flex items-center gap-2 text-[#263b36]"><Icon size={17} /><span className="text-sm font-bold">{title}</span></div>
-                  <p className="mt-1 text-xs leading-5 text-[#71817b]">{copy}</p>
+                <div key={title} className="border-l border-[#26251E]/15 py-1 pl-4">
+                  <div className="flex items-center gap-2 text-[#26251E]"><Icon size={16} className="text-[#26251E]/50" /><span className="text-[15px] font-medium">{title}</span></div>
+                  <p className="mt-1 text-[14px] leading-5 text-[#26251E]/55">{copy}</p>
                 </div>
               ))}
             </div>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <a href={demo.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center gap-3 rounded-md bg-[#182a2c] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#344b46]">
-                Ver demo en vivo <ArrowRight size={17} />
+              <a href={demo.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#26251E] px-6 py-3 text-[15px] text-[#F7F7F4] transition-colors hover:bg-black">
+                Ver demo en vivo
               </a>
-              <Link to="/contacto" className="inline-flex min-h-[52px] items-center justify-center gap-2 px-5 py-4 text-sm font-bold text-[#263b36] transition hover:text-[#718900]">
-                {demo.cta} <ArrowDownRight size={17} />
+              <Link to="/contacto" className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#26251E]/[0.07] px-6 py-3 text-[15px] text-[#26251E] transition-colors hover:bg-[#26251E]/[0.12]">
+                {demo.cta} <span aria-hidden="true">→</span>
               </Link>
             </div>
           </div>
 
-          <a href={demo.url} target="_blank" rel="noopener noreferrer" aria-label={`Abrir demo de ${demo.name}`} className="group relative block min-h-[440px] overflow-hidden rounded-2xl bg-[#263b36] p-3 shadow-[0_32px_80px_-38px_rgba(24,42,44,.45)] sm:min-h-[550px] sm:p-4">
-            <img src={demo.image} alt={demo.imageAlt} width="900" height="1200" className="absolute inset-3 h-[calc(100%-1.5rem)] w-[calc(100%-1.5rem)] rounded-xl object-cover object-top transition duration-700 group-hover:scale-[1.025] sm:inset-4 sm:h-[calc(100%-2rem)] sm:w-[calc(100%-2rem)]" loading="lazy" decoding="async" />
-            <div className="absolute inset-3 rounded-xl bg-gradient-to-t from-[#17231f]/85 via-[#17231f]/10 to-[#17231f]/5 sm:inset-4" />
+          <a href={demo.url} target="_blank" rel="noopener noreferrer" aria-label={`Abrir demo de ${demo.name}`} className="group relative block min-h-[440px] overflow-hidden rounded-[4px] border border-[#26251E]/[0.08] bg-[#EDECE6] p-3 sm:min-h-[550px] sm:p-4">
+            <img src={demo.image} alt={demo.imageAlt} width="900" height="1200" className="absolute inset-3 h-[calc(100%-1.5rem)] w-[calc(100%-1.5rem)] rounded-[2px] object-cover object-top transition duration-700 group-hover:scale-[1.01] sm:inset-4 sm:h-[calc(100%-2rem)] sm:w-[calc(100%-2rem)]" loading="lazy" decoding="async" />
+            <div className="absolute inset-3 rounded-[2px] bg-gradient-to-t from-[#17231f]/85 via-[#17231f]/10 to-[#17231f]/5 sm:inset-4" />
 
             <div className="absolute left-7 right-7 top-7 flex items-center justify-between sm:left-9 sm:right-9 sm:top-9">
               <span className="rounded-full border border-white/40 bg-[#17231f]/20 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[.18em] text-white backdrop-blur-sm">Demo de nicho</span>
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#d9fb06] text-[#182a2c] transition-transform group-hover:rotate-45"><ArrowDownRight size={19} /></span>
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#26251E]"><ArrowDownRight size={19} /></span>
             </div>
 
             <div className="absolute bottom-7 left-7 right-7 grid grid-cols-[1fr_auto] items-end gap-3 sm:bottom-9 sm:left-9 sm:right-9">
@@ -148,15 +146,15 @@ export const ArchitectureDemoSection = () => {
           </a>
         </div>
 
-        <div className="mt-12 flex items-center justify-between gap-4 border-t border-[#d9d8d1] pt-5">
-          <span className="text-xs font-semibold uppercase tracking-[.18em] text-[#52645d]">
+        <div className="mt-12 flex items-center justify-between gap-4 border-t border-[#26251E]/10 pt-5">
+          <span className="text-[14px] text-[#26251E]/55">
             Demo {index + 1} de {demos.length} · {demo.rubro}
           </span>
           <div className="flex gap-2">
-            <button type="button" onClick={() => go(-1)} aria-label="Demo anterior" className="flex h-11 w-11 bg-white items-center justify-center rounded-full border border-[#d9d8d1] text-[#182a2c] transition hover:border-[#d9fb06] hover:bg-[#d9fb06]">
+            <button type="button" onClick={() => go(-1)} aria-label="Demo anterior" className="flex h-11 w-11 bg-white items-center justify-center rounded-full border border-[#26251E]/15 text-[#26251E] transition hover:border-[#26251E]/40">
               <ArrowLeft size={18} />
             </button>
-            <button type="button" onClick={() => go(1)} aria-label="Demo siguiente" className="flex h-11 w-11 bg-white items-center justify-center rounded-full border border-[#d9d8d1] text-[#182a2c] transition hover:border-[#d9fb06] hover:bg-[#d9fb06]">
+            <button type="button" onClick={() => go(1)} aria-label="Demo siguiente" className="flex h-11 w-11 bg-white items-center justify-center rounded-full border border-[#26251E]/15 text-[#26251E] transition hover:border-[#26251E]/40">
               <ArrowRight size={18} />
             </button>
           </div>

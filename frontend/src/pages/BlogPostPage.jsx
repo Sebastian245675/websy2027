@@ -9,6 +9,31 @@ import { authorByName } from '../blogs/authors';
 import ogImages from '../blogs/ogImages.json';
 import { whatsappUrl } from '../siteConfig';
 import { AppCostCalculator } from '../components/AppCostCalculator';
+import { cityPages } from '../cityPages';
+
+// Páginas comerciales por país y ciudad que reciben enlaces desde los artículos de su tema (Search Console de
+// diciembre 2026: /argentina/seo, /colombia/seo y /mexico/seo no tenían ningún enlace desde el blog y quedaban
+// en la posición 40+ para "agencia seo").
+const SEO_COUNTRY_LINKS = [
+  { to: '/argentina/seo', label: 'Agencia SEO en Argentina' },
+  { to: '/colombia/seo', label: 'Agencia SEO en Colombia' },
+  { to: '/mexico/seo', label: 'Agencia SEO en México' },
+];
+const PRICE_COUNTRY_LINKS = [
+  { to: '/argentina', label: 'Precios en Argentina' },
+  { to: '/colombia', label: 'Precios en Colombia (COP)' },
+  { to: '/mexico', label: 'Precios en México (MXN)' },
+  { to: '/estados-unidos', label: 'Precios en Estados Unidos (USD)' },
+];
+// Bloque de enlaces según la página comercial del artículo
+const LINK_BLOCKS = {
+  '/servicios/seo-marketing': { title: 'Agencia SEO por país', links: SEO_COUNTRY_LINKS },
+  '/planes': { title: 'Precios por país', links: PRICE_COUNTRY_LINKS },
+};
+const CITY_LINKS = [
+  { to: '/diseno-web-salta', label: 'Diseño web en Salta' },
+  ...cityPages.map((c) => ({ to: c.path, label: c.breadcrumb })),
+];
 
 // Notas que llevan una calculadora en lugar del llamado de mitad de artículo
 const CALCULATOR_POSTS = ['cuanto-cuesta-desarrollar-una-app-movil-argentina-latam'];
@@ -313,6 +338,7 @@ export const BlogPostPage = () => {
   const cluster = mapped && mapped.cluster;
   const pillarPost = cluster && !mapped.isPillar ? blogPosts.find((p) => p.slug === cluster.pillar) : null;
   const serviceLink = cluster && ((mapped.entry && mapped.entry.service) || cluster.service);
+  const linkBlock = LINK_BLOCKS[serviceLink] || (serviceLink === '/servicios/desarrollo-web' ? { title: 'Diseño web en tu ciudad', links: CITY_LINKS } : null);
   const relatedPosts = cluster && !mapped.isPillar
     ? clusterNeighbours(cluster, post.slug).map((s) => blogPosts.find((p) => p.slug === s)).filter(Boolean)
     : (post.relatedPosts || []).map((id) => blogPosts.find((p) => p.id === id)).filter(Boolean);
@@ -522,6 +548,18 @@ export const BlogPostPage = () => {
                 </span>
                 <FiArrowRight size={20} />
               </Link>
+            )}
+            {linkBlock && (
+              <nav aria-label={linkBlock.title} className="border border-gray-200 p-5">
+                <span className="block text-[11px] font-black uppercase tracking-[0.15em] text-gray-500 mb-3">{linkBlock.title}</span>
+                <ul className="flex flex-wrap gap-2">
+                  {linkBlock.links.map((l) => (
+                    <li key={l.to}>
+                      <Link to={l.to} className="inline-block rounded-full border border-gray-300 px-4 py-2 text-sm font-semibold text-[#182A2C] transition-colors hover:border-[#182A2C] hover:bg-[#182A2C] hover:text-white">{l.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             )}
           </div>
         </section>

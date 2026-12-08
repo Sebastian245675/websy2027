@@ -49,37 +49,37 @@ export const faqSchema = (items) => ({
 export const FAQSection = ({ items, title = 'Preguntas frecuentes', id = 'preguntas-frecuentes', variant }) => {
   const cards = variant === 'cards';
   return (
-  <section id={id} className={`py-16 md:py-24 ${cards ? 'bg-[#faffdc] border-y border-[#d9fb06]/60' : 'bg-white'}`} style={cards ? { scrollMarginTop: '120px' } : undefined}>
-    <div className="container mx-auto px-5 lg:px-8 max-w-4xl">
+  <section id={id} className={cards ? 'py-16 md:py-24 bg-[#faffdc] border-y border-[#d9fb06]/60' : 'py-20 md:py-28 bg-[#F7F7F4] border-t border-[#26251E]/[0.08] text-[#26251E]'} style={cards ? { scrollMarginTop: '120px' } : undefined}>
+    <div className={cards ? 'container mx-auto px-5 lg:px-8 max-w-4xl' : 'mx-auto max-w-[1300px] px-5 sm:px-8'}>
       {cards ? (
         <div className="flex items-center gap-3 text-xs font-bold uppercase tracking-[.2em] text-[#52645d] mb-5">
           <span className="h-2 w-2 rounded-full bg-[#d9fb06] ring-4 ring-[#d9fb06]/25" />
           Antes de empezar
         </div>
       ) : (
-        <p className="mb-4 text-[11px] font-bold uppercase tracking-[.3em] text-[#1F4B46]">Antes de empezar</p>
+        null
       )}
-      <h2 className={cards ? 'text-[30px] md:text-[42px] font-extrabold text-[#182A2C] leading-[1.1] tracking-tight mb-10' : 'text-4xl md:text-6xl font-black uppercase text-[#0B1210] leading-[0.95] tracking-[-0.03em] mb-10'}>
+      <h2 className={cards ? 'text-[30px] md:text-[42px] font-extrabold text-[#182A2C] leading-[1.1] tracking-tight mb-10' : 'text-[26px] md:text-[30px] font-normal text-[#26251E] leading-[1.25] tracking-[-0.015em] mb-8'}>
         {title}
       </h2>
 
-      <div className={cards ? 'flex flex-col gap-3' : 'divide-y divide-slate-200 border-y border-slate-200'}>
+      <div className={cards ? 'flex flex-col gap-3' : 'max-w-[900px] divide-y divide-[#26251E]/10 border-y border-[#26251E]/10'}>
         {items.map(({ q, a, link }) => (
           <details key={q} className={`group ${cards ? 'rounded-2xl bg-white border border-[#182A2C]/10 shadow-[0_6px_18px_rgba(24,42,44,.06)] px-5 md:px-6 open:border-[#182A2C]/30' : 'py-1'}`}>
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-lg md:text-xl font-bold text-[#182A2C] [&::-webkit-details-marker]:hidden">
+            <summary className={`flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left [&::-webkit-details-marker]:hidden ${cards ? 'text-lg md:text-xl font-bold text-[#182A2C]' : 'text-[17px] font-medium text-[#26251E]'}`}>
               {q}
               <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-transform duration-300 group-open:rotate-45 ${
-                cards ? 'bg-[#182A2C] text-[#d9fb06] group-open:bg-[#d9fb06] group-open:text-[#182A2C]' : 'border border-slate-200 group-open:bg-[#0B1210] group-open:border-[#0B1210] group-open:text-[#D9FB06]'
+                cards ? 'bg-[#182A2C] text-[#d9fb06] group-open:bg-[#d9fb06] group-open:text-[#182A2C]' : 'text-[#26251E]/60'
               }`}>
                 <Plus size={18} />
               </span>
             </summary>
-            <p className="pb-6 pr-12 text-base md:text-lg leading-relaxed text-[#475569]">
+            <p className={`pb-6 pr-12 leading-relaxed ${cards ? 'text-base md:text-lg text-[#475569]' : 'text-[16px] text-[#26251E]/65'}`}>
               {a}
               {link && (
                 <>
                   {' '}
-                  <Link to={link.to} className="font-bold text-[#182A2C] underline decoration-[#d9fb06] decoration-2 underline-offset-4">
+                  <Link to={link.to} className={cards ? 'font-bold text-[#182A2C] underline decoration-[#d9fb06] decoration-2 underline-offset-4' : 'text-[#1F4B46] underline underline-offset-4'}>
                     {link.label}
                   </Link>
                 </>
