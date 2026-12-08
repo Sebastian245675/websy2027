@@ -4,18 +4,9 @@ import { ArtPanel, BrowserWindow } from './HeroSection';
 import { DashboardMock, SearchMock, WhatsAppMock } from './ProductMocks';
 
 // Servicios del inicio con la estructura de cursor.com: una fila por servicio, con lo visual sobre la pintura y el
-// texto al lado. Webs y tiendas muestran trabajo real de clientes; sistemas, WhatsApp y Google, maquetas de cómo
+// texto al lado. Tiendas muestra trabajo real de un cliente; sistemas, WhatsApp y Google, maquetas de cómo
 // se vería para el visitante ("Tu empresa", datos de ejemplo). Apps no se destaca (investigación de dic-2026).
 const FEATURES = [
-  {
-    title: 'Páginas web que convierten visitas en consultas',
-    text: 'Rápidas, claras y preparadas para Google, con WhatsApp y formularios conectados desde el primer día. Como la de LM & Asociados, abogados penalistas en Bogotá.',
-    to: '/servicios/desarrollo-web',
-    link: 'Ver páginas web',
-    visual: <BrowserWindow host="abogadopenalistacol.com" src="/portfolio/lm-asociados-abogados-penalistas.webp" alt="Web de LM & Asociados, abogados penalistas en Bogotá" className="rounded-b-none border-b-0" />,
-    bleed: true,
-    position: '15% 60%',
-  },
   {
     title: 'Tiendas online que venden mientras duermes',
     text: 'Catálogo, pagos con tarjeta y en cuotas, envíos y un panel propio para controlar stock y pedidos sin depender de nadie.',
