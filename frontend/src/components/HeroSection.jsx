@@ -1,6 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../LanguageContext';
+import { caseResults } from '../mockData';
+
+const STL = caseResults.find((r) => r.portfolioId === 9);
 
 // Héroe sobrio (referencia: cursor.com, pedido del 7-dic-2026): título contenido en peso normal, dos botones
 // en píldora y una captura real de la web de un cliente en una ventana simple, sobre un panel plano.
@@ -71,6 +74,15 @@ export const HeroSection = () => {
               <div className="absolute bottom-[10%] right-[-5%] hidden w-[40%] md:block">
                 <BrowserWindow host="regalaalgosrl.com" src="/portfolio/regala-algo-srl.webp" alt="Tienda online de Regala Algo, Argentina" />
               </div>
+              {/* Resultado real del cliente (caso STL Gold en mockData) */}
+              {STL && (
+                <div className="absolute left-[-4%] top-[22%] hidden w-[250px] rounded-[8px] border border-[#26251E]/10 bg-white p-4 text-[#26251E] shadow-[0_16px_40px_-16px_rgba(38,37,30,0.4)] md:block">
+                  <p className="text-[12px] text-[#26251E]/50">STL Gold Landscaping · EE. UU.</p>
+                  <p className="mt-1.5 text-[22px] leading-none tracking-[-0.01em]">{STL.metric}</p>
+                  <p className="mt-1 text-[13px] text-[#26251E]/60">{STL.metricLabel}</p>
+                  <div className="mt-3 border-t border-[#26251E]/[0.08] pt-2.5 text-[13px]">{STL.details[0]}</div>
+                </div>
+              )}
             </div>
           </div>
         </ArtPanel>

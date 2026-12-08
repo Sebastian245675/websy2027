@@ -1,41 +1,54 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArtPanel, BrowserWindow } from './HeroSection';
+import { DashboardMock, SearchMock, WhatsAppMock } from './ProductMocks';
 
-// Servicios del inicio con la estructura de cursor.com (pedido del 7-dic-2026): una fila por servicio, con la
-// captura real de un cliente sobre la pintura a la izquierda y el texto a la derecha. Debajo, el resto de los
-// servicios en paneles chicos. Apps no se destaca (la investigación de competencia de dic-2026 la dejó afuera).
+// Servicios del inicio con la estructura de cursor.com: una fila por servicio, con lo visual sobre la pintura y el
+// texto al lado. Webs y tiendas muestran trabajo real de clientes; sistemas, WhatsApp y Google, maquetas de cómo
+// se vería para el visitante ("Tu empresa", datos de ejemplo). Apps no se destaca (investigación de dic-2026).
 const FEATURES = [
   {
     title: 'Páginas web que convierten visitas en consultas',
-    text: 'Rápidas, claras y preparadas para Google, con WhatsApp y formularios conectados desde el primer día.',
+    text: 'Rápidas, claras y preparadas para Google, con WhatsApp y formularios conectados desde el primer día. Como la de LM & Asociados, abogados penalistas en Bogotá.',
     to: '/servicios/desarrollo-web',
     link: 'Ver páginas web',
-    shot: { host: 'abogadopenalistacol.com', src: '/portfolio/lm-asociados-abogados-penalistas.webp', alt: 'Web de LM & Asociados, abogados penalistas en Bogotá' },
+    visual: <BrowserWindow host="abogadopenalistacol.com" src="/portfolio/lm-asociados-abogados-penalistas.webp" alt="Web de LM & Asociados, abogados penalistas en Bogotá" className="rounded-b-none border-b-0" />,
+    bleed: true,
     position: '15% 60%',
   },
   {
-    title: 'Tiendas online que se manejan solas',
-    text: 'Catálogo, pagos, envíos y un panel propio para controlar stock y pedidos sin depender de nadie.',
+    title: 'Tiendas online que venden mientras duermes',
+    text: 'Catálogo, pagos con tarjeta y en cuotas, envíos y un panel propio para controlar stock y pedidos sin depender de nadie.',
     to: '/servicios/ecommerce',
     link: 'Ver tiendas online',
-    shot: { host: 'visfum.com', src: '/portfolio/visfum-perfumeria.webp', alt: 'Tienda online de VISFUM perfumería' },
+    visual: <BrowserWindow host="visfum.com" src="/portfolio/visfum-perfumeria.webp" alt="Tienda online de VISFUM perfumería" className="rounded-b-none border-b-0" />,
+    bleed: true,
     position: '85% 40%',
   },
   {
-    title: 'Sistemas y plataformas a medida',
-    text: 'CRM, ERP, gestión de sucursales y plataformas como la de CasaMax: toda la operación de la empresa en un solo lugar.',
+    title: 'Toda tu empresa en un solo panel',
+    text: 'Ventas, stock, caja, clientes y sucursales en tiempo real, desde la compu o el celular. Dejas las planillas y ves cómo va el negocio en un vistazo.',
     to: '/servicios/sistemas-gestion',
     link: 'Ver sistemas a medida',
-    shot: { host: 'inmobiliariacasamax.com', src: '/portfolio/casamax-inmobiliaria.webp', alt: 'Plataforma inmobiliaria de CasaMax' },
+    visual: <DashboardMock />,
     position: '55% 85%',
   },
-];
-
-const MORE = [
-  { title: 'Automatización con IA', text: 'WhatsApp, ventas y administración que se resuelven solas, con control humano.', to: '/servicios/automatizaciones-ia' },
-  { title: 'SEO y Google', text: 'Que te encuentren primero cuando buscan lo que vendes en tu ciudad o en tu país.', to: '/servicios/seo-marketing' },
-  { title: 'Auditoría gratuita', text: 'Revisamos tu web actual y te enviamos tres mejoras concretas por WhatsApp.', to: '/auditoria-gratis' },
+  {
+    title: 'Un asistente que atiende tu WhatsApp las 24 horas',
+    text: 'Responde consultas, agenda turnos y toma pedidos a cualquier hora, y te pasa la conversación cuando hace falta una persona. Nadie queda sin respuesta un domingo a la noche.',
+    to: '/servicios/automatizaciones-ia',
+    link: 'Ver automatización con IA',
+    visual: <WhatsAppMock />,
+    position: '30% 20%',
+  },
+  {
+    title: 'Que te encuentren primero en Google',
+    text: 'Trabajamos tu web y tu ficha de Google para que aparezcas cuando buscan lo que vendes en tu ciudad, con contenido que responde lo que tus clientes preguntan.',
+    to: '/servicios/seo-marketing',
+    link: 'Ver SEO y Google',
+    visual: <SearchMock />,
+    position: '75% 70%',
+  },
 ];
 
 export const BenefitsSection = () => (
@@ -43,18 +56,18 @@ export const BenefitsSection = () => (
     <div className="mx-auto max-w-[1300px] px-5 sm:px-8">
       <h2 className="max-w-[720px] text-[26px] font-normal leading-[1.25] tracking-[-0.015em] md:text-[30px]">
         Lo que hacemos.
-        <span className="text-[#26251E]/50"> Diseño, desarrollo, sistemas y automatización con un responsable, un precio cerrado y un plazo por escrito.</span>
+        <span className="text-[#26251E]/50"> Webs, tiendas, sistemas y automatización con un responsable, un precio cerrado y un plazo por escrito.</span>
       </h2>
 
       <div className="mt-12 space-y-4">
-        {FEATURES.map((f) => (
-          <div key={f.to} className="grid items-center overflow-hidden rounded-[4px] border border-[#26251E]/[0.08] bg-[#EFEEE9] lg:grid-cols-[1.45fr_1fr]">
-            <ArtPanel position={f.position} className="rounded-none">
-              <div className="px-6 pt-10 sm:px-12 sm:pt-14 lg:px-14 lg:pt-16">
-                <BrowserWindow {...f.shot} className="rounded-b-none border-b-0" />
+        {FEATURES.map((f, i) => (
+          <div key={f.to} className={`grid items-stretch overflow-hidden rounded-[4px] border border-[#26251E]/[0.08] bg-[#EFEEE9] ${i % 2 ? 'lg:grid-cols-[1fr_1.45fr]' : 'lg:grid-cols-[1.45fr_1fr]'}`}>
+            <ArtPanel position={f.position} className={`rounded-none ${i % 2 ? 'lg:order-2' : ''}`}>
+              <div className={f.bleed ? 'px-6 pt-10 sm:px-12 sm:pt-14 lg:px-14 lg:pt-16' : 'px-4 py-10 sm:px-10 sm:py-14 lg:px-12 lg:py-16'}>
+                {f.visual}
               </div>
             </ArtPanel>
-            <div className="p-7 sm:p-10 lg:p-12">
+            <div className="flex flex-col justify-center p-7 sm:p-10 lg:p-12">
               <h3 className="text-[22px] font-normal leading-[1.3] tracking-[-0.01em]">{f.title}</h3>
               <p className="mt-3 text-[16px] leading-relaxed text-[#26251E]/60">{f.text}</p>
               <Link to={f.to} className="mt-6 inline-block text-[15px] text-[#1F4B46] hover:underline hover:underline-offset-4">{f.link} →</Link>
@@ -63,15 +76,13 @@ export const BenefitsSection = () => (
         ))}
       </div>
 
-      <div className="mt-4 grid gap-4 md:grid-cols-3">
-        {MORE.map(({ title, text, to }) => (
-          <Link key={to} to={to} className="group flex flex-col rounded-[4px] border border-[#26251E]/[0.08] bg-[#EFEEE9] p-6 transition-colors duration-200 hover:bg-[#E8E7E1] md:p-7">
-            <h3 className="text-[17px] font-medium">{title}</h3>
-            <p className="mt-2 flex-1 text-[15px] leading-relaxed text-[#26251E]/60">{text}</p>
-            <span className="mt-5 text-[14px] text-[#1F4B46] group-hover:underline group-hover:underline-offset-4">Ver más →</span>
-          </Link>
-        ))}
-      </div>
+      <Link to="/auditoria-gratis" className="group mt-4 flex flex-col gap-2 rounded-[4px] border border-[#26251E]/[0.08] bg-[#EFEEE9] p-6 transition-colors hover:bg-[#E8E7E1] sm:flex-row sm:items-center sm:justify-between md:p-7">
+        <span>
+          <span className="block text-[17px] font-medium">¿Ya tienes web? Te la revisamos gratis.</span>
+          <span className="block text-[15px] text-[#26251E]/60">Te enviamos por WhatsApp tres mejoras concretas para que te traiga más consultas.</span>
+        </span>
+        <span className="shrink-0 text-[15px] text-[#1F4B46] group-hover:underline group-hover:underline-offset-4">Pedir auditoría gratuita →</span>
+      </Link>
     </div>
   </section>
 );
