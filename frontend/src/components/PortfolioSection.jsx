@@ -15,7 +15,7 @@ export const PortfolioSection = () => (
         <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#1F4B46]">Proyectos reales</p>
         <h2 className="mt-3 text-4xl font-black uppercase tracking-tight text-[#0B1210] md:text-6xl">Portfolio</h2>
         <p className="mt-5 text-base text-slate-600 md:text-lg">
-          Desde una web institucional hasta un sistema de gestión: así se ve lo que construimos. Todo está publicado y funcionando, entra y compruébalo.
+          Webs, tiendas y sistemas para empresas de Argentina, Colombia, México y Estados Unidos. Cada proyecto tiene nombre real y está publicado: entra y compruébalo.
         </p>
       </div>
 

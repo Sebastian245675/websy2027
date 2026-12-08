@@ -22,8 +22,12 @@ const domainOf = (url) => {
 // Primero los casos con resultados medidos, después los proyectos de clientes y al final las demos; dentro de
 // cada grupo, primero los que tienen captura de su web (lo que más convence es ver la web real)
 const rank = (p) => (resultFor(p) ? 0 : isDemo(p) ? 4 : 2) + (p.image ? 0 : 1);
+// websysrl.com es la marca para afuera, sistemas e IA (investigación de dic-2026): primero los proyectos de
+// otros países y los sistemas; las webs chicas de Argentina van después (son para la futura web .com.ar)
+const PRIORIDAD = [9, 'bicicletas-mx', 3, 'r-repuestos-24-7', 2, 'lm-asociados-abogados-penalistas', 8, 10, 1, 'ascenta-contable'];
+const prio = (p) => (PRIORIDAD.includes(p.id) ? PRIORIDAD.indexOf(p.id) : PRIORIDAD.length);
 export const orderPortfolio = (list) => list.map((p, i) => [p, i])
-  .sort(([a, i], [b, j]) => rank(a) - rank(b) || i - j)
+  .sort(([a, i], [b, j]) => rank(a) - rank(b) || prio(a) - prio(b) || i - j)
   .map(([p]) => p);
 
 export const GeistFont = () => (

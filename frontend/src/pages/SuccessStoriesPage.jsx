@@ -53,7 +53,7 @@ export const SuccessStoriesPage = () => {
           <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70 md:text-xl">
             {onlyArgentina
               ? `${list.length} proyectos reales en Argentina, publicados y funcionando: entrá a cualquiera y comprobalo.`
-              : 'Webs, tiendas online y sistemas reales, publicados y funcionando: entra a cualquiera y compruébalo.'}
+              : 'Webs, tiendas online y sistemas reales, publicados y funcionando: entra a cualquiera y compruébalo. Sin cifras infladas: cada caso tiene el nombre del cliente y el enlace a su web.'}
           </p>
           {!onlyArgentina && (
             <div className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-3 md:grid-cols-3">
