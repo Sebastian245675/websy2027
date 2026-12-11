@@ -9,31 +9,6 @@ import { authorByName } from '../blogs/authors';
 import ogImages from '../blogs/ogImages.json';
 import { whatsappUrl } from '../siteConfig';
 import { AppCostCalculator } from '../components/AppCostCalculator';
-import { cityPages } from '../cityPages';
-
-// Páginas comerciales por país y ciudad que reciben enlaces desde los artículos de su tema (Search Console de
-// diciembre 2026: /argentina/seo, /colombia/seo y /mexico/seo no tenían ningún enlace desde el blog y quedaban
-// en la posición 40+ para "agencia seo").
-const SEO_COUNTRY_LINKS = [
-  { to: '/argentina/seo', label: 'Agencia SEO en Argentina' },
-  { to: '/colombia/seo', label: 'Agencia SEO en Colombia' },
-  { to: '/mexico/seo', label: 'Agencia SEO en México' },
-];
-const PRICE_COUNTRY_LINKS = [
-  { to: '/argentina', label: 'Precios en Argentina' },
-  { to: '/colombia', label: 'Precios en Colombia (COP)' },
-  { to: '/mexico', label: 'Precios en México (MXN)' },
-  { to: '/estados-unidos', label: 'Precios en Estados Unidos (USD)' },
-];
-// Bloque de enlaces según la página comercial del artículo
-const LINK_BLOCKS = {
-  '/servicios/seo-marketing': { title: 'Agencia SEO por país', links: SEO_COUNTRY_LINKS },
-  '/planes': { title: 'Precios por país', links: PRICE_COUNTRY_LINKS },
-};
-const CITY_LINKS = [
-  { to: '/diseno-web-salta', label: 'Diseño web en Salta' },
-  ...cityPages.map((c) => ({ to: c.path, label: c.breadcrumb })),
-];
 
 // Notas que llevan una calculadora en lugar del llamado de mitad de artículo
 const CALCULATOR_POSTS = ['cuanto-cuesta-desarrollar-una-app-movil-argentina-latam'];
@@ -276,18 +251,18 @@ const isPricingPost = (post, mapped) =>
 // Además del cotizador o la auditoría, WhatsApp directo: quien ya decidió no debería tener que pasar
 // por otra página y otro formulario para preguntar un precio.
 const MidArticleCta = ({ pricing, slug, title }) => (
-  <aside className="my-10 rounded-2xl bg-[#182A2C] text-white p-6 md:p-8" aria-label={pricing ? 'Cotizador' : 'Auditoría gratis'}>
-    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d9fb06]">{pricing ? 'Cotizador' : 'Auditoría web gratis'}</p>
+  <aside className="my-10 rounded-2xl bg-[#182A2C] text-white p-6 md:p-8" aria-label="Planes y precios">
+    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#d9fb06]">Planes y precios</p>
     <p className="mt-2 text-xl md:text-2xl font-black leading-snug">
-      {pricing ? '¿Cuánto costaría tu proyecto? Calcúlalo en 1 minuto con nuestros precios publicados o pregúntanos directo.' : '¿Tu web aplica esto? Te mandamos 3 mejoras concretas por WhatsApp, gratis.'}
+      {pricing ? '¿Cuánto costaría tu proyecto? Mirá los planes con precio fijo en dólares o preguntanos directo.' : '¿Querés que tu web haga esto? Mirá los planes con precio fijo o escribinos por WhatsApp.'}
     </p>
     <div className="mt-5 flex flex-wrap gap-3">
       <Link
-        to={pricing ? '/cotizador' : '/auditoria-gratis'}
+        to="/planes"
         data-cta-location={`blog_medio_${slug}`}
         className="inline-flex items-center gap-2 rounded-full bg-[#d9fb06] px-6 py-3 text-sm font-black text-[#182A2C] hover:bg-white transition-colors"
       >
-        {pricing ? 'Usar el cotizador' : 'Pedir mi auditoría gratis'} <FiArrowRight size={16} />
+        Ver planes y precios <FiArrowRight size={16} />
       </Link>
       <a
         href={whatsappUrl(`Hola, leí "${title}" en el blog de Websy y quiero saber cuánto costaría mi proyecto.`)}
@@ -338,7 +313,8 @@ export const BlogPostPage = () => {
   const cluster = mapped && mapped.cluster;
   const pillarPost = cluster && !mapped.isPillar ? blogPosts.find((p) => p.slug === cluster.pillar) : null;
   const serviceLink = cluster && ((mapped.entry && mapped.entry.service) || cluster.service);
-  const linkBlock = LINK_BLOCKS[serviceLink] || (serviceLink === '/servicios/desarrollo-web' ? { title: 'Diseño web en tu ciudad', links: CITY_LINKS } : null);
+  // Rediseño dic-2026: las páginas de país y ciudad se unieron al inicio (301), así que ya no se enlazan desde el blog
+  const linkBlock = null;
   const relatedPosts = cluster && !mapped.isPillar
     ? clusterNeighbours(cluster, post.slug).map((s) => blogPosts.find((p) => p.slug === s)).filter(Boolean)
     : (post.relatedPosts || []).map((id) => blogPosts.find((p) => p.id === id)).filter(Boolean);

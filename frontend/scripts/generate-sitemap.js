@@ -17,39 +17,22 @@ const today = new Date().toISOString().slice(0, 10);
 
 // Each indexable static route and the page component that renders it
 const staticPages = [
-  { loc: '/', page: 'pages/HomePage.jsx', changefreq: 'weekly', priority: '1.0' },
-  { loc: '/planes', page: 'pages/PlansPage.jsx', changefreq: 'monthly', priority: '0.9' },
+  { loc: '/', page: 'redesign/fragments.js', changefreq: 'weekly', priority: '1.0' },
+  { loc: '/planes', page: 'redesign/fragments.js', changefreq: 'monthly', priority: '0.9' },
   { loc: '/planes/estandar', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
   { loc: '/planes/comercio', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
   { loc: '/planes/pymes', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
   { loc: '/planes/corpo', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
-  { loc: '/diseno-web-salta', page: 'pages/SaltaPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/cotizador', page: 'pages/QuotePage.jsx', changefreq: 'monthly', priority: '0.9' },
   { loc: '/quienes-somos', page: 'pages/AboutPage.jsx', changefreq: 'yearly', priority: '0.6' },
-  { loc: '/auditoria-gratis', page: 'pages/AuditPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/argentina', page: 'pages/ArgentinaPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/argentina/seo', page: 'pages/SeoCountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia', page: 'pages/CountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia/seo', page: 'pages/SeoCountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia/desarrollo-web-bogota', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia/desarrollo-web-cali', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/mexico', page: 'pages/CountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/mexico/seo', page: 'pages/SeoCountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/mexico/diseno-web-cdmx', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia/desarrollo-web-medellin', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia/desarrollo-web-barranquilla', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/mexico/diseno-web-monterrey', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/mexico/diseno-web-guadalajara', page: 'pages/CityWebPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/colombia/automatizacion-procesos', page: 'pages/AutomationCountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/mexico/automatizacion-procesos', page: 'pages/AutomationCountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/estados-unidos', page: 'pages/CountryPage.jsx', changefreq: 'monthly', priority: '0.9' },
   { loc: '/casos-de-exito', page: 'pages/SuccessStoriesPage.jsx', changefreq: 'monthly', priority: '0.8' },
   { loc: '/contacto', page: 'pages/ContactPage.jsx', changefreq: 'monthly', priority: '0.9' },
   { loc: '/blog', page: 'pages/BlogPage.jsx', changefreq: 'weekly', priority: '0.9' },
   { loc: '/politica-de-privacidad', page: 'pages/PrivacyPolicyPage.jsx', changefreq: 'yearly', priority: '0.2' },
 ];
 // Routes in App.js that are deliberately not in the sitemap
-const NOT_IN_SITEMAP = ['/panel', '/panel-cotizaciones', '/lp/:slug', '*', '/desarrollo-web-salta', '/diseno-web-en-salta', '/servicios'];
+// Rediseño dic-2026: países, ciudades, Salta, cotizador y auditoría redirigen (301) y salen del mapa del sitio
+const REDIRECTED = ['/diseno-web-salta', '/cotizador', '/auditoria-gratis', '/argentina', '/argentina/seo', '/colombia', '/colombia/seo', '/colombia/desarrollo-web-bogota', '/colombia/desarrollo-web-cali', '/mexico', '/mexico/seo', '/mexico/diseno-web-cdmx', '/colombia/desarrollo-web-medellin', '/colombia/desarrollo-web-barranquilla', '/mexico/diseno-web-monterrey', '/mexico/diseno-web-guadalajara', '/colombia/automatizacion-procesos', '/mexico/automatizacion-procesos', '/estados-unidos'];
+const NOT_IN_SITEMAP = ['/panel', '/panel-cotizaciones', '/lp/:slug', '*', '/desarrollo-web-salta', '/diseno-web-en-salta', '/servicios', '/servicios/ui-ux', '/servicios/diseno-ux-ui', ...REDIRECTED];
 // Dynamic routes; their URLs come from services, case studies and blog posts below
 const DYNAMIC_ROUTES = ['/planes/:planId', '/servicios/:slug', '/casos-de-exito/:slug', '/blog/:slug', '/autores/:slug'];
 
@@ -114,8 +97,10 @@ const pageLastmod = (...pageFiles) => {
 const landingSlugs = [...fs.readFileSync(path.join(SRC, 'landingPages.js'), 'utf8')
   .matchAll(/slug:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]);
 
+// UI/UX se unió a desarrollo web (rediseño dic-2026): redirige con 301 y no va en el mapa
+const MERGED_SERVICES = ['ui-ux'];
 const serviceSlugs = [...fs.readFileSync(path.join(SRC, 'servicesSeoData.js'), 'utf8')
-  .matchAll(/slug:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]);
+  .matchAll(/slug:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]).filter((slug) => !MERGED_SERVICES.includes(slug));
 
 // Case studies and rubro hubs, both served at /casos-de-exito/<slug> (see src/caseStudies.js)
 const [casesSrc, hubsSrc] = fs.readFileSync(path.join(SRC, 'caseStudies.js'), 'utf8').split('export const rubroHubs');
@@ -227,7 +212,7 @@ const serviceTitles = fs.readFileSync(path.join(SRC, 'servicesSeoData.js'), 'utf
     block.match(/^\s{4}title:\s*'([^']+)'/m)?.[1],
     block.match(/^\s{4}answer:\s*'((?:[^'\\]|\\.)+)'/m)?.[1],
   ])
-  .filter(([slug, title]) => slug && title);
+  .filter(([slug, title]) => slug && title && !MERGED_SERVICES.includes(slug));
 // Corta en el primer punto que cierra una palabra de 3+ letras, para no cortar en abreviaturas como "St."
 const firstSentence = (text) => text.split(/(?<=[a-záéíóúñ)]{3}\.)\s/)[0];
 
@@ -238,32 +223,16 @@ const llms = `# Websy
 ## Datos clave
 
 - Ubicación: Salta, Argentina. Atiende a distancia en Argentina, México, Colombia, Chile, Perú, Uruguay, el resto de Latinoamérica y Estados Unidos.
-- Precios orientativos: sitios institucionales y landing pages desde USD 800; tiendas online de USD 1.800 a 3.500; sistemas de gestión para pymes de USD 4.000 a 8.000.
+- Precios: plan Primer paso USD 400, plan Emprendedor USD 850 (con tienda y Mercado Pago) y plan Empresa desde USD 5.000. Precio fijo en dólares.
 - Plazos habituales: landing page en 5 a 7 días hábiles; sitio institucional en 2 a 3 semanas; tienda online en 3 a 6 semanas.
-- Forma de pago: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega. Argentina: Naranja X o Mercado Pago. Exterior: Dólar App o Binance.
+- Forma de pago: 30% al inicio, 30% a mitad del proyecto y 40% antes de publicar. Transferencia, tarjeta de crédito o débito y link de Mercado Pago; desde el exterior, ARQ, Stripe o PayPal.
 - Rubros con proyectos publicados: estudios jurídicos, psicología, tiendas online, sistemas de gestión, industria y servicios, hotelería, inmobiliarias.
-- Contacto por país: Colombia +57 305 357 7980; Argentina y México +54 9 388 484-6695 · ${SITE_URL}/contacto
+- Contacto para todos los países: +54 9 388 484-6695 (WhatsApp) · ${SITE_URL}/contacto
 - Precios y planes: ${SITE_URL}/planes
 
-## Por país
+## Dónde trabajamos
 
-- [Desarrollo web en Argentina](${SITE_URL}/argentina): páginas, tiendas, sistemas y automatizaciones para empresas argentinas, con precios en pesos y casos reales.
-- [SEO en Argentina](${SITE_URL}/argentina/seo): plan mensual de posicionamiento, mejoras técnicas y contenido por USD 200 al mes, con referencia en pesos argentinos.
-- [Desarrollo web en Colombia](${SITE_URL}/colombia): proyectos en Bogotá; precios orientativos en pesos colombianos y pago desde Colombia.
-- [SEO en Colombia](${SITE_URL}/colombia/seo): plan mensual de posicionamiento nacional y local, con seguimiento e informe de resultados.
-- [Diseño y desarrollo web en Bogotá](${SITE_URL}/colombia/desarrollo-web-bogota): servicio remoto, precios en COP y cuatro casos reales publicados en Bogotá.
-- [Desarrollo web en Cali](${SITE_URL}/colombia/desarrollo-web-cali): páginas web, tiendas virtuales y automatización de marketing y WhatsApp para empresas de Cali.
-- [Automatización de procesos en Colombia](${SITE_URL}/colombia/automatizacion-procesos): WhatsApp, CRM, n8n, agentes de IA e integraciones para empresas colombianas.
-- [Desarrollo web en México](${SITE_URL}/mexico): webs, tiendas en línea y sistemas multisucursal; precios orientativos en pesos mexicanos y pago desde México.
-- [SEO en México](${SITE_URL}/mexico/seo): plan mensual para mejorar búsquedas comerciales en México y sus ciudades.
-- [Diseño web en Ciudad de México](${SITE_URL}/mexico/diseno-web-cdmx): páginas web desde MXN 15.000, tiendas en línea con SPEI u OXXO y sistemas multisucursal para negocios de la CDMX; pago en 3 partes.
-- [Diseño web en Medellín](${SITE_URL}/colombia/desarrollo-web-medellin): páginas web desde COP 3.000.000, tiendas virtuales con PSE y Nequi y automatización de WhatsApp para empresas de Medellín y el Valle de Aburrá; servicio remoto.
-- [Diseño web en Barranquilla](${SITE_URL}/colombia/desarrollo-web-barranquilla): páginas web desde COP 3.000.000, tiendas virtuales y automatización de WhatsApp para empresas de Barranquilla y la Costa Caribe; servicio remoto.
-- [Diseño web en Monterrey](${SITE_URL}/mexico/diseno-web-monterrey): páginas web desde MXN 15.000, tiendas en línea y sistemas multisucursal para empresas industriales y de servicios de Monterrey; pago en 3 partes.
-- [Diseño web en Guadalajara](${SITE_URL}/mexico/diseno-web-guadalajara): páginas web desde MXN 15.000 y tiendas en línea con SPEI u OXXO para negocios de Guadalajara y Zapopan; pago en 3 partes.
-- [Automatización de procesos en México](${SITE_URL}/mexico/automatizacion-procesos): automatización empresarial con IA, WhatsApp, CRM y sistemas conectados.
-- [Websy en Estados Unidos](${SITE_URL}/estados-unidos): webs bilingües y automatización de consultas para negocios hispanos.
-- [Diseño web en Salta](${SITE_URL}/diseno-web-salta): oficina en San Luis 2105, Salta Capital.
+- [Páginas web en Argentina](${SITE_URL}/): Websy trabaja desde Salta para negocios de toda Argentina (Salta, Jujuy, Tucumán, Córdoba, Buenos Aires, Rosario, Mendoza y más), con el mismo precio en todo el país. También hace proyectos a distancia en Colombia, México, Perú y Estados Unidos.
 
 ## Servicios
 

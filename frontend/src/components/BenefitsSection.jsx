@@ -67,7 +67,7 @@ export const BenefitsSection = () => (
         ))}
       </div>
 
-      <Link to="/auditoria-gratis" className="group mt-4 flex flex-col gap-2 rounded-[4px] border border-[#26251E]/[0.08] bg-[#EFEEE9] p-6 transition-colors hover:bg-[#E8E7E1] sm:flex-row sm:items-center sm:justify-between md:p-7">
+      <Link to="/contacto" className="group mt-4 flex flex-col gap-2 rounded-[4px] border border-[#26251E]/[0.08] bg-[#EFEEE9] p-6 transition-colors hover:bg-[#E8E7E1] sm:flex-row sm:items-center sm:justify-between md:p-7">
         <span>
           <span className="block text-[17px] font-medium">¿Ya tienes web? Te la revisamos gratis.</span>
           <span className="block text-[15px] text-[#26251E]/60">Te enviamos por WhatsApp tres mejoras concretas para que te traiga más consultas.</span>

@@ -8,21 +8,12 @@ import { SkipLinks } from "./components/Accessibility";
 import { LoadingProvider, ErrorBoundary, ToastProvider } from "./components/UXEnhancements";
 import { installWhatsAppLinkTracking } from "./lib/tracking";
 
-// Critical path - HomePage loads eagerly for fast FCP/LCP
-import { HomePage } from "./pages/HomePage";
-import { Navigation } from "./components/Navigation"; // Eagerly load Navigation to fix CLS/LCP
+// Rediseño dic-2026: inicio, planes, cabecera y pie con el manual de marca
+import { RedesignHome, RedesignPlans } from "./redesign/RedesignPages";
+import { RedesignHeader, RedesignFooter } from "./redesign/RedesignChrome";
 
-// Lazy load Footer (non-blocking)
 
-const Footer = lazy(() => {
-  const start = performance.now();
-  console.log('📥 [LAZY] Starting to load Footer...');
-  return import("./components/Footer").then(module => {
-    const end = performance.now();
-    console.log('✅ [LAZY] Footer loaded in', Math.round(end - start), 'ms');
-    return { default: module.Footer };
-  });
-});
+
 
 const ScrollToTop = lazy(() => {
   const start = performance.now();
@@ -44,15 +35,6 @@ const ContactPage = lazy(() => {
   });
 });
 
-const PlansPage = lazy(() => {
-  const start = performance.now();
-  console.log('📥 [LAZY] Loading PlansPage...');
-  return import("./pages/PlansPage").then(module => {
-    const end = performance.now();
-    console.log('✅ [LAZY] PlansPage loaded in', Math.round(end - start), 'ms');
-    return { default: module.PlansPage };
-  });
-});
 
 const PlanDetailPage = lazy(() =>
   import("./pages/PlanDetailPage").then(module => ({ default: module.PlanDetailPage }))
@@ -105,41 +87,17 @@ const NotFoundPage = lazy(() =>
   import("./pages/NotFoundPage").then(module => ({ default: module.NotFoundPage }))
 );
 
-const SaltaPage = lazy(() =>
-  import("./pages/SaltaPage").then(module => ({ default: module.SaltaPage }))
-);
 
-const QuotePage = lazy(() =>
-  import("./pages/QuotePage").then(module => ({ default: module.QuotePage }))
-);
 
-const AuditPage = lazy(() =>
-  import("./pages/AuditPage").then(module => ({ default: module.AuditPage }))
-);
 
 const AboutPage = lazy(() =>
   import("./pages/AboutPage").then(module => ({ default: module.AboutPage }))
 );
 
-const CountryPage = lazy(() =>
-  import("./pages/CountryPage").then(module => ({ default: module.CountryPage }))
-);
 
-const ArgentinaPage = lazy(() =>
-  import("./pages/ArgentinaPage").then(module => ({ default: module.ArgentinaPage }))
-);
 
-const SeoCountryPage = lazy(() =>
-  import("./pages/SeoCountryPage").then(module => ({ default: module.SeoCountryPage }))
-);
 
-const AutomationCountryPage = lazy(() =>
-  import("./pages/AutomationCountryPage").then(module => ({ default: module.AutomationCountryPage }))
-);
 
-const CityWebPage = lazy(() =>
-  import("./pages/CityWebPage").then(module => ({ default: module.CityWebPage }))
-);
 
 const NicheLandingPage = lazy(() =>
   import("./pages/NicheLandingPage").then(module => ({ default: module.NicheLandingPage }))
@@ -152,20 +110,8 @@ const SiteChrome = ({ children }) => {
   return pathname.startsWith('/lp/') || pathname === '/panel' ? null : children;
 };
 
-// El botón flotante de WhatsApp sí va en las landings, pero no en el panel
-const NotOnPanel = ({ children }) => {
-  const { pathname } = useLocation();
-  return pathname === '/panel' ? null : children;
-};
 
 // Lazy load non-critical components
-const WhatsAppButton = lazy(() => {
-  const start = performance.now();
-  return import("./components/WhatsAppButton").then(module => {
-    console.log('✅ [LAZY] WhatsAppButton loaded in', Math.round(performance.now() - start), 'ms');
-    return { default: module.WhatsAppButton };
-  });
-});
 
 function App() {
   const appStart = performance.now();
@@ -195,25 +141,21 @@ function App() {
                 <SkipLinks />
 
                 <SiteChrome>
-                  <Navigation />
+                  <RedesignHeader />
                 </SiteChrome>
 
                 <main>
                   <Routes>
-                    <Route path="/" element={<HomePage />} />
+                    <Route path="/" element={<RedesignHome />} />
                     <Route path="/contacto" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
                         <ContactPage />
                       </Suspense>
                     } />
-                    {/* La página /servicios se eliminó: sus visitas van a los productos de /argentina.
-                        En producción nginx responde con 301 a /argentina (deploy/websysrl-redirects.conf). */}
-                    <Route path="/servicios" element={<Navigate to="/argentina#productos" replace />} />
-                    <Route path="/planes" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <PlansPage />
-                      </Suspense>
-                    } />
+                    {/* Rediseño dic-2026: una sola web. /servicios, países, ciudades y Salta van al inicio con 301
+                        en producción (deploy/websysrl-redirects.conf); estas rutas cubren el servidor de desarrollo. */}
+                    <Route path="/servicios" element={<Navigate to="/#soluciones" replace />} />
+                    <Route path="/planes" element={<RedesignPlans />} />
                     <Route path="/planes/:planId" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
                         <PlanDetailPage />
@@ -236,6 +178,8 @@ function App() {
                         <CaseStudyPage />
                       </Suspense>
                     } />
+                    <Route path="/servicios/ui-ux" element={<Navigate to="/servicios/desarrollo-web" replace />} />
+                    <Route path="/servicios/diseno-ux-ui" element={<Navigate to="/servicios/desarrollo-web" replace />} />
                     <Route path="/servicios/:slug" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
                         <ServiceDetailPage />
@@ -246,111 +190,35 @@ function App() {
                         <BlogPage />
                       </Suspense>
                     } />
-                    <Route path="/diseno-web-salta" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <SaltaPage />
-                      </Suspense>
-                    } />
-                    <Route path="/cotizador" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <QuotePage />
-                      </Suspense>
-                    } />
-                    <Route path="/auditoria-gratis" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <AuditPage />
-                      </Suspense>
-                    } />
+                    <Route path="/diseno-web-salta" element={<Navigate to="/" replace />} />
+                    <Route path="/cotizador" element={<Navigate to="/planes" replace />} />
+                    <Route path="/auditoria-gratis" element={<Navigate to="/contacto" replace />} />
                     <Route path="/quienes-somos" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
                         <AboutPage />
                       </Suspense>
                     } />
                     {/* Versiones por país (src/countryPages.js), enlazadas con la home por hreflang */}
-                    <Route path="/argentina" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <ArgentinaPage />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CountryPage code="CO" />
-                      </Suspense>
-                    } />
-                    <Route path="/mexico" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CountryPage code="MX" />
-                      </Suspense>
-                    } />
-                    <Route path="/argentina/seo" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <SeoCountryPage code="AR" />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia/seo" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <SeoCountryPage code="CO" />
-                      </Suspense>
-                    } />
-                    <Route path="/mexico/seo" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <SeoCountryPage code="MX" />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia/automatizacion-procesos" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <AutomationCountryPage code="CO" />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia/desarrollo-web-bogota" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="bogota" />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia/desarrollo-web-cali" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="cali" />
-                      </Suspense>
-                    } />
-                    <Route path="/mexico/diseno-web-cdmx" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="cdmx" />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia/desarrollo-web-medellin" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="medellin" />
-                      </Suspense>
-                    } />
-                    <Route path="/colombia/desarrollo-web-barranquilla" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="barranquilla" />
-                      </Suspense>
-                    } />
-                    <Route path="/mexico/diseno-web-monterrey" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="monterrey" />
-                      </Suspense>
-                    } />
-                    <Route path="/mexico/diseno-web-guadalajara" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CityWebPage slug="guadalajara" />
-                      </Suspense>
-                    } />
-                    <Route path="/mexico/automatizacion-procesos" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <AutomationCountryPage code="MX" />
-                      </Suspense>
-                    } />
-                    <Route path="/estados-unidos" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CountryPage code="US" />
-                      </Suspense>
-                    } />
+                    <Route path="/argentina" element={<Navigate to="/" replace />} />
+                    <Route path="/colombia" element={<Navigate to="/" replace />} />
+                    <Route path="/mexico" element={<Navigate to="/" replace />} />
+                    <Route path="/argentina/seo" element={<Navigate to="/servicios/seo-marketing" replace />} />
+                    <Route path="/colombia/seo" element={<Navigate to="/servicios/seo-marketing" replace />} />
+                    <Route path="/mexico/seo" element={<Navigate to="/servicios/seo-marketing" replace />} />
+                    <Route path="/colombia/automatizacion-procesos" element={<Navigate to="/servicios/automatizaciones-ia" replace />} />
+                    <Route path="/colombia/desarrollo-web-bogota" element={<Navigate to="/" replace />} />
+                    <Route path="/colombia/desarrollo-web-cali" element={<Navigate to="/" replace />} />
+                    <Route path="/mexico/diseno-web-cdmx" element={<Navigate to="/" replace />} />
+                    <Route path="/colombia/desarrollo-web-medellin" element={<Navigate to="/" replace />} />
+                    <Route path="/colombia/desarrollo-web-barranquilla" element={<Navigate to="/" replace />} />
+                    <Route path="/mexico/diseno-web-monterrey" element={<Navigate to="/" replace />} />
+                    <Route path="/mexico/diseno-web-guadalajara" element={<Navigate to="/" replace />} />
+                    <Route path="/mexico/automatizacion-procesos" element={<Navigate to="/servicios/automatizaciones-ia" replace />} />
+                    <Route path="/estados-unidos" element={<Navigate to="/" replace />} />
                     {/* Old Salta URLs. In production nginx answers them with a 301 (deploy/websysrl-redirects.conf);
                         these routes cover the dev server and any host without those rules. */}
-                    <Route path="/desarrollo-web-salta" element={<Navigate to="/diseno-web-salta" replace />} />
-                    <Route path="/diseno-web-en-salta" element={<Navigate to="/diseno-web-salta" replace />} />
+                    <Route path="/desarrollo-web-salta" element={<Navigate to="/" replace />} />
+                    <Route path="/diseno-web-en-salta" element={<Navigate to="/" replace />} />
                     <Route path="/politica-de-privacidad" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
                         <PrivacyPolicyPage />
@@ -380,16 +248,8 @@ function App() {
                 </main>
 
                 <SiteChrome>
-                  <Suspense fallback={null}>
-                    <Footer />
-                  </Suspense>
+                  <RedesignFooter />
                 </SiteChrome>
-
-                <NotOnPanel>
-                  <Suspense fallback={null}>
-                    <WhatsAppButton />
-                  </Suspense>
-                </NotOnPanel>
 
                 <Suspense fallback={null}>
                   <ScrollToTop />

@@ -20,7 +20,7 @@ const jsonLd = {
     name: 'Websy',
     founder: { '@type': 'Person', name: 'Agustín Dávila', jobTitle: 'Contador Público Nacional', url: 'https://www.websysrl.com/autores/agustin-davila' },
     employee: [{ '@type': 'Person', name: 'Sebastian Aguirre', jobTitle: 'Líder técnico', url: 'https://www.websysrl.com/autores/sebastian-aguirre' }],
-    address: { '@type': 'PostalAddress', streetAddress: 'San Luis 2105', addressLocality: 'Salta', postalCode: '4400', addressCountry: 'AR' },
+    address: { '@type': 'PostalAddress', addressLocality: 'Salta', addressCountry: 'AR' },
   },
 };
 
@@ -91,7 +91,7 @@ export const AboutPage = () => (
 
     <section className="py-14 md:py-20">
       <div className="container mx-auto px-5 lg:px-8 max-w-5xl grid md:grid-cols-[1fr_1.2fr] gap-10 items-center">
-        <img src="/images/oficina/oficina-websy-salta.webp" alt="Sala de reuniones de Websy en San Luis 2105, Salta" width="328" height="578" loading="lazy" className="w-full max-w-xs aspect-[3/4] object-cover rounded-2xl" />
+        <img src="/images/oficina/oficina-websy-salta.webp" alt="Sala de reuniones de Websy en Salta" width="328" height="578" loading="lazy" className="w-full max-w-xs aspect-[3/4] object-cover rounded-2xl" />
         <div>
           <h2 className="text-[26px] md:text-[34px] font-extrabold text-[#182A2C] tracking-tight">Dónde estamos</h2>
           <p className="mt-4 flex items-start gap-2.5 text-[16px] text-slate-700"><MapPin size={18} className="mt-1 shrink-0 text-[#556902]" /> {CONTACT.address}, Salta Capital. Con clientes de Salta nos reunimos en la oficina; con el resto, por videollamada y WhatsApp.</p>
@@ -99,7 +99,7 @@ export const AboutPage = () => (
             <Link to="/casos-de-exito" className="inline-flex items-center gap-2 rounded-full bg-[#182A2C] px-6 py-3.5 text-[15px] font-bold text-white hover:bg-black">
               Ver los proyectos <ArrowRight size={16} />
             </Link>
-            <Link to="/cotizador" className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-6 py-3.5 text-[15px] font-bold text-[#182A2C] hover:bg-slate-50">
+            <Link to="/planes" className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-6 py-3.5 text-[15px] font-bold text-[#182A2C] hover:bg-slate-50">
               ¿Cuánto cuesta mi web?
             </Link>
           </div>

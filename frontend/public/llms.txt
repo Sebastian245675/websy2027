@@ -5,37 +5,20 @@
 ## Datos clave
 
 - Ubicación: Salta, Argentina. Atiende a distancia en Argentina, México, Colombia, Chile, Perú, Uruguay, el resto de Latinoamérica y Estados Unidos.
-- Precios orientativos: sitios institucionales y landing pages desde USD 800; tiendas online de USD 1.800 a 3.500; sistemas de gestión para pymes de USD 4.000 a 8.000.
+- Precios: plan Primer paso USD 400, plan Emprendedor USD 850 (con tienda y Mercado Pago) y plan Empresa desde USD 5.000. Precio fijo en dólares.
 - Plazos habituales: landing page en 5 a 7 días hábiles; sitio institucional en 2 a 3 semanas; tienda online en 3 a 6 semanas.
-- Forma de pago: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega. Argentina: Naranja X o Mercado Pago. Exterior: Dólar App o Binance.
+- Forma de pago: 30% al inicio, 30% a mitad del proyecto y 40% antes de publicar. Transferencia, tarjeta de crédito o débito y link de Mercado Pago; desde el exterior, ARQ, Stripe o PayPal.
 - Rubros con proyectos publicados: estudios jurídicos, psicología, tiendas online, sistemas de gestión, industria y servicios, hotelería, inmobiliarias.
-- Contacto por país: Colombia +57 305 357 7980; Argentina y México +54 9 388 484-6695 · https://www.websysrl.com/contacto
+- Contacto para todos los países: +54 9 388 484-6695 (WhatsApp) · https://www.websysrl.com/contacto
 - Precios y planes: https://www.websysrl.com/planes
 
-## Por país
+## Dónde trabajamos
 
-- [Desarrollo web en Argentina](https://www.websysrl.com/argentina): páginas, tiendas, sistemas y automatizaciones para empresas argentinas, con precios en pesos y casos reales.
-- [SEO en Argentina](https://www.websysrl.com/argentina/seo): plan mensual de posicionamiento, mejoras técnicas y contenido por USD 200 al mes, con referencia en pesos argentinos.
-- [Desarrollo web en Colombia](https://www.websysrl.com/colombia): proyectos en Bogotá; precios orientativos en pesos colombianos y pago desde Colombia.
-- [SEO en Colombia](https://www.websysrl.com/colombia/seo): plan mensual de posicionamiento nacional y local, con seguimiento e informe de resultados.
-- [Diseño y desarrollo web en Bogotá](https://www.websysrl.com/colombia/desarrollo-web-bogota): servicio remoto, precios en COP y cuatro casos reales publicados en Bogotá.
-- [Desarrollo web en Cali](https://www.websysrl.com/colombia/desarrollo-web-cali): páginas web, tiendas virtuales y automatización de marketing y WhatsApp para empresas de Cali.
-- [Automatización de procesos en Colombia](https://www.websysrl.com/colombia/automatizacion-procesos): WhatsApp, CRM, n8n, agentes de IA e integraciones para empresas colombianas.
-- [Desarrollo web en México](https://www.websysrl.com/mexico): webs, tiendas en línea y sistemas multisucursal; precios orientativos en pesos mexicanos y pago desde México.
-- [SEO en México](https://www.websysrl.com/mexico/seo): plan mensual para mejorar búsquedas comerciales en México y sus ciudades.
-- [Diseño web en Ciudad de México](https://www.websysrl.com/mexico/diseno-web-cdmx): páginas web desde MXN 15.000, tiendas en línea con SPEI u OXXO y sistemas multisucursal para negocios de la CDMX; pago en 3 partes.
-- [Diseño web en Medellín](https://www.websysrl.com/colombia/desarrollo-web-medellin): páginas web desde COP 3.000.000, tiendas virtuales con PSE y Nequi y automatización de WhatsApp para empresas de Medellín y el Valle de Aburrá; servicio remoto.
-- [Diseño web en Barranquilla](https://www.websysrl.com/colombia/desarrollo-web-barranquilla): páginas web desde COP 3.000.000, tiendas virtuales y automatización de WhatsApp para empresas de Barranquilla y la Costa Caribe; servicio remoto.
-- [Diseño web en Monterrey](https://www.websysrl.com/mexico/diseno-web-monterrey): páginas web desde MXN 15.000, tiendas en línea y sistemas multisucursal para empresas industriales y de servicios de Monterrey; pago en 3 partes.
-- [Diseño web en Guadalajara](https://www.websysrl.com/mexico/diseno-web-guadalajara): páginas web desde MXN 15.000 y tiendas en línea con SPEI u OXXO para negocios de Guadalajara y Zapopan; pago en 3 partes.
-- [Automatización de procesos en México](https://www.websysrl.com/mexico/automatizacion-procesos): automatización empresarial con IA, WhatsApp, CRM y sistemas conectados.
-- [Websy en Estados Unidos](https://www.websysrl.com/estados-unidos): webs bilingües y automatización de consultas para negocios hispanos.
-- [Diseño web en Salta](https://www.websysrl.com/diseno-web-salta): oficina en San Luis 2105, Salta Capital.
+- [Páginas web en Argentina](https://www.websysrl.com/): Websy trabaja desde Salta para negocios de toda Argentina (Salta, Jujuy, Tucumán, Córdoba, Buenos Aires, Rosario, Mendoza y más), con el mismo precio en todo el país. También hace proyectos a distancia en Colombia, México, Perú y Estados Unidos.
 
 ## Servicios
 
 - [Desarrollo Web Profesional](https://www.websysrl.com/servicios/desarrollo-web): Una página web profesional para una pyme cuesta desde USD 800 en Websy: una landing page está lista en 5 a 7 días hábiles y un sitio institucional en 2 a 3 semanas.
-- [Diseño UI/UX](https://www.websysrl.com/servicios/ui-ux): El diseño UI/UX está incluido en cada web, tienda, app o sistema que hacemos: diseñamos las pantallas en Figma y las aprobás en un prototipo navegable antes de que se programe una línea de código.
 - [Tiendas E-commerce](https://www.websysrl.com/servicios/ecommerce): Una tienda online a medida cuesta entre USD 1.800 y 3.500 en Websy y está lista en 3 a 6 semanas, según la cantidad de productos y las integraciones.
 - [Aplicaciones Móviles](https://www.websysrl.com/servicios/aplicaciones-moviles): Una app para Android e iPhone cuesta desde USD 2.000 en Websy si es informativa o de catálogo, entre USD 3.000 y 5.000 si maneja turnos, pedidos o reservas, y desde USD 5.000 si tiene pagos, mapa en tiempo real o chat.
 - [Automatización de Procesos con IA](https://www.websysrl.com/servicios/automatizaciones-ia): Automatizamos procesos empresariales que hoy dependen de copiar datos, responder siempre lo mismo o perseguir tareas a mano.

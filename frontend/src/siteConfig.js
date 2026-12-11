@@ -5,16 +5,13 @@ export const CONTACT = {
   phoneDisplay: '+54 9 388 484-6695',
   whatsapp: '5493884846695',
   location: 'Salta, Argentina',
-  address: 'San Luis 2105, Salta',
+  address: 'Salta, Argentina',
 };
 
-export const COLOMBIA_CONTACT = {
-  ...CONTACT,
-  phoneDisplay: '+57 305 357 7980',
-  whatsapp: '573053577980',
-};
+// Un solo número para todo el sitio y todos los países (decisión de Agustín, dic-2026).
+export const COLOMBIA_CONTACT = CONTACT;
 
-export const contactForCountry = (countryCode) => countryCode === 'CO' ? COLOMBIA_CONTACT : CONTACT;
+export const contactForCountry = () => CONTACT;
 
 export const countryCodeForPath = (pathname = '') => {
   if (pathname.startsWith('/colombia')) return 'CO';

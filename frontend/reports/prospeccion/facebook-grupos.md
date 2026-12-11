@@ -140,7 +140,7 @@ Cambiar la ciudad según el grupo. Para grupos de Argentina, pasarlas a voseo ("
 
 **Pasar a WhatsApp**
 
-> ¡Perfecto! Te escribo por WhatsApp para pasarte los detalles: +57 305 357 7980. O si prefieres, déjame tu número.
+> ¡Perfecto! Te escribo por WhatsApp para pasarte los detalles: +54 9 388 484-6695. O si prefieres, déjame tu número.
 
 ---
 
