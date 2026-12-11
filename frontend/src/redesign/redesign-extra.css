@@ -1,0 +1,29 @@
+/* Piezas del rediseño que la maqueta no tenía (casos con captura, rubros, formulario, 404). Mismo sistema de marca. */
+.wz .ph-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.wz .k-mud{color:var(--mud);font-size:15px}
+.wz .ctiles{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.wz .ctile{display:flex;flex-direction:column;gap:8px;color:var(--tx);text-decoration:none;transition:transform .15s}
+.wz .ctile:hover{transform:translate(-2px,-2px)}
+.wz .ctile img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:10px;background:var(--cr2)}
+.wz .ctile-ph{aspect-ratio:16/10;border-radius:12px;background:var(--vp);color:var(--li);display:flex;align-items:flex-end;padding:18px;font-weight:700;font-size:24px;line-height:1.15;margin-bottom:10px}
+.wz .ctile .k{font-size:13px;color:var(--mu)}
+.wz .ctile h3{font-size:20px;color:var(--vp)}
+.wz .ctile-r{font-weight:600;color:var(--vp);font-size:15px}
+.wz .ctile .lnk{margin-top:auto;padding-top:8px;align-self:flex-start;color:var(--vp)}
+.wz .shot{width:100%;height:auto;border-radius:18px;box-shadow:8px 8px 0 var(--vp2);display:block}
+.wz .chips a{border:1.5px solid #2f554c;color:var(--cr);padding:9px 18px;border-radius:999px;font-size:15px;text-decoration:none}
+.wz .chips a:hover{border-color:var(--li);color:var(--li)}
+.wz .faq details p{color:var(--tx)}
+.wz .lform{display:grid;gap:14px;margin-top:20px}
+.wz .lform label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--vp)}
+.wz .lform input,.wz .lform textarea,.wz .lform select{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid #cfcbb2;background:#fff;color:var(--tx);width:100%}
+.wz .lform input:focus,.wz .lform textarea:focus,.wz .lform select:focus{outline:2px solid var(--vp);outline-offset:1px}
+.wz .lform .btn{justify-self:start;cursor:pointer;background:var(--vp);color:var(--cr);box-shadow:4px 4px 0 var(--li)}
+.wz .lform .ok{color:var(--vp);font-weight:600}
+.wz .lform .err{color:var(--ro);font-weight:600}
+.wz .legal{max-width:820px}
+.wz .legal h2{font-size:24px;margin:34px 0 10px;color:var(--li)}
+.wz .legal p,.wz .legal li{color:var(--cr2);line-height:1.7}
+.wz .legal ul{margin:0 0 14px 22px}
+@media (max-width:900px){.wz .ctiles{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.wz .ctiles{grid-template-columns:1fr}.wz .ph-row .pose{display:none}}
