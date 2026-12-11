@@ -65,10 +65,6 @@
     "include": [
       "/",
       "/planes",
-      "/planes/estandar",
-      "/planes/comercio",
-      "/planes/pymes",
-      "/planes/corpo",
       "/quienes-somos",
       "/casos-de-exito",
       "/contacto",

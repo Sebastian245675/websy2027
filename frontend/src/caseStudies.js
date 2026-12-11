@@ -92,7 +92,7 @@ export const caseStudies = [
     verified: { sitemapUrls: 6, rendering: 'Aplicación React (Vite)' },
     faq: [
       { q: '¿Conviene una tienda a medida o Tiendanube / Shopify?', a: 'Si recién empezás y tenés pocos productos, una plataforma es más rápida. Cuando las comisiones o las limitaciones de la plantilla empiezan a pesar, una tienda a medida como esta te da control total del diseño y de los costos.' },
-      { q: '¿Cuánto cuesta una tienda online a medida?', a: 'Las tiendas online van de USD 1.800 a 3.500 según funcionalidades. Una tienda suele estar lista en 3 a 6 semanas.' },
+      { q: '¿Cuánto cuesta una tienda online a medida?', a: 'La tienda online va en el plan Emprendedor, de USD 850, con carrito y Mercado Pago. Si necesitás un panel o integraciones a medida, va en el plan Empresa, desde USD 5.000.' },
     ],
   },
   {
@@ -102,10 +102,10 @@ export const caseStudies = [
     service: 'ecommerce',
     h1: 'Tienda online con panel de administración: Regala Algo',
     seoTitle: 'Tienda online con +3.000 productos: caso Regala Algo',
-    seoDescription: 'E-commerce con panel propio de stock, pedidos y ventas: más de 3.000 productos y $2M ARS por mes en ventas con USD 600 de inversión.',
+    seoDescription: 'E-commerce con panel propio de stock, pedidos y ventas: más de 3.000 productos y unos USD 2.000 por mes en ventas con USD 600 de inversión.',
     location: 'Argentina',
     type: 'E-commerce con panel administrativo',
-    summary: 'Tienda online de regalería y electrodomésticos con un panel administrativo propio para gestionar inventario, pedidos y análisis de ventas. Hoy tiene más de 3.000 productos activos y vende alrededor de $2M ARS por mes, con una inversión inicial de USD 600.',
+    summary: 'Tienda online de regalería y electrodomésticos con un panel administrativo propio para gestionar inventario, pedidos y análisis de ventas. Hoy tiene más de 3.000 productos activos y vende en promedio unos USD 2.000 por mes, con una inversión inicial de USD 600.',
     challenge: 'Con miles de productos, cargar y mantener el stock a mano en una plataforma genérica se vuelve un trabajo de tiempo completo. El negocio necesitaba un panel hecho para su forma de operar: ver el inventario, los pedidos y las ventas en un solo lugar.',
     solution: [
       'Tienda online con catálogo de más de 3.000 productos.',
@@ -117,7 +117,7 @@ export const caseStudies = [
     ],
     verified: { sitemapUrls: 6, rendering: 'Aplicación React (Vite)' },
     faq: [
-      { q: '¿Cuánto puede vender una tienda online chica?', a: 'Depende del rubro y de la inversión en tráfico. En este caso, con una inversión inicial de USD 600, la tienda llegó a unos $2M ARS por mes en ventas (alrededor de USD 1.000).' },
+      { q: '¿Cuánto puede vender una tienda online chica?', a: 'Depende del rubro y de la inversión en tráfico. En este caso, con una inversión inicial de USD 600, la tienda vende en promedio unos USD 2.000 por mes.' },
     ],
   },
   {
@@ -177,7 +177,7 @@ export const caseStudies = [
     verifiedAt: '2026-11-07',
     faq: [
       { q: '¿Qué necesita un marketplace de repuestos para que la gente compre?', a: 'Que el comprador sepa que la pieza le sirve (búsqueda por marca, modelo y año), que su dinero esté protegido hasta recibirla y que los vendedores estén verificados. Sin esas tres cosas, el comprador prefiere ir al almacén.' },
-      { q: '¿Cuánto cuesta hacer un marketplace como este?', a: 'Un marketplace con varios vendedores, pagos y panel se cotiza como sistema a medida. En Websy los sistemas parten de USD 4.000, y el precio final depende de los medios de pago, la carga de inventario y la logística. Queda por escrito antes de empezar.' },
+      { q: '¿Cuánto cuesta hacer un marketplace como este?', a: 'Un marketplace con varios vendedores, pagos y panel se cotiza como sistema a medida. En Websy los sistemas van en el plan Empresa, desde USD 5.000, y el precio final depende de los medios de pago, la carga de inventario y la logística. Queda por escrito antes de empezar.' },
     ],
   },
   {
@@ -213,24 +213,26 @@ export const caseStudies = [
     portfolioId: 'bicicletas-mx',
     hub: 'sistemas-de-gestion',
     service: 'sistemas-gestion',
-    h1: 'Sistema de gestión para 4 sucursales con tienda online: bicicletería en México',
-    seoTitle: 'Sistema multisucursal con tienda online en México',
-    seoDescription: 'Sistema de gestión para las 4 sucursales de una cadena de bicicletas en México, con la tienda online conectada al mismo inventario.',
+    h1: 'Sistema de gestión para sucursales: Voltium pasó de pérdida a ganancia',
+    seoTitle: 'Sistema de gestión multisucursal en México: caso Voltium',
+    seoDescription: 'Sistema de gestión para las sucursales de Voltium en México: mostró cuáles perdían plata, cerró las deficitarias y hoy el negocio está en ganancia.',
     location: 'México',
-    type: 'Sistema de gestión + e-commerce',
-    summary: 'Sistema de gestión para una cadena de bicicletas con 4 sucursales en México, más una tienda online conectada al mismo sistema. Las cuatro sucursales y la tienda trabajan sobre una sola base de datos.',
-    challenge: 'Con varias sucursales, cada local tiende a llevar su propio stock. El resultado: una bicicleta que figura disponible online pero ya se vendió en otra sucursal, o un cliente que se va porque en su local no había un modelo que sobraba en otro.',
+    type: 'Sistema de gestión + tienda online',
+    summary: 'Sistema de gestión para Voltium, un negocio con varias sucursales en México, con la tienda online conectada al mismo sistema. Con todos los números en un solo lugar, el negocio vio qué sucursales perdían plata, cerró las deficitarias, sostuvo las rentables y pasó de pérdida a ganancia.',
+    challenge: 'El negocio, en conjunto, daba pérdida. Cada sucursal llevaba sus números por separado, así que no había forma de ver cuál ganaba y cuál se comía la ganancia de las demás.',
     solution: [
-      'Un solo sistema de gestión compartido por las 4 sucursales.',
+      'Un solo sistema de gestión con las ventas, los costos y el stock de cada sucursal.',
       'Tienda online conectada al mismo sistema.',
+      'Números por sucursal para decidir cuáles sostener y cuáles cerrar.',
     ],
     decisions: [
-      { title: 'Una sola fuente de datos', text: 'Sucursales y tienda online leen y escriben sobre la misma base. Lo que se vende en un local deja de estar disponible online al instante, sin sincronizaciones manuales.' },
+      { title: 'Ver cada sucursal por separado', text: 'Con todos los números en el mismo sistema quedó claro qué sucursales eran deficitarias. Voltium cerró las que perdían plata y sostuvo las rentables.' },
+      { title: 'Una sola fuente de datos', text: 'Sucursales y tienda online leen y escriben sobre la misma base: lo que se vende en un local deja de estar disponible online al instante.' },
     ],
     verified: null,
     faq: [
-      { q: '¿Trabajan con empresas de México?', a: 'Sí. Este proyecto se hizo a distancia para una cadena mexicana. Desde México se puede pagar con Dólar App o Binance, en 3 pagos: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega.' },
-      { q: '¿Cuánto cuesta un sistema de gestión para una pyme?', a: 'Los sistemas de gestión para pymes van de USD 4.000 a 8.000 según módulos e integraciones.' },
+      { q: '¿Trabajan con empresas de México?', a: 'Sí. Este proyecto se hizo a distancia para una cadena mexicana. Desde México se puede pagar con ARQ, Stripe o PayPal, en 3 pagos: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega.' },
+      { q: '¿Cuánto cuesta un sistema de gestión para una pyme?', a: 'Los sistemas de gestión van en el plan Empresa, desde USD 5.000, según módulos e integraciones.' },
     ],
   },
   {
@@ -362,7 +364,7 @@ export const caseStudies = [
     ],
     verified: { rendering: 'HTML estático' },
     faq: [
-      { q: '¿Trabajan con empresas de Estados Unidos?', a: 'Sí. STL Gold Landscaping es de St. Louis, Missouri. Trabajamos a distancia, en inglés o español, y se puede pagar con Dólar App o Binance.' },
+      { q: '¿Trabajan con empresas de Estados Unidos?', a: 'Sí. STL Gold Landscaping es de St. Louis, Missouri. Trabajamos a distancia, en inglés o español, y se puede pagar con ARQ, Stripe o PayPal.' },
     ],
   },
 
@@ -480,7 +482,7 @@ export const caseStudies = [
     ],
     verified: { schema: ['ProfessionalService', 'Offer'], rendering: 'HTML estático' },
     faq: [
-      { q: '¿Cuánto tarda una landing page?', a: 'Una landing page suele estar lista en 5 a 7 días hábiles. Los sitios institucionales y landing pages arrancan en USD 800.' },
+      { q: '¿Cuánto tarda una landing page?', a: 'Una landing page suele estar lista en 5 a 7 días hábiles. Una web empieza en USD 400 con el plan Primer paso.' },
     ],
   },
 ];

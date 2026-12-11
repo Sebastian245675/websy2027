@@ -19,10 +19,6 @@ const today = new Date().toISOString().slice(0, 10);
 const staticPages = [
   { loc: '/', page: 'redesign/fragments.js', changefreq: 'weekly', priority: '1.0' },
   { loc: '/planes', page: 'redesign/fragments.js', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/planes/estandar', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
-  { loc: '/planes/comercio', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
-  { loc: '/planes/pymes', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
-  { loc: '/planes/corpo', page: 'pages/PlanDetailPage.jsx', changefreq: 'monthly', priority: '0.8' },
   { loc: '/quienes-somos', page: 'pages/AboutPage.jsx', changefreq: 'yearly', priority: '0.6' },
   { loc: '/casos-de-exito', page: 'pages/SuccessStoriesPage.jsx', changefreq: 'monthly', priority: '0.8' },
   { loc: '/contacto', page: 'pages/ContactPage.jsx', changefreq: 'monthly', priority: '0.9' },
@@ -32,9 +28,9 @@ const staticPages = [
 // Routes in App.js that are deliberately not in the sitemap
 // Rediseño dic-2026: países, ciudades, Salta, cotizador y auditoría redirigen (301) y salen del mapa del sitio
 const REDIRECTED = ['/diseno-web-salta', '/cotizador', '/auditoria-gratis', '/argentina', '/argentina/seo', '/colombia', '/colombia/seo', '/colombia/desarrollo-web-bogota', '/colombia/desarrollo-web-cali', '/mexico', '/mexico/seo', '/mexico/diseno-web-cdmx', '/colombia/desarrollo-web-medellin', '/colombia/desarrollo-web-barranquilla', '/mexico/diseno-web-monterrey', '/mexico/diseno-web-guadalajara', '/colombia/automatizacion-procesos', '/mexico/automatizacion-procesos', '/estados-unidos'];
-const NOT_IN_SITEMAP = ['/panel', '/panel-cotizaciones', '/lp/:slug', '*', '/desarrollo-web-salta', '/diseno-web-en-salta', '/servicios', '/servicios/ui-ux', '/servicios/diseno-ux-ui', ...REDIRECTED];
+const NOT_IN_SITEMAP = ['/panel', '/panel-cotizaciones', '/lp/:slug', '*', '/desarrollo-web-salta', '/diseno-web-en-salta', '/servicios', '/servicios/ui-ux', '/servicios/diseno-ux-ui', '/planes/:planId', ...REDIRECTED];
 // Dynamic routes; their URLs come from services, case studies and blog posts below
-const DYNAMIC_ROUTES = ['/planes/:planId', '/servicios/:slug', '/casos-de-exito/:slug', '/blog/:slug', '/autores/:slug'];
+const DYNAMIC_ROUTES = ['/servicios/:slug', '/casos-de-exito/:slug', '/blog/:slug', '/autores/:slug'];
 
 // A new public route in App.js must be added to staticPages (or to one of the lists above)
 const appRoutes = [...fs.readFileSync(path.join(SRC, 'App.js'), 'utf8').matchAll(/<Route path="([^"]+)"/g)].map((m) => m[1]);
