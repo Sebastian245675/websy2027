@@ -169,9 +169,13 @@ const pool = async (items, size, fn) => {
   // Duplicates and moved URLs
   await expectRedirect(`${SITE}/index.html`, `${SITE}/`);
   await expectRedirect(`${SITE}/blog/index.html`, `${SITE}/blog`);
-  // /servicios se eliminó: todas sus variantes van en un salto a /argentina (deploy/websysrl-redirects.conf)
-  await expectRedirect(`${SITE}/servicios`, `${SITE}/argentina`);
-  await expectRedirect(`${SITE}/servicios/index.html`, `${SITE}/argentina`);
+  // /servicios se eliminó: todas sus variantes van en un salto al inicio (rediseño dic-2026, deploy/websysrl-redirects.conf)
+  await expectRedirect(`${SITE}/servicios`, `${SITE}/`);
+  await expectRedirect(`${SITE}/servicios/index.html`, `${SITE}/`);
+  // Una sola web: países, ciudades y Salta van al inicio en un salto
+  await expectRedirect(`${SITE}/colombia`, `${SITE}/`);
+  await expectRedirect(`${SITE}/argentina`, `${SITE}/`);
+  await expectRedirect(`${SITE}/mexico/seo`, `${SITE}/servicios/seo-marketing`);
   await expectRedirect(`${SITE}/planes/?utm_source=test`, `${SITE}/planes?utm_source=test`);
   await expectPage(`${SITE}/planes?utm_source=test`, { canonical: `${SITE}/planes` });
   await expectPage(`${SITE}/blog?pagina=2`, { canonical: `${SITE}/blog` });
