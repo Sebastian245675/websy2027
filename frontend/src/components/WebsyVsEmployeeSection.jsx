@@ -99,7 +99,7 @@ export const WebsyVsEmployeeSection = () => {
 
         <div className="mt-8">
           <button
-            onClick={() => navigate('/auditoria-gratis')}
+            onClick={() => navigate('/contacto')}
             className="inline-flex items-center justify-center gap-2 rounded-full bg-[#26251E]/[0.07] px-6 py-3 text-[15px] text-[#26251E] transition-colors hover:bg-[#26251E]/[0.12]"
           >
             Calcular cuánto ahorra mi empresa

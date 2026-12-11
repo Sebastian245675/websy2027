@@ -542,7 +542,7 @@ const Prospects = ({ scoped, onOpen }) => {
 };
 
 // Número o casilla desde la que sale cada envío (los servidores de campaña lo informan en extra.remitente)
-export const senderOf = (p) => p.extra?.remitente || (p.canal === 'email' ? 'websyagencia@gmail.com' : '+57 305 357 7980');
+export const senderOf = (p) => p.extra?.remitente || (p.canal === 'email' ? 'websyagencia@gmail.com' : '+54 9 388 484-6695');
 const dayOf = (p) => String(p.programadoPara || '').slice(0, 10);
 
 const Queue = ({ queued: all, qf, onSaved }) => {

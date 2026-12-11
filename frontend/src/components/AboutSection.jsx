@@ -107,7 +107,7 @@ export const AboutSection = () => {
             </Link>
           </div>
           <button
-            onClick={() => navigate('/auditoria-gratis')}
+            onClick={() => navigate('/contacto')}
             className="group shrink-0 inline-flex items-center justify-center gap-3 rounded-full bg-[#d9fb06] px-7 py-4 text-[15px] font-bold text-[#182A2C] transition-colors hover:bg-white"
           >
             Pedir auditoría gratuita
