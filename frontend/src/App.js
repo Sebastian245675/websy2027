@@ -9,7 +9,8 @@ import { LoadingProvider, ErrorBoundary, ToastProvider } from "./components/UXEn
 import { installWhatsAppLinkTracking } from "./lib/tracking";
 
 // Rediseño dic-2026: inicio, planes, cabecera y pie con el manual de marca
-import { RedesignHome, RedesignPlans } from "./redesign/RedesignPages";
+import { RedesignHome, RedesignPlans, RedesignService, RedesignAbout, RedesignContact } from "./redesign/RedesignPages";
+import { RedesignCasesList, RedesignCasePage, RedesignNotFound } from "./redesign/RedesignCases";
 import { RedesignHeader, RedesignFooter } from "./redesign/RedesignChrome";
 
 
@@ -25,43 +26,15 @@ const ScrollToTop = lazy(() => {
 });
 
 // Lazy load pages - these are not needed for initial render
-const ContactPage = lazy(() => {
-  const start = performance.now();
-  console.log('📥 [LAZY] Loading ContactPage...');
-  return import("./pages/ContactPage").then(module => {
-    const end = performance.now();
-    console.log('✅ [LAZY] ContactPage loaded in', Math.round(end - start), 'ms');
-    return { default: module.ContactPage };
-  });
-});
 
 
-const PlanDetailPage = lazy(() =>
-  import("./pages/PlanDetailPage").then(module => ({ default: module.PlanDetailPage }))
-);
 
 const LeadsPanel = lazy(() =>
   import("./pages/LeadsPanel").then(module => ({ default: module.LeadsPanel }))
 );
 
-const SuccessStoriesPage = lazy(() => {
-  const start = performance.now();
-  console.log('📥 [LAZY] Loading SuccessStoriesPage...');
-  return import("./pages/SuccessStoriesPage").then(module => {
-    console.log('✅ [LAZY] SuccessStoriesPage loaded in', Math.round(performance.now() - start), 'ms');
-    return { default: module.SuccessStoriesPage };
-  });
-});
 
-const CaseStudyPage = lazy(() =>
-  import("./pages/CaseStudyPage").then(module => ({ default: module.CaseStudyPage }))
-);
 
-const ServiceDetailPage = lazy(() => {
-  return import("./pages/ServiceDetailPage").then(module => {
-    return { default: module.ServiceDetailPage };
-  });
-});
 
 const BlogPage = lazy(() => {
   return import("./pages/BlogPage").then(module => {
@@ -83,16 +56,10 @@ const AuthorPage = lazy(() =>
   import("./pages/AuthorPage").then(module => ({ default: module.AuthorPage }))
 );
 
-const NotFoundPage = lazy(() =>
-  import("./pages/NotFoundPage").then(module => ({ default: module.NotFoundPage }))
-);
 
 
 
 
-const AboutPage = lazy(() =>
-  import("./pages/AboutPage").then(module => ({ default: module.AboutPage }))
-);
 
 
 
@@ -147,20 +114,12 @@ function App() {
                 <main>
                   <Routes>
                     <Route path="/" element={<RedesignHome />} />
-                    <Route path="/contacto" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <ContactPage />
-                      </Suspense>
-                    } />
+                    <Route path="/contacto" element={<RedesignContact />} />
                     {/* Rediseño dic-2026: una sola web. /servicios, países, ciudades y Salta van al inicio con 301
                         en producción (deploy/websysrl-redirects.conf); estas rutas cubren el servidor de desarrollo. */}
                     <Route path="/servicios" element={<Navigate to="/#soluciones" replace />} />
                     <Route path="/planes" element={<RedesignPlans />} />
-                    <Route path="/planes/:planId" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <PlanDetailPage />
-                      </Suspense>
-                    } />
+                    <Route path="/planes/:planId" element={<Navigate to="/planes" replace />} />
                     <Route path="/panel" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
                         <SEOHead title="Panel de consultas | Websy" noindex />
@@ -168,23 +127,11 @@ function App() {
                       </Suspense>
                     } />
                     <Route path="/panel-cotizaciones" element={<Navigate to="/panel" replace />} />
-                    <Route path="/casos-de-exito" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <SuccessStoriesPage />
-                      </Suspense>
-                    } />
-                    <Route path="/casos-de-exito/:slug" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <CaseStudyPage />
-                      </Suspense>
-                    } />
+                    <Route path="/casos-de-exito" element={<RedesignCasesList />} />
+                    <Route path="/casos-de-exito/:slug" element={<RedesignCasePage />} />
                     <Route path="/servicios/ui-ux" element={<Navigate to="/servicios/desarrollo-web" replace />} />
                     <Route path="/servicios/diseno-ux-ui" element={<Navigate to="/servicios/desarrollo-web" replace />} />
-                    <Route path="/servicios/:slug" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <ServiceDetailPage />
-                      </Suspense>
-                    } />
+                    <Route path="/servicios/:slug" element={<RedesignService />} />
                     <Route path="/blog" element={
                       <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
                         <BlogPage />
@@ -193,11 +140,7 @@ function App() {
                     <Route path="/diseno-web-salta" element={<Navigate to="/" replace />} />
                     <Route path="/cotizador" element={<Navigate to="/planes" replace />} />
                     <Route path="/auditoria-gratis" element={<Navigate to="/contacto" replace />} />
-                    <Route path="/quienes-somos" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <AboutPage />
-                      </Suspense>
-                    } />
+                    <Route path="/quienes-somos" element={<RedesignAbout />} />
                     {/* Versiones por país (src/countryPages.js), enlazadas con la home por hreflang */}
                     <Route path="/argentina" element={<Navigate to="/" replace />} />
                     <Route path="/colombia" element={<Navigate to="/" replace />} />
@@ -239,11 +182,7 @@ function App() {
                         <AuthorPage />
                       </Suspense>
                     } />
-                    <Route path="*" element={
-                      <Suspense fallback={<div style={{ minHeight: '100vh', paddingTop: '68px' }} />}>
-                        <NotFoundPage />
-                      </Suspense>
-                    } />
+                    <Route path="*" element={<RedesignNotFound />} />
                   </Routes>
                 </main>
 

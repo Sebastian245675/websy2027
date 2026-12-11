@@ -4,13 +4,13 @@ import { CONTACT } from './siteConfig';
 export const portfolio = [
   {
     id: 'bicicletas-mx',
-    title: "Bicicletería en México",
-    description: "Sistema de gestión para una cadena de bicicletas con 4 sucursales en México, más una tienda online conectada al mismo sistema.",
+    title: "Voltium",
+    description: "Sistema de gestión para las sucursales de Voltium en México, con la tienda online conectada al mismo sistema. Mostró qué sucursales perdían plata y el negocio pasó de pérdida a ganancia.",
     image: null,
     url: "",
     category: "Sistema de gestión + E-commerce · México",
     technologies: [],
-    client: "Bicicletería en México",
+    client: "Voltium",
     year: ""
   },
   {
@@ -268,20 +268,20 @@ export const caseResults = [
     client: 'Regala Algo',
     rubro: 'E-commerce de regalos',
     what: 'Tienda online con panel de stock, pedidos y ventas',
-    metric: '$2M ARS/mes',
-    metricLabel: 'en ventas (~USD 1.000 por mes)',
+    metric: '≈ USD 2.000',
+    metricLabel: 'por mes en ventas, en promedio',
     details: ['+3.000 productos activos en la tienda', 'Inversión inicial de USD 600'],
     url: 'https://regalaalgosrl.com/'
   },
   {
     id: 'bicicletas-mx',
     portfolioId: 'bicicletas-mx',
-    client: 'Bicicletería en México',
-    rubro: 'Bicicletas · México',
-    what: 'Sistema de gestión para 4 sucursales + tienda online',
-    metric: '4 sucursales',
-    metricLabel: 'en un solo sistema, con tienda online integrada',
-    details: ['Sistema de gestión compartido por las 4 sucursales', 'Tienda online conectada al sistema'],
+    client: 'Voltium',
+    rubro: 'Sistema de gestión · México',
+    what: 'Sistema de gestión para sucursales + tienda online',
+    metric: 'De pérdida a ganancia',
+    metricLabel: 'con el sistema de gestión',
+    details: ['Mostró qué sucursales perdían plata: cerró las deficitarias y sostuvo las rentables', 'Proyecta más de USD 25.000 de ganancia en 2027'],
     url: null
   }
 ];
