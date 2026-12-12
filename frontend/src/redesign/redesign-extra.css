@@ -27,3 +27,6 @@
 .wz .legal ul{margin:0 0 14px 22px}
 @media (max-width:900px){.wz .ctiles{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.wz .ctiles{grid-template-columns:1fr}.wz .ph-row .pose{display:none}}
+
+/* Página quieta mientras el menú del celular está abierto (fuera de .wz porque es la etiqueta html) */
+html.menu-open,html.menu-open body{overflow:hidden}

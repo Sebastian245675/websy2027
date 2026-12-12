@@ -20,33 +20,32 @@ export const RedesignHeader = () => {
   useEffect(() => {
     const root = ref.current;
     if (!root) return undefined;
-    const top = root.querySelector('#top');
-    const burger = root.querySelector('.burger');
-    if (!top || !burger) return undefined;
-    burger.setAttribute('aria-expanded', 'false');
-    const toggle = (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      const open = top.classList.toggle('open');
-      burger.textContent = open ? '✕' : '☰';
-      burger.setAttribute('aria-expanded', String(open));
-      burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    // Un solo oyente en el contenedor: sigue andando aunque la cabecera se vuelva a dibujar al cambiar de página
+    const setOpen = (open) => {
+      const top = root.querySelector('#top');
+      const burger = root.querySelector('.burger');
+      if (top) top.classList.toggle('open', open);
+      if (burger) {
+        burger.textContent = open ? '✕' : '☰';
+        burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      }
       document.documentElement.classList.toggle('menu-open', open);
     };
-    // Tocar cualquier enlace del menú lo cierra, aunque sea la misma página
-    const closeOnLink = (e) => {
-      if (!e.target.closest('.menu a') || !top.classList.contains('open')) return;
-      top.classList.remove('open');
-      burger.textContent = '☰';
-      burger.setAttribute('aria-expanded', 'false');
-      burger.setAttribute('aria-label', 'Abrir menú');
-      document.documentElement.classList.remove('menu-open');
+    const onClick = (e) => {
+      const top = root.querySelector('#top');
+      if (!top) return;
+      if (e.target.closest('.burger')) {
+        e.preventDefault();
+        setOpen(!top.classList.contains('open'));
+        return;
+      }
+      // Tocar cualquier enlace del menú lo cierra, aunque sea la misma página
+      if (e.target.closest('.menu a') && top.classList.contains('open')) setOpen(false);
     };
-    burger.addEventListener('click', toggle);
-    top.addEventListener('click', closeOnLink);
+    root.addEventListener('click', onClick);
     return () => {
-      burger.removeEventListener('click', toggle);
-      top.removeEventListener('click', closeOnLink);
+      root.removeEventListener('click', onClick);
       document.documentElement.classList.remove('menu-open');
     };
   }, []);
