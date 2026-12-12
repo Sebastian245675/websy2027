@@ -22,9 +22,33 @@ export const RedesignHeader = () => {
     if (!root) return undefined;
     const top = root.querySelector('#top');
     const burger = root.querySelector('.burger');
-    const toggle = () => top && top.classList.toggle('open');
-    if (burger) burger.addEventListener('click', toggle);
-    return () => { if (burger) burger.removeEventListener('click', toggle); };
+    if (!top || !burger) return undefined;
+    burger.setAttribute('aria-expanded', 'false');
+    const toggle = (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const open = top.classList.toggle('open');
+      burger.textContent = open ? '✕' : '☰';
+      burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      document.documentElement.classList.toggle('menu-open', open);
+    };
+    // Tocar cualquier enlace del menú lo cierra, aunque sea la misma página
+    const closeOnLink = (e) => {
+      if (!e.target.closest('.menu a') || !top.classList.contains('open')) return;
+      top.classList.remove('open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded', 'false');
+      burger.setAttribute('aria-label', 'Abrir menú');
+      document.documentElement.classList.remove('menu-open');
+    };
+    burger.addEventListener('click', toggle);
+    top.addEventListener('click', closeOnLink);
+    return () => {
+      burger.removeEventListener('click', toggle);
+      top.removeEventListener('click', closeOnLink);
+      document.documentElement.classList.remove('menu-open');
+    };
   }, []);
 
   useEffect(() => {
@@ -32,6 +56,9 @@ export const RedesignHeader = () => {
     if (!root) return;
     const top = root.querySelector('#top');
     if (top) top.classList.remove('open');
+    const burger = root.querySelector('.burger');
+    if (burger) { burger.textContent = '☰'; burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Abrir menú'); }
+    document.documentElement.classList.remove('menu-open');
     root.querySelectorAll('.menu > a').forEach((a) => {
       const href = a.getAttribute('href');
       const on = ACTIVE.some(([prefix, link]) => href === link && pathname.startsWith(prefix));

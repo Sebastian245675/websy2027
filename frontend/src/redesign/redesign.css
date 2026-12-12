@@ -335,3 +335,6 @@ html{scroll-behavior:smooth}
 .wz .mq-t{animation-duration:45s}
 .wz .wa-f{width:52px;height:52px;right:14px;bottom:14px}
 .wz .wa-f svg{width:26px;height:26px}}
+.wz .burger{width:48px;height:48px;align-items:center;justify-content:center;font-size:30px;line-height:1;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
+@media(max-width:980px){.wz .burger{display:flex}}
+.wz html.menu-open,.wz html.menu-open body{overflow:hidden}
