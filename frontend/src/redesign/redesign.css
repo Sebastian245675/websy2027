@@ -281,7 +281,7 @@ html{scroll-behavior:smooth}
 .wz .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .wz .mq-t{display:flex;gap:22px;width:max-content;animation:mq 60s linear infinite;padding:4px 0 12px}
 .wz .mq.rev .mq-t{animation-direction:reverse;animation-duration:70s}
-.wz .mq:hover .mq-t{animation-play-state:paused}
+@media (hover:hover){.wz .mq:hover .mq-t{animation-play-state:paused}}
 @keyframes mq{to{transform:translateX(-50%)}}
 .wz .tq{width:360px;flex:0 0 auto;background:var(--cr);color:var(--vp);border-radius:var(--r);padding:26px;box-shadow:8px 8px 0 var(--vp2);display:flex;flex-direction:column;justify-content:space-between;margin:0;text-decoration:none}
 .wz .tq p{font-size:16px;line-height:1.5;color:var(--vp)}
@@ -312,3 +312,26 @@ html{scroll-behavior:smooth}
 .wz .art-side{position:static}}
 .wz .chips{display:flex;flex-wrap:wrap;gap:10px}
 .wz .chips span{border:1.5px solid #2f554c;color:var(--cr);padding:8px 16px;border-radius:999px;font-size:15px}
+.wz .mq{touch-action:pan-y}
+.wz .mq-t{will-change:transform;transform:translate3d(0,0,0)}
+.wz .btn-dk{background:var(--vp);color:var(--cr)}
+.wz .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--r);box-shadow:8px 8px 0 var(--vp2)}
+.wz .cmp-wrap table.cmp{box-shadow:none}
+.wz .cmp-hint{display:none;font-size:14px;color:var(--mud);margin-top:12px}
+.wz .split>*,.wz .grid2>*,.wz .cases>*{min-width:0}
+.wz .kv dd,.wz .card a{overflow-wrap:anywhere}
+@media(max-width:980px){.wz .top.open .menu{max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.wz .top.open .menu a{padding:12px 0}
+.wz .top.open .menu>.dd{order:2;margin-top:8px}
+.wz .top.open .menu>a{order:1}}
+@media(max-width:700px){.wz .sec{padding:56px 0}
+.wz .cmp-wrap table.cmp{min-width:600px;font-size:14px}
+.wz .cmp th,.wz .cmp td{padding:12px 10px}
+.wz .cmp-hint{display:block}
+.wz .cmp th:first-child,.wz .cmp td:first-child{position:sticky;left:0;z-index:1;background:var(--cr);min-width:140px;box-shadow:2px 0 0 var(--cr2)}
+.wz .cmp thead th:first-child{background:var(--cr2)}
+.wz .sec .pose{max-width:140px!important;width:140px!important}
+.wz .mq{-webkit-mask:none;mask:none}
+.wz .mq-t{animation-duration:45s}
+.wz .wa-f{width:52px;height:52px;right:14px;bottom:14px}
+.wz .wa-f svg{width:26px;height:26px}}

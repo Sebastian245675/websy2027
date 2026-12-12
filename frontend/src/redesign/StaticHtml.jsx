@@ -14,8 +14,11 @@ function wireBehaviors(root) {
     const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let cur = 0;
     let auto = true;
-    const timeouts = [];
+    let timeouts = [];
     const play = (k) => {
+      // Al tocar varias pestañas seguidas se cancelan las animaciones pendientes (evita que se trabe)
+      timeouts.forEach(clearTimeout);
+      timeouts = [];
       if (k === 1 && slides[1]) {
         slides[1].querySelectorAll('.bars i').forEach((b, i) => {
           b.style.height = '8%';
@@ -29,6 +32,7 @@ function wireBehaviors(root) {
       }
     };
     const show = (k) => {
+      if (k === cur && slides[k] && slides[k].classList.contains('show')) return;
       cur = k;
       slides.forEach((s, i) => s.classList.toggle('show', i === k));
       tabs.forEach((t, i) => t.setAttribute('aria-pressed', String(i === k)));
