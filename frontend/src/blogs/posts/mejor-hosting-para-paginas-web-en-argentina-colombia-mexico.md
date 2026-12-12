@@ -26,6 +26,24 @@ No hay un hosting que sea el mejor para todo. Estos son los proveedores más con
 | Tienda o sistema a medida | VPS o nube (DigitalOcean, Hetzner, AWS, Google Cloud) | Control total, base de datos propia y crecimiento sin cambiar de proveedor |
 | Base de datos administrada | Supabase, Neon o Firebase | Copias, escalado y seguridad sin administrar un servidor |
 
+## Opiniones: lo bueno y lo malo de cada hosting
+
+Nuestra opinión después de publicar y mantener webs y sistemas en varios de estos servicios. No es publicidad: ninguno nos paga por recomendarlo.
+
+| Hosting | Lo bueno | Lo malo |
+| --- | --- | --- |
+| Hostinger | Barato, panel simple y buen punto de partida para WordPress | El precio sube bastante al renovar; en los planes más bajos se nota con mucho tráfico |
+| SiteGround | Buen soporte y herramientas pensadas para WordPress | Renovación cara para un sitio chico |
+| Kinsta / WP Engine | Rendimiento y soporte de primer nivel para WordPress | Caros si la web tiene pocas visitas |
+| Vercel | Ideal para Next.js: cada cambio se publica solo y la web vuela | El plan gratuito es para uso personal; para una empresa corresponde el plan pago |
+| Netlify | Muy simple para sitios estáticos y formularios | El plan gratuito tiene límites de uso que una web con tráfico puede superar |
+| Cloudflare Pages | Plan gratuito generoso y una de las redes más rápidas | Menos práctico si la web necesita un servidor propio |
+| VPS (DigitalOcean, Hetzner) | Precio fijo, control total y espacio para tiendas y sistemas | Alguien tiene que mantenerlo: actualizaciones, seguridad y copias |
+| AWS / Google Cloud | Escalan a cualquier tamaño | Complejos de configurar y la factura cambia cada mes |
+| Shopify / Tiendanube | El hosting viene resuelto con la tienda | Pagas una cuota mensual y, según el plan, comisión por venta |
+
+En resumen: para un sitio de empresa moderno, Vercel o Cloudflare Pages; para WordPress, un hosting administrado; y para una tienda o un sistema a medida, un VPS con alguien que lo mantenga.
+
 ## Qué hosting conviene según tu web
 
 ### Sitio institucional o landing page

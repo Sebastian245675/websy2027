@@ -15,6 +15,17 @@ Esta guía es para desarrolladores y equipos técnicos: arquitectura de la integ
 
 Para exportación (factura E) existe un web service específico, distinto de WSFEv1.
 
+## URLs del WSAA y del WSFEv1
+
+Las direcciones oficiales de los web services siguen bajo el dominio afip.gov.ar (verificadas en diciembre de 2026). Agregando `?wsdl` al final obtenés la descripción del servicio (WSDL) para generar el cliente SOAP.
+
+| Servicio | Homologación (pruebas) | Producción |
+| --- | --- | --- |
+| WSAA (autenticación) | `https://wsaahomo.afip.gov.ar/ws/services/LoginCms` | `https://wsaa.afip.gov.ar/ws/services/LoginCms` |
+| WSFEv1 (factura electrónica) | `https://wswhomo.afip.gov.ar/wsfev1/service.asmx` | `https://servicios1.afip.gov.ar/wsfev1/service.asmx` |
+
+El método del WSAA que devuelve el ticket de acceso es `loginCms`. Cada ambiente usa su propio certificado: el de homologación no sirve en producción.
+
 ## Generar el certificado
 
 1. Generá una clave privada y un pedido de certificado (CSR) con OpenSSL, con el CUIT en el campo correspondiente del sujeto.

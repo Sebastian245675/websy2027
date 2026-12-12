@@ -37,6 +37,16 @@ export const RedesignPlans = () => (
   </>
 );
 
+// Título para Google de algunas páginas de servicio (Search Console, 12-dic-2026). Va aparte de la maqueta para que
+// no se pierda al volver a exportarla; el contenido visible no cambia.
+// - seo-marketing recibe por 301 /argentina/seo, /colombia/seo y /mexico/seo, que aparecían por "agencia seo" y sus
+//   variantes (unas 600 impresiones en 3 meses).
+// - desarrollo-web: "desarrollo web para empresas" y "empresa de desarrollo web".
+const SEO_TITLES = {
+  'seo-marketing': 'Agencia SEO: posicionamiento en Google para pymes | Websy',
+  'desarrollo-web': 'Desarrollo web para empresas desde USD 400 | Websy',
+};
+
 // Servicios: las 6 páginas del rediseño, con los planes y precios del manual
 export const RedesignService = () => {
   const { slug } = useParams();
@@ -44,7 +54,7 @@ export const RedesignService = () => {
   if (!page) return <RedesignNotFound />;
   return (
     <>
-      <SEOHead title={page.title} description={page.description} url={`${SITE_URL}/servicios/${slug}`} jsonLd={page.ld} />
+      <SEOHead title={SEO_TITLES[slug] || page.title} description={page.description} url={`${SITE_URL}/servicios/${slug}`} jsonLd={page.ld} />
       <StaticHtml html={page.html} behaviors />
     </>
   );
