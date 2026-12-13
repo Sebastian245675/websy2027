@@ -98,6 +98,8 @@ Configura eventos en Google Analytics 4 para los clics en WhatsApp y los envíos
 
 Cada "no" es una mejora concreta para empezar.
 
+Si hoy vendes sobre todo por redes, lee [cómo vender por Instagram](/blog/como-vender-por-instagram-tienda-online-estrategia).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo conseguir clientes con una página web?

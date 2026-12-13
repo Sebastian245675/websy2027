@@ -36,7 +36,7 @@ Una combinación habitual y probada: frontend en React o Next.js, backend en Nod
 
 ### Cobros recurrentes
 
-Para cobrar suscripciones se usan plataformas como Stripe (internacional) o Mercado Pago (suscripciones en varios países de Latinoamérica). Hay que resolver pruebas gratuitas, cambios de plan, fallos de cobro y facturación electrónica según el país. Ver [Stripe vs Mercado Pago](/blog/stripe-vs-mercadopago-cual-pasarela-pagos-elegir-ecommerce).
+Para cobrar suscripciones se usan plataformas como Stripe (internacional) o Mercado Pago (suscripciones en varios países de Latinoamérica). Hay que resolver pruebas gratuitas, cambios de plan, fallos de cobro y facturación electrónica según el país. Ver [Stripe vs Mercado Pago](/blog/stripe-vs-mercadopago-cual-pasarela-pagos-elegir-ecommerce). Los modelos de cobro con ejemplos están en [cómo monetizar una aplicación web o un SaaS](/blog/como-monetizar-una-app-movil-suscripciones-anuncios-in-app-purchases).
 
 ### Seguridad
 

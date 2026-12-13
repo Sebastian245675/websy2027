@@ -78,7 +78,7 @@ export const businessTechPosts = [
     seoKeywords: 'como crear una aplicacion movil, cuanto cuesta crear una app, desarrollo app movil precio, crear app desde cero, desarrollo aplicaciones moviles',
     category: 'Apps Móviles',
     date: '2026-07-28',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [201, 1104, 202]
@@ -148,7 +148,7 @@ export const businessTechPosts = [
     seoKeywords: 'software gestion inventario, control de stock, sistema inventario, gestion de inventarios, control de productos, software stock',
     category: 'Sistemas & ERP',
     date: '2026-07-23',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [501, 502, 505]
@@ -162,7 +162,7 @@ export const businessTechPosts = [
     seoKeywords: 'que es saas, software como servicio, saas que significa, saas ventajas, software saas ejemplos, modelo saas empresas',
     category: 'SaaS & Software Nube',
     date: '2026-07-22',
-    updated: '2026-11-14',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [101, 501, 601]

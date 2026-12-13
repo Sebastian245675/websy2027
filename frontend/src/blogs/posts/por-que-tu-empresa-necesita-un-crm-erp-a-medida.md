@@ -22,7 +22,7 @@ Si vendes, produces o entregas de una forma que te diferencia, adaptarla a un so
 
 ### Muchos usuarios
 
-Con abonos por usuario, el costo crece con cada persona que suma tu equipo. Un sistema propio no tiene ese costo.
+Con abonos por usuario, el costo crece con cada persona que suma tu equipo. Un sistema propio no tiene ese costo. Si todavía estás comparando sistemas de caja, mira las opciones de [ERP para pymes](/blog/erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida) por país.
 
 ### Varias sucursales o canales que comparten datos
 

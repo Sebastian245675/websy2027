@@ -8,7 +8,7 @@ export const cloudDevopsSecurityPosts = [
     seoKeywords: 'aws vs vercel vs firebase, hosting cloud react nextjs, infraestructura nube desarrollo, hosting servidor web argentina',
     category: 'APIs & Cloud',
     date: '2026-07-01',
-    updated: '2026-11-14',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [602, 603, 604]

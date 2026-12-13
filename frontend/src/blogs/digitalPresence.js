@@ -148,7 +148,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'que es un crm, crm para pymes, crm ventas, sistema crm empresa, como usar crm, crm para pequeñas empresas',
     category: 'Sistemas & ERP',
     date: '2026-07-21',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [501, 502, 909]

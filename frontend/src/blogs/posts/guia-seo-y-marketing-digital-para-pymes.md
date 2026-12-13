@@ -96,6 +96,8 @@ El detalle está en [plan de marketing digital para pymes](/blog/marketing-digit
 
 Ver [métricas de un sitio web](/blog/metricas-web-que-medir-google-analytics-kpis-sitio-web).
 
+Si prefieres delegar el SEO, los precios de un servicio mensual por tipo de proveedor están en [cuánto cuesta el SEO](/blog/cuanto-cuesta-el-seo-precio-servicio-seo-mensual).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto tarda el SEO en dar resultados?

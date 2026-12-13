@@ -81,6 +81,8 @@ Ver [métricas de un sitio web](/blog/metricas-web-que-medir-google-analytics-kp
 - **No responder rápido**: el marketing trae la consulta, la atención la convierte.
 - **Cambiar todo cada semana**: los canales necesitan tiempo para mostrar resultados.
 
+Si tu canal principal es Instagram, lo explicamos paso a paso en [cómo vender por Instagram](/blog/como-vender-por-instagram-tienda-online-estrategia).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo hacer un plan de marketing digital para una pyme?

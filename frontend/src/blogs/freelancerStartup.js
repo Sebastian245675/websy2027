@@ -106,7 +106,7 @@ export const freelancerStartupPosts = [
     seoKeywords: 'marketing digital pymes, plan marketing digital, estrategia marketing digital, marketing online empresas, como hacer marketing digital',
     category: 'SEO & Marketing',
     date: '2026-07-25',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [906, 1305, 1006]

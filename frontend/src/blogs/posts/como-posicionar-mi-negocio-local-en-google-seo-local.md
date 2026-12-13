@@ -85,6 +85,8 @@ Directorios de tu ciudad y de tu rubro, cámaras de comercio, asociaciones profe
 | Presencia en directorios locales y del rubro | |
 | Seguimiento de llamadas, rutas y clics del perfil | |
 
+Si quieres delegarlo, tienes los precios de referencia en [cuánto cuesta el SEO](/blog/cuanto-cuesta-el-seo-precio-servicio-seo-mensual).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el SEO local?

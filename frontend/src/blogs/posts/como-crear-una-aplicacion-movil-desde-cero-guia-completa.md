@@ -96,6 +96,8 @@ Ver también [qué es ASO](/blog/app-store-optimization-aso-como-posicionar-tu-a
 - **No prever el mantenimiento**: las tiendas exigen actualizaciones.
 - **Cuentas de las tiendas a nombre del desarrollador**.
 
+Antes de invertir, define cómo va a generar ingresos tu app: los 6 modelos están en [cómo monetizar una app](/blog/como-monetizar-una-app-movil-suscripciones-anuncios-in-app-purchases).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo crear una app desde cero sin saber programar?
@@ -104,7 +106,7 @@ Definiendo el problema, validando la idea, diseñando un prototipo y contratando
 
 ### ¿Cuánto cuesta crear una app?
 
-Una app sencilla para Android e iOS arranca en unos USD 2.000; una con pagos o tiempo real, en unos USD 5.000. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
+Una app sencilla para Android e iOS arranca en unos USD 2.000; una con pagos o tiempo real, en unos USD 5.000. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam). Para pedir cotizaciones comparables, usa el modelo de [presupuesto para hacer una app](/blog/presupuesto-para-hacer-una-app-ejemplo-desglosado).
 
 ### ¿Cuánto tarda crear una aplicación?
 

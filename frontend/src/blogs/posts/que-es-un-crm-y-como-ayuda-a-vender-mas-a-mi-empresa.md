@@ -73,7 +73,7 @@ Si vendes en el momento (por ejemplo, un comercio de mostrador) y no haces segui
 | CRM comercial (Pipedrive, Zoho, HubSpot pago) | Abono por usuario | Funciones completas | El costo crece con el equipo |
 | CRM a medida | Desarrollo más mantenimiento | Se adapta a tu proceso, sin costo por usuario | Mayor inversión inicial |
 
-Comparamos opciones en la [guía de sistemas de gestión y CRM](/blog/guia-sistemas-de-gestion-crm-y-erp-para-pymes) y explicamos cuándo conviene uno propio en [CRM a medida](/blog/por-que-tu-empresa-necesita-un-crm-erp-a-medida).
+Comparamos opciones en la [guía de sistemas de gestión y CRM](/blog/guia-sistemas-de-gestion-crm-y-erp-para-pymes) y explicamos cuándo conviene uno propio en [CRM a medida](/blog/por-que-tu-empresa-necesita-un-crm-erp-a-medida). Si además necesitas ordenar stock, compras y facturación, lee [ERP para pymes: opciones y precios](/blog/erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida).
 
 ## CRM e inteligencia artificial
 

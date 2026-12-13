@@ -1,4 +1,4 @@
-**Desarrollar una aplicación móvil para tu empresa conviene cuando tus clientes o tu equipo la van a usar con frecuencia (pedir, reservar, seguir un envío, registrar trabajo de campo); el proceso habitual es definir el problema, diseñar y probar un prototipo, desarrollar un MVP para Android e iOS con una sola base de código, publicarlo en Google Play y App Store y mejorarlo con datos de uso.** Una app sencilla arranca en unos USD 2.000 y una con pagos o tiempo real en unos USD 5.000.
+**Desarrollar una aplicación móvil para tu empresa conviene cuando tus clientes o tu equipo la van a usar con frecuencia (pedir, reservar, seguir un envío, registrar trabajo de campo); el proceso habitual es definir el problema, diseñar y probar un prototipo, desarrollar un MVP para Android e iOS con una sola base de código, publicarlo en Google Play y App Store y mejorarlo con datos de uso.** En el mercado, una app sencilla arranca en unos USD 2.000 y una con pagos o tiempo real en unos USD 5.000; en Websy, las apps van en el plan Empresa, desde USD 5.000.
 
 Esta guía es el punto de partida para cualquier empresa que evalúa tener una app: cuándo conviene (y cuándo no), qué tipos de apps existen, qué tecnología elegir, cómo es el proceso de desarrollo, cuánto cuesta, cómo se publica y cómo se mantiene. Al final están los artículos de la guía con el detalle de cada tema.
 
@@ -14,6 +14,15 @@ Esta guía es el punto de partida para cualquier empresa que evalúa tener una a
 | Los clientes te usan una o dos veces al año | No | Web o PWA |
 
 Una app no reemplaza a la web: la web es lo que aparece en Google; la app es para quien ya es tu cliente. Lo comparamos en detalle en [app nativa o PWA](/blog/aplicaciones-moviles-vs-web-apps-progresivas-pwa-cual-elegir).
+
+## Apps para pequeñas empresas: por dónde empezar
+
+Una pyme no necesita una app grande para empezar. Lo que mejor funciona:
+
+- **Una sola función que se use seguido**: pedir, reservar o repetir una compra. El resto se suma por etapas con la app ya en uso.
+- **Una sola base para Android, iPhone y web**, así se desarrolla y se mantiene una vez.
+- **Probar antes con una web o una PWA** si todavía no sabes si tus clientes van a instalar algo. Si la usan, la app es el paso siguiente.
+- **Medir desde el primer día** cuántos pedidos o reservas llegan por la app, para saber si se paga sola.
 
 ## Tipos de apps para empresas
 
@@ -54,7 +63,7 @@ El paso a paso completo está en [cómo crear una aplicación móvil](/blog/como
 | Con pagos y tiempo real | Desde USD 5.000 |
 | Marketplace o fintech | Según alcance |
 
-Son precios del mercado. En Websy, las apps van en el plan Empresa, desde USD 5.000, con el panel y la publicación en las tiendas incluidos. A esto se suman USD 99 por año de la cuenta de Apple, USD 25 por única vez de Google Play, el servidor y el mantenimiento. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam) y [cuánto cuesta mantener una app](/blog/cuanto-cuesta-mantener-una-aplicacion-movil-servidores-y-licencias).
+Son precios del mercado. En Websy, las apps van en el plan Empresa, desde USD 5.000, con el panel y la publicación en las tiendas incluidos. A esto se suman USD 99 por año de la cuenta de Apple, USD 25 por única vez de Google Play, el servidor y el mantenimiento. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam) y [cuánto cuesta mantener una app](/blog/cuanto-cuesta-mantener-una-aplicacion-movil-servidores-y-licencias). Un modelo con las partidas y tres ejemplos desglosados está en [presupuesto para hacer una app](/blog/presupuesto-para-hacer-una-app-ejemplo-desglosado).
 
 ## Publicación en las tiendas
 

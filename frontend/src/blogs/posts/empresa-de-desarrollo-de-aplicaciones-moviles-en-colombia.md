@@ -1,6 +1,6 @@
 **Para elegir una empresa de desarrollo de aplicaciones móviles en Colombia, pide tres cosas antes de firmar: un alcance por escrito con cada función de la primera versión, que el código y las cuentas de Google Play y App Store queden a tu nombre, y pagos por etapas contra entregas que puedas probar en tu celular.** Una app sencilla para Android e iPhone parte de unos COP 7.600.000 (USD 2.000); con pagos, mapas o chat, desde unos COP 19.000.000 (USD 5.000).
 
-En esta guía te explicamos qué tipos de proveedores hay, cuánto cobra cada uno, qué preguntar en la primera reunión y qué señales indican que una cotización deja algo afuera.
+En esta guía te explicamos qué tipos de proveedores hay, cuánto cobra cada uno, qué preguntar en la primera reunión y qué señales indican que una cotización deja algo afuera. Tienes un ejemplo desglosado partida por partida en [presupuesto para hacer una app](/blog/presupuesto-para-hacer-una-app-ejemplo-desglosado).
 
 ## Qué tipo de proveedor necesitas
 

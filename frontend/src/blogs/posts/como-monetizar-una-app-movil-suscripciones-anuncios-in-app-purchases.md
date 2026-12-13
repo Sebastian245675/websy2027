@@ -48,7 +48,7 @@ En esta guía comparamos los modelos, explicamos las reglas y comisiones de las 
 
 La regla básica: el LTV tiene que ser varias veces mayor que el CAC.
 
-## Cómo monetizar una aplicación web
+## Cómo monetizar una aplicación web o un SaaS
 
 Una aplicación web (un sistema que se usa desde el navegador, como un panel de reservas, un CRM o una herramienta online) tiene una ventaja frente a las apps de las tiendas: **no paga la comisión de Google Play ni de App Store**, porque cobras directo con tu pasarela de pago. Los modelos que mejor funcionan:
 
@@ -57,7 +57,7 @@ Una aplicación web (un sistema que se usa desde el navegador, como un panel de 
 3. **Licencias para empresas**: un precio por organización, con soporte y configuración incluidos.
 4. **Comisión por transacción**, si la aplicación conecta compradores y vendedores.
 
-Si estás pensando en un producto así, lo explicamos paso a paso en [cómo crear un SaaS](/blog/como-crear-un-saas-desde-cero-guia-tecnica-negocio).
+Para fijar el precio, parte de cuánto ahorra o cuánto le hace ganar la herramienta a tu cliente por mes, no de tus costos. Un plan anual con dos meses de descuento mejora la caja y reduce las bajas. Si estás pensando en un producto así, lo explicamos paso a paso en [cómo crear un SaaS](/blog/como-crear-un-saas-desde-cero-guia-tecnica-negocio).
 
 ## Monetización según el tipo de app
 
@@ -96,6 +96,10 @@ Con ese número se decide cuánto se puede invertir en conseguir usuarios y en m
 ### ¿Cuál es la mejor forma de monetizar apps?
 
 La que se ajusta a cada cuánto se usa la app: si se usa todos los días, suscripción o freemium; si se usa de vez en cuando, compras dentro de la app o publicidad; si conecta a dos partes, comisión por transacción. Muchas apps combinan dos modelos.
+
+### ¿Cómo monetizar una aplicación web?
+
+Con una suscripción mensual o anual, un plan gratuito limitado con planes pagos (freemium), licencias por empresa o una comisión por transacción. A diferencia de las apps de las tiendas, una aplicación web cobra directo con Stripe o Mercado Pago, sin la comisión de Google Play ni de App Store.
 
 ### ¿Cómo gana dinero una app gratuita?
 

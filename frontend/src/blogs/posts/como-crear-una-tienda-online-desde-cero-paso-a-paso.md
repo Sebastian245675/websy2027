@@ -37,7 +37,7 @@ Comparación detallada en [mejores plataformas de e-commerce](/blog/mejores-plat
 
 ## Paso 4: dominio y diseño
 
-Registra un dominio propio a nombre de tu empresa. El diseño tiene que priorizar el celular: búsqueda visible, categorías claras, fotos grandes y carrito siempre accesible.
+Registra un dominio propio a nombre de tu empresa. El diseño tiene que priorizar el celular: búsqueda visible, categorías claras, fotos grandes y carrito siempre accesible. Si vas a alojarla por tu cuenta, revisa [el mejor hosting para tu tienda online](/blog/mejor-hosting-para-paginas-web-en-argentina-colombia-mexico).
 
 ## Paso 5: carga el catálogo
 
@@ -95,6 +95,8 @@ Haz compras reales con cada medio de pago y cada forma de envío, desde el celul
 - **Fotos de proveedor** iguales a las de todos los competidores.
 - **Stock desactualizado**: vender lo que no hay.
 - **No responder las consultas** a tiempo.
+
+Si vendes sobre todo por redes, mira [cómo vender por Instagram](/blog/como-vender-por-instagram-tienda-online-estrategia), con o sin tienda.
 
 ## Preguntas frecuentes
 

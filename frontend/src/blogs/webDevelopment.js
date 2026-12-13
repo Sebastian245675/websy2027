@@ -274,7 +274,7 @@ export const webDevelopmentPosts = [
     seoKeywords: 'react vs wordpress, desarrollo web react, ventajas react sobre wordpress, crear pagina web react, nextjs vs wordpress',
     category: 'Desarrollo Web',
     date: '2026-06-25',
-    updated: '2026-11-14',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1, 101, 104]
@@ -330,7 +330,7 @@ export const webDevelopmentPosts = [
     seoKeywords: 'seo tecnico 2026, posicionamiento web google puesto 1, schema org datos estructurados, sitemap xml seo, auditoria seo argentina',
     category: 'Desarrollo Web',
     date: '2026-07-20',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1, 6, 102]

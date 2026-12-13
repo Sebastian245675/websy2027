@@ -64,7 +64,7 @@ export const mobileDevelopmentPosts = [
     seoKeywords: 'monetizar app movil, suscripciones in app compras, modelos de negocio aplicaciones, ganar dinero con app argentina, google admob vs in app purchases',
     category: 'Apps Móviles',
     date: '2026-07-21',
-    updated: '2026-11-14',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [201, 202, 203]

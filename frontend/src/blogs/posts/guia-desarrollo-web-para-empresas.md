@@ -49,7 +49,7 @@ Una web que vende es clara antes que linda:
 
 ## Velocidad
 
-La velocidad afecta las ventas y el posicionamiento. Las mejoras con más impacto: imágenes en formatos modernos con tamaño declarado, poco JavaScript en la carga inicial, fuentes optimizadas, buen hosting con CDN. Ver [cómo mejorar la velocidad de carga](/blog/velocidad-de-carga-web-como-optimizar-pagespeed-100) y [qué son las Core Web Vitals](/blog/core-web-vitals-como-optimizar-velocidad-web-posicionamiento-google).
+La velocidad afecta las ventas y el posicionamiento. Las mejoras con más impacto: imágenes en formatos modernos con tamaño declarado, poco JavaScript en la carga inicial, fuentes optimizadas, buen hosting con CDN. Ver [cómo mejorar la velocidad de carga](/blog/velocidad-de-carga-web-como-optimizar-pagespeed-100) y [qué son las Core Web Vitals](/blog/core-web-vitals-como-optimizar-velocidad-web-posicionamiento-google). Comparamos proveedores con sus pros y contras en [mejor hosting para páginas web](/blog/mejor-hosting-para-paginas-web-en-argentina-colombia-mexico).
 
 ## SEO desde el desarrollo
 

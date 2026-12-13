@@ -66,7 +66,7 @@ Un ejemplo ilustrativo con números redondos: un CRM que cuesta USD 25 por usuar
 
 ## ¿Y si quieres crear tu propio SaaS?
 
-Si tienes un software que resuelve un problema de tu rubro y otras empresas podrían usarlo, puedes convertirlo en un SaaS y cobrar suscripciones. Implica decisiones de negocio (precio, planes, soporte) y técnicas (varios clientes en la misma plataforma, seguridad entre cuentas, facturación recurrente). Lo explicamos en [cómo crear un SaaS](/blog/como-crear-un-saas-desde-cero-guia-tecnica-negocio) y en [arquitectura multi-tenant](/blog/desarrollo-de-software-saas-multi-tenant-guia-arquitectura).
+Si tienes un software que resuelve un problema de tu rubro y otras empresas podrían usarlo, puedes convertirlo en un SaaS y cobrar suscripciones. Implica decisiones de negocio (precio, planes, soporte) y técnicas (varios clientes en la misma plataforma, seguridad entre cuentas, facturación recurrente). Lo explicamos en [cómo crear un SaaS](/blog/como-crear-un-saas-desde-cero-guia-tecnica-negocio) y en [arquitectura multi-tenant](/blog/desarrollo-de-software-saas-multi-tenant-guia-arquitectura). Si vas a crear tu propio producto, mira [cómo monetizar una aplicación web](/blog/como-monetizar-una-app-movil-suscripciones-anuncios-in-app-purchases).
 
 ## Preguntas frecuentes
 

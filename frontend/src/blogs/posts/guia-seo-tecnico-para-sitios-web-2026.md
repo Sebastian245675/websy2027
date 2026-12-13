@@ -100,6 +100,8 @@ Deben coincidir con lo que se ve en la página; datos estructurados engañosos p
 6. Valida los datos estructurados de cada tipo de página.
 7. Prioriza: primero lo que impide indexar, después lo que impide posicionar.
 
+Los 7 errores que más frenan la indexación están en [por qué mi página web no aparece en Google](/blog/por-que-mi-pagina-web-no-aparece-en-google-7-errores-fatales).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el SEO técnico?

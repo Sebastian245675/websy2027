@@ -71,7 +71,7 @@ Un sistema que registra entradas y salidas de mercadería y muestra el stock rea
 
 ### ¿Cuál es el mejor software de inventario para una pyme?
 
-Depende de tus canales y depósitos. Para un local, un punto de venta con stock; para varios depósitos o venta online y física, un ERP o un sistema a medida que unifique el stock.
+Depende de tus canales y depósitos. Para un local, un punto de venta con stock; para varios depósitos o venta online y física, un ERP o un sistema a medida que unifique el stock. Si el stock es parte de un problema más grande, compara las opciones de [ERP para pymes](/blog/erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida).
 
 ### ¿Puedo controlar el inventario con Excel?
 

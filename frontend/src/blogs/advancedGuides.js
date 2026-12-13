@@ -78,7 +78,7 @@ export const advancedGuidePosts = [
     seoKeywords: 'mejorar posicionamiento google, como subir en google, mejorar seo pagina web, posicionar web en google, mi web no genera clientes',
     category: 'SEO & Marketing',
     date: '2026-07-28',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [901, 903, 1305]

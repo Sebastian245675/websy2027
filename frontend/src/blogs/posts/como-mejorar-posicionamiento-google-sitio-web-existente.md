@@ -85,6 +85,8 @@ Si tienes dos artículos sobre "cuánto cuesta una página web", Google no sabe 
 - **Actualizar la fecha sin cambiar el contenido**.
 - **Medir solo visitas**: lo que importa son las consultas y las ventas.
 
+Si prefieres delegarlo, mira [cuánto cuesta el SEO](/blog/cuanto-cuesta-el-seo-precio-servicio-seo-mensual) y qué debe incluir un servicio mensual.
+
 ## Preguntas frecuentes
 
 ### ¿Cómo mejorar el posicionamiento de mi web en Google?

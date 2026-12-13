@@ -8,7 +8,7 @@ export const localBusinessPosts = [
     seoKeywords: 'seo local, posicionar negocio en google, seo local argentina, google maps mi negocio, marketing local pymes',
     category: 'SEO & Marketing',
     date: '2026-08-02',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [908, 901, 906]

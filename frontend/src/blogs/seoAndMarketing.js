@@ -8,7 +8,7 @@ export const seoAndMarketingPosts = [
     seoKeywords: 'como aparecer en google, posicionar pagina web en google, seo para empresas, aparecer primero en google, posicionamiento web google 2026',
     category: 'SEO & Marketing',
     date: '2026-08-01',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [104, 105, 1]
@@ -64,7 +64,7 @@ export const seoAndMarketingPosts = [
     seoKeywords: 'como conseguir clientes por internet, atraer clientes online, conseguir clientes para mi negocio, marketing digital pymes, vender servicios por internet',
     category: 'SEO & Marketing',
     date: '2026-07-29',
-    updated: '2026-11-14',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [901, 905, 1]

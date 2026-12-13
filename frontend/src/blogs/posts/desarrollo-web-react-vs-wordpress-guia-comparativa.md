@@ -54,6 +54,8 @@ En Websy desarrollamos con React y Next.js: por ejemplo, la web de [LM & Asociad
 
 Se puede migrar sin perder posicionamiento, manteniendo URLs o redirigiendo cada una con 301 y conservando los contenidos que funcionan. Ver [migrar de WordPress a Next.js](/blog/como-migrar-de-wordpress-a-react-nextjs-guia-completa).
 
+Dónde alojar cada opción, con sus pros y contras, está en [mejor hosting para páginas web](/blog/mejor-hosting-para-paginas-web-en-argentina-colombia-mexico).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es mejor para mi web, React o WordPress?

@@ -95,6 +95,8 @@ Las impresiones crecen primero; los clics, después, cuando subes a la primera p
 - **Cambiar de dominio o de URLs sin redirecciones**: se pierde lo ganado.
 - **Esperar resultados en dos semanas** y abandonar: el SEO se mide en meses.
 
+Si tu sitio no aparece en absoluto, ni siquiera buscando tu marca, revisa las causas en [mi página web no aparece en Google](/blog/por-que-mi-pagina-web-no-aparece-en-google-7-errores-fatales).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo hago para que mi página aparezca en Google?

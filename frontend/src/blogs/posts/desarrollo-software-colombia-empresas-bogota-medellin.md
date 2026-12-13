@@ -64,7 +64,7 @@ En la costa, el turismo y el comercio exterior generan demanda de webs con reser
 
 ## Tecnologías que conviene pedir
 
-No necesitas ser técnico para hacer las preguntas correctas. Para un sitio que tiene que posicionar en Google, pide que el contenido se entregue en el HTML (por ejemplo con Next.js o con prerenderizado), que la web cargue rápido en celular y que tenga datos estructurados de tu tipo de negocio. Para sistemas, pide una base de datos estándar (PostgreSQL o MySQL) y que el código y el dominio queden a tu nombre. Lo explicamos en [diferencia entre página web y aplicación web](/blog/diferencia-entre-pagina-web-y-aplicacion-web-cual-necesito).
+No necesitas ser técnico para hacer las preguntas correctas. Para un sitio que tiene que posicionar en Google, pide que el contenido se entregue en el HTML (por ejemplo con Next.js o con prerenderizado), que la web cargue rápido en celular y que tenga datos estructurados de tu tipo de negocio. Para sistemas, pide una base de datos estándar (PostgreSQL o MySQL) y que el código y el dominio queden a tu nombre. Lo explicamos en [diferencia entre página web y aplicación web](/blog/diferencia-entre-pagina-web-y-aplicacion-web-cual-necesito). Si lo que necesitas es una app, lee [cómo elegir una empresa de desarrollo de apps en Colombia](/blog/empresa-de-desarrollo-de-aplicaciones-moviles-en-colombia).
 
 ## Cómo elegir proveedor
 

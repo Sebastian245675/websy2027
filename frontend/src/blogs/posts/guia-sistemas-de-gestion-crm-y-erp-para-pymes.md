@@ -83,6 +83,8 @@ Cualquier sistema que venda tiene que emitir factura electrónica según el paí
 
 Si en lugar de usar un sistema quieres venderlo como servicio a otras empresas, el enfoque cambia: suscripciones, varios clientes en la misma plataforma, seguridad entre cuentas. Lo explicamos en [qué es SaaS](/blog/que-es-saas-software-como-servicio-ventajas-para-empresas), [cómo crear un SaaS](/blog/como-crear-un-saas-desde-cero-guia-tecnica-negocio) y [arquitectura multi-tenant](/blog/desarrollo-de-software-saas-multi-tenant-guia-arquitectura).
 
+Si estás eligiendo un sistema de caja, compara las opciones de [ERP para pymes](/blog/erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida) en Argentina, Colombia y México, y cómo cobra cada una.
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es el mejor CRM para una pyme?
