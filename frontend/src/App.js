@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, memo, useEffect } from "react";
+import React, { Suspense, memo, useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import "./App.css";
 import { LanguageProvider } from "./LanguageContext";
@@ -12,11 +12,12 @@ import { installWhatsAppLinkTracking } from "./lib/tracking";
 import { RedesignHome, RedesignPlans, RedesignService, RedesignAbout, RedesignContact } from "./redesign/RedesignPages";
 import { RedesignCasesList, RedesignCasePage, RedesignNotFound } from "./redesign/RedesignCases";
 import { RedesignHeader, RedesignFooter } from "./redesign/RedesignChrome";
+import { lazyWithPreload } from "./lib/lazyWithPreload";
 
 
 
 
-const ScrollToTop = lazy(() => {
+const ScrollToTop = lazyWithPreload('ScrollToTop', () => {
   const start = performance.now();
   return import("./components/ScrollToTop").then(module => {
     const end = performance.now();
@@ -29,30 +30,30 @@ const ScrollToTop = lazy(() => {
 
 
 
-const LeadsPanel = lazy(() =>
+const LeadsPanel = lazyWithPreload('LeadsPanel', () =>
   import("./pages/LeadsPanel").then(module => ({ default: module.LeadsPanel }))
 );
 
 
 
 
-const BlogPage = lazy(() => {
+const BlogPage = lazyWithPreload('BlogPage', () => {
   return import("./pages/BlogPage").then(module => {
     return { default: module.BlogPage };
   });
 });
 
-const BlogPostPage = lazy(() => {
+const BlogPostPage = lazyWithPreload('BlogPostPage', () => {
   return import("./pages/BlogPostPage").then(module => {
     return { default: module.BlogPostPage };
   });
 });
 
-const PrivacyPolicyPage = lazy(() =>
+const PrivacyPolicyPage = lazyWithPreload('PrivacyPolicyPage', () =>
   import("./pages/PrivacyPolicyPage").then(module => ({ default: module.PrivacyPolicyPage }))
 );
 
-const AuthorPage = lazy(() =>
+const AuthorPage = lazyWithPreload('AuthorPage', () =>
   import("./pages/AuthorPage").then(module => ({ default: module.AuthorPage }))
 );
 
@@ -66,7 +67,7 @@ const AuthorPage = lazy(() =>
 
 
 
-const NicheLandingPage = lazy(() =>
+const NicheLandingPage = lazyWithPreload('NicheLandingPage', () =>
   import("./pages/NicheLandingPage").then(module => ({ default: module.NicheLandingPage }))
 );
 

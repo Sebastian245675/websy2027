@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './redesign.css';
 
@@ -101,5 +101,9 @@ export const StaticHtml = ({ html, as: Tag = 'div', className = '', behaviors = 
   const ref = useRef(null);
   useInternalLinks(ref);
   useEffect(() => (behaviors && ref.current ? wireBehaviors(ref.current) : undefined), [html, behaviors]);
-  return <Tag ref={ref} className={`wz ${className}`.trim()} dangerouslySetInnerHTML={{ __html: html }} {...rest} />;
+  // El objeto { __html } tiene que ser el mismo mientras no cambie el HTML: React 19 compara el objeto, y uno nuevo
+  // en cada render le hacía reescribir toda la página en cada redibujado (se perdía, por ejemplo, lo cargado en la
+  // calculadora de consultas).
+  const inner = useMemo(() => ({ __html: html }), [html]);
+  return <Tag ref={ref} className={`wz ${className}`.trim()} dangerouslySetInnerHTML={inner} {...rest} />;
 };

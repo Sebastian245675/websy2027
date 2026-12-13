@@ -29,7 +29,7 @@ export const orderPortfolio = (list) => list.map((p, i) => [p, i])
   .map(([p]) => p);
 
 export const GeistFont = () => (
-  <style>{"@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap');.font-geist{font-family:'Geist',system-ui,sans-serif}"}</style>
+  <style>{".font-geist{font-family:'Geist','Geist Fallback',system-ui,sans-serif}"}</style>
 );
 
 const Window = ({ src, alt, domain }) => (

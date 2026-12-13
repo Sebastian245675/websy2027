@@ -2,6 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import "./index.css";
 import App from "./App";
+import { preloadUsed, usedLazyIds } from "./lib/lazyWithPreload";
 
 // Medición de rendimiento en consola: solo en desarrollo. En producción los console.* se eliminan al
 // compilar, pero los observadores y el parche de webpack seguirían corriendo en cada visita.
@@ -209,15 +210,25 @@ if (process.env.NODE_ENV === 'development') {
   });
 }
 
+// Páginas prearmadas por react-snap (ver src/lib/lazyWithPreload.js). Al prerenderizar se guarda en el HTML qué
+// piezas cargadas a pedido usó la página (window.__LAZY__). En la visita se descargan primero esas piezas, mientras
+// se sigue viendo el HTML prearmado, y recién después React dibuja la página de una sola vez. Antes se hidrataba
+// (hydrateRoot), pero el HTML de react-snap no trae las marcas de <Suspense> que React 19 necesita: la hidratación
+// fallaba en todas las páginas (error #418) y la página quedaba en blanco unos segundos en celulares lentos.
+if (navigator.userAgent === 'ReactSnap') {
+  window.snapSaveState = () => ({ __LAZY__: usedLazyIds() });
+}
+
 const container = document.getElementById("root");
 
 if (container.hasChildNodes()) {
-  ReactDOM.hydrateRoot(
-    container,
-    <React.StrictMode>
-      <App />
-    </React.StrictMode>
-  );
+  preloadUsed(window.__LAZY__ || []).then(() => {
+    ReactDOM.createRoot(container).render(
+      <React.StrictMode>
+        <App />
+      </React.StrictMode>
+    );
+  });
 } else {
   const root = ReactDOM.createRoot(container);
   

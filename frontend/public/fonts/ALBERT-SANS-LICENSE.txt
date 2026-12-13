@@ -1,0 +1,5 @@
+Albert Sans (fuente variable 300-700, subconjunto latino)
+Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The full license text is available at https://scripts.sil.org/OFL

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+/* Geist y Albert Sans: alojadas en /fonts y declaradas en public/index.html (sin Google Fonts) */
 
 @tailwind base;
 @tailwind components;
@@ -6,7 +6,7 @@
 
 body {
     margin: 0;
-    font-family: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-family: 'Geist', 'Geist Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
     background-color: #F7F7F4;
     color: #26251E;
     -webkit-font-smoothing: antialiased;
@@ -112,3 +112,6 @@ code {
   scrollbar-width: thin;
   scrollbar-color: #e0e0e0 #ffffff;
 }
+
+/* El rediseño usa Albert Sans (redesign.css); se le suma la Arial ajustada mientras carga la fuente */
+html .wz { font-family: 'Albert Sans', 'Albert Sans Fallback', system-ui, sans-serif; }

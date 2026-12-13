@@ -9,8 +9,9 @@
   <!-- Preconnect and DNS prefetch for faster loading -->
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- Tipografía del manual de marca (rediseño dic-2026) -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600;700&display=swap" />
+  <!-- Tipografía del manual de marca (rediseño dic-2026): Albert Sans alojada en el sitio y precargada, en lugar de
+       la hoja de Google Fonts, que frenaba el primer pintado de todas las páginas. Licencias OFL en /fonts/. -->
+  <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- Title Tag - Critical for SEO -->
   <title>Diseño y desarrollo de páginas web en Argentina | Websy</title>
@@ -230,6 +231,26 @@
 
   <!-- Critical CSS - Inlined for FCP optimization -->
   <style>
+    /* Fuentes alojadas en el sitio. Mientras cargan se usa Arial ajustada a su mismo ancho y altura (medido:
+       Albert Sans es 2,9 % y Geist 1,8 % más anchas que Arial), así el texto no salta al cambiar de fuente. */
+    @font-face {
+      font-family: 'Albert Sans'; font-style: normal; font-weight: 300 700; font-display: swap;
+      src: url(/fonts/albert-sans-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Albert Sans Fallback'; src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Roboto');
+      size-adjust: 102.5%; ascent-override: 92.7%; descent-override: 24.4%; line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: 'Geist'; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url(/fonts/geist-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Geist Fallback'; src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Roboto');
+      size-adjust: 101.8%; ascent-override: 99.2%; descent-override: 29.5%; line-gap-override: 0%;
+    }
     /* Critical above-the-fold styles */
     *,
     *::before,
