@@ -152,5 +152,19 @@ export const seoAndMarketingPosts = [
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [905, 9016, 706]
+  },
+  {
+    id: 9032,
+    slug: 'agencia-seo-argentina-como-elegir-y-cuanto-cobra',
+    title: 'Agencia SEO en Argentina: cómo elegir una, qué preguntar y cuánto cobra',
+    seoTitle: 'Agencia SEO en Argentina: cómo elegir y cuánto cobra (2026)',
+    seoDescription: 'Cómo elegir una agencia SEO en Argentina: qué preguntar, señales de humo y cuánto cobra por mes en dólares y en pesos (de USD 150 a 1.500).',
+    seoKeywords: 'agencia seo argentina, agencias seo argentina, seo argentina, precios seo argentina, consultor seo argentina, redaccion seo argentina',
+    category: 'SEO & Marketing',
+    date: '2026-12-12',
+    updated: '2026-12-12',
+    image: null,
+    author: 'Sebastian Aguirre',
+    relatedPosts: [9029, 1201, 9007]
   }
 ];

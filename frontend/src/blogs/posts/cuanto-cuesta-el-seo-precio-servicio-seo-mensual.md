@@ -34,7 +34,7 @@ Los mismos rangos, convertidos a moneda local de forma aproximada (dólar oficia
 | Colombia | COP 600.000 a 1.900.000 | COP 1.100.000 a 5.700.000 |
 | México | MXN 2.800 a 9.300 | MXN 5.500 a 28.000 |
 
-En Buenos Aires, Bogotá o Ciudad de México los precios de las agencias suelen estar en la parte alta del rango, porque la competencia por las búsquedas también es mayor. En ciudades medianas, un mismo trabajo puede rendir antes.
+Si estás en Argentina, tienes qué preguntar y cómo comparar en [agencia SEO en Argentina: cómo elegir](/blog/agencia-seo-argentina-como-elegir-y-cuanto-cobra). En Buenos Aires, Bogotá o Ciudad de México los precios de las agencias suelen estar en la parte alta del rango, porque la competencia por las búsquedas también es mayor. En ciudades medianas, un mismo trabajo puede rendir antes.
 
 ## Qué incluye un servicio de SEO mensual
 

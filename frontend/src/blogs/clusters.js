@@ -176,6 +176,7 @@ export const clusters = [
       { slug: 'metricas-web-que-medir-google-analytics-kpis-sitio-web', kw: 'métricas de un sitio web', intent: 'info', country: 'LATAM' },
       { slug: 'mejores-herramientas-gratis-emprendedores-productividad', kw: 'herramientas gratis para emprendedores', intent: 'info', country: 'LATAM' },
       { slug: 'cuanto-cuesta-el-seo-precio-servicio-seo-mensual', kw: 'cuánto cuesta el SEO', intent: 'comercial', country: 'LATAM' },
+      { slug: 'agencia-seo-argentina-como-elegir-y-cuanto-cobra', kw: 'agencia SEO en Argentina', intent: 'comercial', country: 'AR', service: '/servicios/seo-marketing' },
       { slug: 'estructura-de-una-landing-page-secciones-y-ejemplo', kw: 'estructura de una landing page', intent: 'info', country: 'LATAM', service: '/servicios/desarrollo-web' },
     ],
   },

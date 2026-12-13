@@ -63,6 +63,8 @@ No hace falta que seas técnico, pero sí que preguntes:
 
 Las señales de alerta están en [cómo elegir una empresa de desarrollo de software](/blog/como-elegir-empresa-de-desarrollo-de-software-sin-ser-estafado).
 
+Si además de la web necesitás aparecer en Google, mirá [cómo elegir una agencia SEO en Argentina](/blog/agencia-seo-argentina-como-elegir-y-cuanto-cobra).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto cobra una agencia de desarrollo web en Argentina?
