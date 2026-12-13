@@ -59,7 +59,7 @@ export const customSystemsAndEnterprisePosts = [
     id: 505,
     slug: 'desarrollo-de-software-a-medida-para-logistica-y-distribucion',
     title: 'Software de logística para distribuidoras: módulos, app para choferes y rutas',
-    seoTitle: 'Software de logística para distribuidoras: guía',
+    seoTitle: 'Software de logística y distribución: rutas, pedidos y choferes',
     seoDescription: 'Módulos de un software de logística (pedidos, rutas, app para choferes, rendición), estándar o a medida, cómo implementarlo por etapas e indicadores.',
     seoKeywords: 'software logistica a medida, sistema control de flotas gps, trazabilidad envios web, software distribuidoras argentina, optimizacion de rutas entrega',
     category: 'Sistemas & ERP',

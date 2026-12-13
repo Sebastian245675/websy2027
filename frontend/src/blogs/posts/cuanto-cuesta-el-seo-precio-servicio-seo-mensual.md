@@ -24,6 +24,18 @@ Además del servicio mensual hay trabajos que se cobran una sola vez:
 
 Las herramientas profesionales de análisis, como Semrush o Ahrefs, cuestan desde unos USD 130 por mes. Una agencia las incluye en su precio; si contratas a alguien interno, se pagan aparte.
 
+## Precio del SEO en Argentina, Colombia y México
+
+Los mismos rangos, convertidos a moneda local de forma aproximada (dólar oficial argentino ≈ 1.460, COP ≈ 3.800, MXN ≈ 18,5). En Argentina muchas agencias directamente cotizan en dólares.
+
+| País | Freelance (por mes) | Agencia pequeña o mediana (por mes) |
+| --- | --- | --- |
+| Argentina | $200.000 a 700.000 | $450.000 a 2.200.000 |
+| Colombia | COP 600.000 a 1.900.000 | COP 1.100.000 a 5.700.000 |
+| México | MXN 2.800 a 9.300 | MXN 5.500 a 28.000 |
+
+En Buenos Aires, Bogotá o Ciudad de México los precios de las agencias suelen estar en la parte alta del rango, porque la competencia por las búsquedas también es mayor. En ciudades medianas, un mismo trabajo puede rendir antes.
+
 ## Qué incluye un servicio de SEO mensual
 
 Un servicio serio, aunque sea chico, tiene que cubrir estas cuatro patas cada mes:
@@ -77,6 +89,14 @@ En Websy el SEO completo viene incluido en el plan Emprendedor, de **USD 850**: 
 ### ¿Cuánto cuesta el SEO para una pyme?
 
 Como referencia, entre USD 150 y 1.500 por mes según quién lo haga y cuánto contenido incluya. Una auditoría única va de USD 300 a 1.500.
+
+### ¿Cuánto cuesta el SEO en Argentina?
+
+Como referencia, entre $200.000 y 700.000 por mes con un freelance y entre $450.000 y 2.200.000 con una agencia, al dólar oficial. Muchas agencias cotizan en dólares: de USD 150 a 1.500 por mes.
+
+### ¿Cuánto cuesta el SEO en Colombia y en México?
+
+En Colombia, entre COP 600.000 y 5.700.000 por mes; en México, entre MXN 2.800 y 28.000, según quién lo haga y cuánto contenido incluya.
 
 ### ¿Puedo hacer el SEO de mi web yo mismo?
 

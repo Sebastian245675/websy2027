@@ -13,6 +13,18 @@ Elegir hosting por precio es uno de los errores más comunes: un hosting compart
 | Servicios administrados (Supabase, Firebase) | Base de datos y autenticación listas | Apps y sistemas | Escala solo, plan gratuito para empezar | Costo variable según uso |
 | Nube grande (AWS, Google Cloud, Azure) | Infraestructura a medida | Proyectos grandes | Escala sin límite práctico | Compleja de configurar y de presupuestar |
 
+## Ranking: los mejores hosting de 2026
+
+Este es nuestro ranking, ordenado por la cantidad de webs de pymes para las que cada uno es la mejor opción. Cada uno gana en algo distinto:
+
+1. **Cloudflare Pages**: el mejor gratis para un sitio de empresa moderno. Muy rápido en toda Latinoamérica y con un plan gratuito generoso.
+2. **Vercel**: el mejor para webs hechas con Next.js. Cada cambio se publica solo.
+3. **Hostinger**: el mejor económico para WordPress, con sitio y soporte en español para cada país.
+4. **SiteGround**: el mejor soporte para WordPress en un plan intermedio.
+5. **Kinsta o WP Engine**: los mejores para WordPress con mucho tráfico.
+6. **DigitalOcean o Hetzner (VPS)**: los mejores para tiendas y sistemas a medida.
+7. **Shopify o Tiendanube**: los mejores si quieres una tienda sin ocuparte del hosting.
+
 ## Mejores hosting 2026 según el tipo de proyecto
 
 No hay un hosting que sea el mejor para todo. Estos son los proveedores más conocidos para cada caso, y los que más vemos funcionar en proyectos reales. No incluimos precios porque cambian seguido: compáralos en el sitio de cada uno, mirando también el precio de renovación.
@@ -56,7 +68,15 @@ Si tu web es WordPress, evita el hosting compartido más barato. Un hosting admi
 
 ### Mejor hosting para una tienda online
 
-Una tienda necesita base de datos, procesar pagos y aguantar picos de tráfico (por ejemplo en promociones). Un VPS bien configurado o una arquitectura con servicios administrados funciona bien; lo importante es que tenga copias de seguridad automáticas y monitoreo.
+Una tienda necesita base de datos, procesar pagos y aguantar picos de tráfico (por ejemplo en promociones). Según cómo esté hecha:
+
+| Tu tienda | Mejor hosting | Qué cuidar |
+| --- | --- | --- |
+| En Shopify o Tiendanube | Ya viene incluido | La cuota mensual y la comisión por venta según el plan |
+| WooCommerce (WordPress) | Hosting administrado para WordPress | No usar el plan compartido más barato: el carrito y el checkout se vuelven lentos |
+| A medida (por ejemplo con Next.js) | Parte visible en Vercel o Cloudflare y base de datos en un VPS o en Supabase | Copias de seguridad automáticas y monitoreo |
+
+Lo importante en cualquier caso es que tenga copias de seguridad automáticas, monitoreo y que aguante un pico de visitas sin caerse.
 
 ### Sistema de gestión o app
 
@@ -76,9 +96,19 @@ Para sistemas y apps, lo habitual es separar la parte visible (en una plataforma
 
 La ubicación del servidor importa menos de lo que parece si la web usa una CDN, porque el contenido se sirve desde nodos cercanos a cada visitante. Lo que sí cambia por país:
 
-- **Argentina**: los hostings locales (como DonWeb) cobran en pesos y facturan localmente, algo útil para la contabilidad; los internacionales cobran en dólares con tarjeta, con los recargos que correspondan. Para elegir el mejor hosting en Argentina, compara la velocidad real y el soporte, no solo el precio en pesos.
-- **Colombia y México**: hay buena cobertura de CDN y de proveedores internacionales, con soporte en español en varios de ellos.
-- **Dominio**: el hosting y el dominio son cosas distintas. El dominio de tu país (.com.ar, .com.co, .com.mx) se registra aparte y debe estar a tu nombre.
+### Mejor hosting en Argentina
+
+Los hostings locales, como DonWeb, cobran en pesos y emiten factura argentina, algo útil para la contabilidad. Los internacionales (Hostinger, SiteGround, Vercel, Cloudflare) cobran en dólares con tarjeta, con los recargos e impuestos que correspondan. Para un sitio moderno, Cloudflare Pages o Vercel suelen dar la mejor velocidad; para WordPress, compara la velocidad real y el soporte, no solo el precio en pesos.
+
+### Mejor hosting en Colombia
+
+Hay proveedores locales, como Colombia Hosting, que cobran en pesos colombianos y emiten factura electrónica, y proveedores internacionales con soporte en español, como Hostinger. Con una CDN, la web carga rápido en Bogotá, Medellín o Cali aunque el servidor esté en otro país.
+
+### Mejor hosting en México
+
+Hay proveedores mexicanos, como Neubox, que cobran en pesos y emiten CFDI, y opciones internacionales con sitio para México, como Hostinger y HostGator. Si tu tienda necesita facturar, ese punto pesa más que unos pesos de diferencia en el plan.
+
+En los tres países, el hosting y el dominio son cosas distintas: el dominio de tu país (.com.ar, .com.co, .com.mx) se registra aparte y debe estar a tu nombre.
 
 ## Errores comunes al elegir hosting
 
@@ -92,6 +122,14 @@ La ubicación del servidor importa menos de lo que parece si la web usa una CDN,
 ### ¿Cuál es el mejor hosting para una página web de empresa?
 
 Para un sitio moderno, una plataforma como Vercel, Netlify o Cloudflare Pages ofrece velocidad y SSL automático, muchas veces gratis. Para WordPress, un hosting administrado con copias de seguridad y caché.
+
+### ¿Cuál es el mejor hosting en Argentina?
+
+Para un sitio moderno, Cloudflare Pages o Vercel; para WordPress, un hosting administrado como SiteGround o uno económico de buena reputación como Hostinger. Si necesitas pagar en pesos con factura argentina, un proveedor local como DonWeb.
+
+### ¿Cuál es el mejor hosting para una tienda online?
+
+Si la tienda está en Shopify o Tiendanube, el hosting ya viene incluido. Para WooCommerce, un hosting administrado para WordPress. Para una tienda a medida, una plataforma como Vercel para la parte visible y un VPS o Supabase para la base de datos.
 
 ### ¿Existe hosting gratis que sirva para una empresa?
 

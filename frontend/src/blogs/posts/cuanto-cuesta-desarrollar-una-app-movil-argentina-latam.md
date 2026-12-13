@@ -133,6 +133,10 @@ Define primero las 5 a 10 funciones imprescindibles de la primera versión, qui�
 
 Como referencia del mercado, una app sencilla parte de unos COP 7.600.000 o MXN 37.000 (USD 2.000), y una con pagos o mapas en tiempo real, de unos COP 19.000.000 o MXN 92.500 (USD 5.000). Si buscas proveedor en Colombia, revisa [cómo elegir una empresa de desarrollo de apps en Colombia](/blog/empresa-de-desarrollo-de-aplicaciones-moviles-en-colombia).
 
+### ¿Cuánto cuesta hacer una app en Chile?
+
+Los rangos son los mismos que en el resto de la región, porque el trabajo es el mismo: una app sencilla parte de unos USD 2.000 y una con pagos o mapas en tiempo real, de unos USD 5.000. Al cambio de unos 950 pesos chilenos por dólar, son alrededor de 1,9 y 4,75 millones de pesos chilenos. En Websy trabajamos a distancia con empresas de toda Latinoamérica, y el precio queda cerrado en dólares antes de empezar.
+
 ### ¿Cuánto cuesta crear una app en España, en euros?
 
 Como referencia, una app sencilla para Android e iOS parte de unos 1.850 € (USD 2.000) y una con pagos o mapas en tiempo real, de unos 4.600 € (USD 5.000). En Websy trabajamos a distancia, desde USD 5.000, y el precio queda cerrado por escrito antes de empezar.

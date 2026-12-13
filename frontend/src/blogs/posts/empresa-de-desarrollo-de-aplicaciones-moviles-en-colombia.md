@@ -14,7 +14,7 @@ Para la mayoría de las empresas y emprendimientos, lo más eficiente es encarga
 
 ## Cuánto cuesta una app en Colombia
 
-Estos son los precios de referencia de Websy. El valor en pesos está calculado con COP 3.800 por dólar y redondeado.
+Estos son los precios de referencia del mercado para una app hecha por una empresa de desarrollo. El valor en pesos está calculado con COP 3.800 por dólar y redondeado.
 
 | Tipo de app | Precio en COP (aprox.) | En USD | Plazo habitual |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Estos son los precios de referencia de Websy. El valor en pesos está calculado 
 | App de turnos, pedidos o reservas | 11.400.000 a 19.000.000 | 3.000 a 5.000 | 6 a 10 semanas |
 | App con pagos y operación en tiempo real | Desde 19.000.000 | Desde 5.000 | 10 a 16 semanas |
 
-A eso se suman las cuentas de desarrollador: USD 99 por año en Apple y USD 25 por única vez en Google. Tienes el detalle de qué sube el precio en [cuánto cuesta crear una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
+En Websy, las apps van en el plan Empresa, desde unos COP 19.000.000 (USD 5.000), con el panel, la publicación en las tiendas y la web conectada a la misma base de datos. A eso se suman las cuentas de desarrollador: USD 99 por año en Apple y USD 25 por única vez en Google. Tienes el detalle de qué sube el precio en [cuánto cuesta crear una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
 
 ## Qué preguntar en la primera reunión
 
@@ -49,7 +49,7 @@ Antes de invertir en una app, pregúntate si tus clientes la van a instalar y us
 
 ## Cómo trabajamos en Websy
 
-Desarrollamos apps para Android e iPhone con React Native, con su panel de administración y la publicación en las dos tiendas incluidos, y el código a nombre del cliente. Trabajamos a distancia desde Argentina, en horario de Colombia, y se paga en 3 partes: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar.
+Desarrollamos apps para Android e iPhone con React Native, con su panel de administración y la publicación en las dos tiendas incluidos, y el código a nombre del cliente. Trabajamos a distancia desde Argentina, en horario de Colombia, en el plan Empresa desde USD 5.000, y se paga en 3 partes: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar.
 
 Un ejemplo de esa tecnología es el marketplace de [R. Repuestos 24/7](/casos-de-exito/marketplace-repuestos-carros-colombia-r-repuestos-24-7), de Bogotá: está hecho con Expo, el framework de React Native, y en el celular funciona como una app, con búsqueda por vehículo, carrito y pagos con PSE y Nequi.
 

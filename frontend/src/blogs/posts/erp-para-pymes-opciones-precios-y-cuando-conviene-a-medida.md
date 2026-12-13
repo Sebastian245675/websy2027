@@ -75,6 +75,14 @@ Hay una tercera vía: mantener el ERP que ya usas y desarrollar a medida solo lo
 
 Depende del país y del rubro. Para facturar y llevar stock sin inversión inicial, un ERP en la nube de tu país; para más módulos, Odoo; para procesos propios, un sistema a medida.
 
+### ¿Qué ERP conviene para una mediana empresa?
+
+Una mediana empresa con varias sucursales o depósitos suele necesitar más de lo que da un ERP en la nube de caja: Odoo, SAP Business One o Microsoft Dynamics 365 Business Central, o un sistema a medida conectado con lo que ya usa. Lo decisivo es cuántos usuarios va a tener y cuántos procesos propios hay que cubrir.
+
+### ¿Hay un ERP para ventas?
+
+Sí: casi todos los ERP traen un módulo de ventas con presupuestos, pedidos, listas de precios y cuentas corrientes. Si lo que necesitas es seguir oportunidades y clientes antes de la venta, eso es un CRM; lo explicamos en [qué es un CRM](/blog/que-es-un-crm-y-como-ayuda-a-vender-mas-a-mi-empresa).
+
 ### ¿Cuánto cuesta un ERP a medida?
 
 En Websy, desde USD 5.000 en el plan Empresa, según los módulos. Se cotiza cerrado antes de empezar y se paga en 3 partes: 30 %, 30 % y 40 %.

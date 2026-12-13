@@ -87,7 +87,7 @@ export const webDevelopmentPosts = [
     id: 9015,
     slug: 'empresa-de-desarrollo-de-aplicaciones-moviles-en-colombia',
     title: 'Empresa de desarrollo de aplicaciones móviles en Colombia: cómo elegir y cuánto cobran',
-    seoTitle: 'Empresa de desarrollo de apps en Colombia: cómo elegir',
+    seoTitle: 'Desarrolladores de apps en Colombia: cómo elegir y precios',
     seoDescription: 'Cómo elegir una empresa de desarrollo de apps en Colombia: qué preguntar, señales de alerta y precios en COP desde 7,6 millones.',
     seoKeywords: 'empresa de desarrollo de aplicaciones moviles colombia, desarrollo de apps colombia, empresa de apps bogota, cuanto cobran por hacer una app en colombia',
     category: 'Apps Móviles',
