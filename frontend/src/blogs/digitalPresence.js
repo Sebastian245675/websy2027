@@ -8,7 +8,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'pagina web para restaurantes, carta digital restaurante, menu digital qr, pedidos online restaurante, web restaurante',
     category: 'Industrias & Tech',
     date: '2026-08-01',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [801, 904, 706]
@@ -22,7 +22,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'pagina web para abogados, web estudio juridico, diseño web abogados, pagina abogado profesional, marketing digital abogados',
     category: 'Industrias & Tech',
     date: '2026-07-31',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [908, 906, 901]
@@ -36,7 +36,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'pagina web para medicos, web clinica medica, turnos online medico, sistema turnos clinica, web consultorio medico, telemedicina',
     category: 'Industrias & Tech',
     date: '2026-07-30',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [802, 803, 501]
@@ -50,7 +50,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'pagina web inmobiliaria, portal inmobiliario, web para publicar propiedades, diseño web inmobiliaria, sistema inmobiliario online',
     category: 'Industrias & Tech',
     date: '2026-07-29',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [501, 706, 904]
@@ -64,7 +64,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'pagina web para gimnasios, web gimnasio, sistema turnos gimnasio, web crossfit, pagina fitness online, sistema de clases gym',
     category: 'Industrias & Tech',
     date: '2026-07-28',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1001, 706, 501]
@@ -92,7 +92,7 @@ export const digitalPresencePosts = [
     seoKeywords: 'chatbot whatsapp business, automatizar whatsapp, bot whatsapp empresa, respuestas automaticas whatsapp, whatsapp business automatizacion',
     category: 'IA & Automatización',
     date: '2026-07-26',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [909, 407, 406]

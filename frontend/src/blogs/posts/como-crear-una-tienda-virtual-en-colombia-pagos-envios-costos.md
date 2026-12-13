@@ -1,4 +1,4 @@
-**Para crear una tienda virtual en Colombia necesitas cinco cosas: un catálogo con fotos y precios, una pasarela de pago que acepte PSE, tarjetas y Nequi (como Wompi, PayU, ePayco o Mercado Pago), una forma de envío con guía de seguimiento, un dominio a tu nombre y un panel para cargar productos y ver pedidos.** Una tienda a medida cuesta entre COP 6.800.000 y 13.300.000 y suele estar lista en 3 a 6 semanas.
+**Para crear una tienda virtual en Colombia necesitas cinco cosas: un catálogo con fotos y precios, una pasarela de pago que acepte PSE, tarjetas y Nequi (como Wompi, PayU, ePayco o Mercado Pago), una forma de envío con guía de seguimiento, un dominio a tu nombre y un panel para cargar productos y ver pedidos.** Con Websy, una tienda propia cuesta unos COP 3.200.000 (USD 850) y está lista en 7 días.
 
 En esta guía te explicamos cómo elegir la plataforma, qué pasarela usar, cómo resolver los envíos, qué hacer con la facturación electrónica y cuánto cuesta todo, con ejemplos de tiendas reales.
 
@@ -62,7 +62,7 @@ El panel es donde vas a trabajar todos los días. Pide que te permita:
 
 | Concepto | Costo de referencia | Cada cuánto |
 | --- | --- | --- |
-| Tienda virtual a medida (Websy) | COP 6.800.000 a 13.300.000 | Una vez |
+| Tienda virtual (Websy, plan Emprendedor) | COP 3.200.000 (USD 850) | Una vez |
 | Comisión de la pasarela | Porcentaje por venta, según la pasarela | Por venta |
 | Dominio .co, .com.co o .com | Según el registrador | Anual |
 | Hosting o servidor | Según el tráfico | Mensual o anual |
@@ -89,7 +89,7 @@ Puedes ver más en [ejemplos de tiendas online](/casos-de-exito/ejemplos-de-tien
 
 ### ¿Cuánto cuesta crear una tienda virtual en Colombia?
 
-Una tienda virtual a medida con catálogo, carrito, pagos con PSE, tarjeta o Nequi, envíos y panel de administración cuesta entre COP 6.800.000 y 13.300.000 con Websy. A eso se suma la comisión de la pasarela en cada venta, el dominio y el hosting.
+Una tienda virtual a medida con catálogo, carrito, pagos con PSE, tarjeta o Nequi, envíos y panel de administración cuesta unos COP 3.200.000 (USD 850) con Websy, en el plan Emprendedor. Catálogos muy grandes o integraciones con un ERP pasan al plan Empresa. A eso se suma la comisión de la pasarela en cada venta, el dominio y el hosting.
 
 ### ¿Qué pasarela de pago conviene en Colombia?
 
@@ -101,7 +101,7 @@ Sí. Un catálogo con pedido por WhatsApp es una buena forma de empezar, sobre t
 
 ### ¿Cuánto tarda en estar lista una tienda virtual?
 
-Entre 3 y 6 semanas, según la cantidad de productos y las integraciones. El plazo depende mucho de tener las fotos y la información de los productos listas.
+Con Websy, 7 días desde que nos envías el formulario con las fotos y la información de los productos. Si no cumplimos el plazo, te devolvemos el anticipo.
 
 ### ¿Puedo cargar mis productos desde Excel?
 

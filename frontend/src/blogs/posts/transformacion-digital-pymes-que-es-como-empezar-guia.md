@@ -48,10 +48,10 @@ Reportes automáticos, tableros de control y automatización de tareas administr
 
 | Etapa | Ejemplo de inversión en Websy |
 | --- | --- |
-| Presencia | Página web desde USD 800 |
-| Venta online | Tienda online de USD 1.800 a 3.500 |
-| Atención automatizada | Automatizaciones con IA desde USD 200 por mes |
-| Operación | Sistema de gestión de USD 4.000 a 8.000 |
+| Presencia | Página web desde USD 400 |
+| Venta online | Tienda online desde USD 850 |
+| Atención automatizada | Asistente de WhatsApp con IA en el plan Empresa, desde USD 5.000 |
+| Operación | Sistema de gestión desde USD 5.000 |
 
 No hace falta hacer todo: muchas pymes obtienen la mayor parte del beneficio con las dos primeras etapas.
 
@@ -85,7 +85,7 @@ Por el problema que más ventas o tiempo te cuesta hoy. Para la mayoría de las 
 
 ### ¿Cuánto cuesta digitalizar una pyme?
 
-Depende de la etapa. En Websy, una página web arranca en USD 800, una tienda online en USD 1.800 y un sistema de gestión en USD 4.000. Se puede avanzar por etapas.
+Depende de la etapa. En Websy, una página web arranca en USD 400, una tienda online en USD 850 y un sistema de gestión en USD 5.000. Se puede avanzar por etapas.
 
 ### ¿La transformación digital reemplaza empleados?
 

@@ -1,4 +1,4 @@
-**En México, una página web profesional para un negocio cuesta en 2026 desde unos MXN 15.000 (USD 800), tanto para una landing page como para un sitio empresarial. Una tienda en línea a medida va de MXN 33.500 a 65.000 y un sistema de gestión de MXN 74.000 a 148.000.** Las ofertas mucho más baratas suelen ser plantillas sin diseño propio, sin SEO y con el dominio a nombre de quien las hizo.
+**En México, una página web profesional para un negocio cuesta en 2026 desde unos MXN 7.400 (USD 400) para una landing o un sitio de hasta 5 secciones, y unos MXN 15.700 (USD 850) con tienda en línea o hasta 15 secciones. Un sistema de gestión o una app parten de unos MXN 92.500 (USD 5.000).** Las ofertas mucho más baratas suelen ser plantillas sin diseño propio, sin SEO y con el dominio a nombre de quien las hizo.
 
 Si pides cotizaciones en la Ciudad de México, Monterrey o Guadalajara vas a encontrar precios muy distintos para lo que parece el mismo trabajo. En esta guía te explicamos qué estás pagando en cada caso, qué factores mueven el precio, qué gastos vienen después y cómo pagar desde México.
 
@@ -6,14 +6,25 @@ Si pides cotizaciones en la Ciudad de México, Monterrey o Guadalajara vas a enc
 
 Estos son los precios publicados de Websy, que puedes usar como referencia. El valor en pesos está calculado con una referencia de MXN 18,5 por dólar y redondeado; el precio final queda por escrito antes de empezar.
 
-| Tipo de proyecto | Precio en MXN (aprox.) | En USD | Plazo habitual | Para quién |
-| --- | --- | --- | --- | --- |
-| Landing page | Desde 15.000 | Desde 800 | 5 a 7 días hábiles | Campañas, lanzamientos, captar clientes por WhatsApp |
-| Sitio web empresarial | Desde 15.000 | Desde 800 | 2 a 3 semanas | Empresas de servicios, despachos, consultorios, comercios |
-| Tienda en línea | 33.500 a 65.000 | 1.800 a 3.500 | 3 a 6 semanas | Vender productos con pagos y envíos |
-| Sistema de gestión | 74.000 a 148.000 | 4.000 a 8.000 | Por etapas | Inventario, ventas, clientes o varias sucursales |
+| Plan | Qué incluye | Precio en MXN (aprox.) | En USD | Plazo | Para quién |
+| --- | --- | --- | --- | --- | --- |
+| Primer paso | Landing o sitio de hasta 5 secciones, WhatsApp, Search Console y Analytics | 7.400 | 400 | 3 días | Profesionales, despachos, consultorios, captar clientes |
+| Emprendedor | Hasta 15 secciones, tienda en línea con carrito, Mercado Pago y una pasarela más, SEO completo | 15.700 | 850 | 7 días | Comercios y marcas que venden en línea |
+| Empresa | Web a medida, sistema de gestión, app o asistente de WhatsApp con IA | Desde 92.500 | Desde 5.000 | A acordar | Inventario, turnos, clientes o varias sucursales |
 
-Si quieres un número para tu caso en un minuto, usa el [cotizador](/cotizador): te da el rango según lo que necesitas, sin registrarte.
+Si no entregamos en el plazo del plan, te devolvemos el anticipo.
+
+### Precios del mercado en México
+
+Como referencia, esto es lo que vas a encontrar al cotizar (rangos orientativos):
+
+| Quién la hace | Precio de referencia | Qué suele incluir |
+| --- | --- | --- |
+| Ofertas en redes o plantillas | MXN 1.000 a 4.000 | Plantilla con tus datos, sin SEO ni medición |
+| Freelance | MXN 4.000 a 15.000 | Diseño adaptado, pocas rondas de cambios |
+| Agencia | MXN 7.500 a 55.000 o más | Diseño propio, SEO, integraciones, soporte |
+
+El detalle de cada plan está en [planes y precios](/planes).
 
 ## Por qué hay cotizaciones tan distintas
 
@@ -56,11 +67,11 @@ Antes de comparar cotizaciones, pregunta por estos costos:
 | Mantenimiento y cambios | Según uso | ¿Qué cambios puedo hacer yo desde un panel? |
 | SEO mensual | Mensual, opcional | ¿Qué se entrega cada mes y cómo se mide? |
 
-En Websy el plan de SEO mensual cuesta unos MXN 3.700 al mes (USD 200) e incluye mejoras técnicas, contenido y un informe de resultados.
+En Websy, el SEO completo viene incluido en el plan Emprendedor; el plan mensual de SEO y contenido es opcional y se cotiza según tu giro. Lo explicamos en [cuánto cuesta el SEO](/blog/cuanto-cuesta-el-seo-precio-servicio-seo-mensual).
 
 ## Cómo pagar una página web desde México
 
-Con Websy el proyecto se paga en 3 partes: **30% al inicio, 30% a mitad del proyecto y 40% en la entrega**, cuando ya viste la web terminada. Mostramos la referencia en pesos mexicanos y coordinamos el pago mediante Dólar App o Binance.
+Con Websy el proyecto se paga en 3 partes: **30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar**, cuando ya viste la web terminada. El precio es fijo en dólares; te mostramos la referencia en pesos mexicanos y cobramos desde México con ARQ, Stripe o PayPal.
 
 Trabajamos a distancia por videollamada y WhatsApp. Las videollamadas se agendan entre las 9 y las 15 h del centro de México. Para una cadena mexicana de bicicletas con 4 sucursales hicimos el [sistema de gestión y la tienda en línea](/casos-de-exito/sistema-gestion-sucursales-tienda-online-bicicleteria-mexico): las sucursales y la tienda trabajan sobre un mismo inventario.
 
@@ -83,19 +94,19 @@ El precio de una web no cambia según la ciudad, pero sí cambia la competencia 
 
 ### ¿Cuánto cuesta una página web en México en 2026?
 
-Una landing page o un sitio empresarial profesional arranca en unos MXN 15.000 (USD 800). Una tienda en línea cuesta entre MXN 33.500 y 65.000, y un sistema de gestión entre MXN 74.000 y 148.000. Son valores de referencia de Websy; el precio final depende del alcance y queda por escrito antes de empezar.
+Con Websy, una landing o un sitio de hasta 5 secciones cuesta unos MXN 7.400 (USD 400); con tienda en línea o hasta 15 secciones, unos MXN 15.700 (USD 850); un sistema de gestión, desde unos MXN 92.500 (USD 5.000). En el mercado vas a ver desde MXN 1.000 por una plantilla hasta más de MXN 55.000 en agencias grandes; el precio final depende del alcance y queda por escrito antes de empezar.
 
 ### ¿Cuánto cuesta una tienda en línea en México?
 
-Una tienda en línea a medida, con catálogo, carrito, pagos con tarjeta, SPEI u OXXO según la pasarela, y un panel para cargar productos, cuesta entre MXN 33.500 y 65.000. A eso se suma la comisión de la pasarela en cada venta.
+Una tienda en línea a medida, con catálogo, carrito, pagos con tarjeta, SPEI u OXXO según la pasarela, y un panel para cargar productos, cuesta con Websy unos MXN 15.700 (USD 850, plan Emprendedor). A eso se suma la comisión de la pasarela en cada venta. Catálogos muy grandes o integraciones con un ERP pasan al plan Empresa.
 
 ### ¿Cuánto tarda en estar lista una página web?
 
-Una landing page, de 5 a 7 días hábiles; un sitio empresarial, de 2 a 3 semanas; una tienda en línea, de 3 a 6 semanas. El plazo depende sobre todo de que los textos y las fotos estén listos.
+Con Websy, una landing o un sitio de hasta 5 secciones, en 3 días; un sitio de hasta 15 secciones o una tienda en línea, en 7 días. El plazo corre desde que nos envías el formulario con toda la información, y si no lo cumplimos te devolvemos el anticipo.
 
 ### ¿Me pueden facturar en México?
 
-Pagas en 3 partes mediante Dólar App o Binance. Si necesitas una factura con requisitos fiscales mexicanos, plantéalo antes de contratar para revisar cómo resolverlo en tu caso.
+Pagas en 3 partes (30 %, 30 % y 40 %) con ARQ, Stripe o PayPal. Si necesitas una factura con requisitos fiscales mexicanos, plantéalo antes de contratar para revisar cómo resolverlo en tu caso.
 
 ### ¿Trabajan con negocios de México sin tener oficina allá?
 
@@ -103,4 +114,4 @@ Sí. Nuestra sede está en Salta, Argentina, y trabajamos a distancia por videol
 
 ## Pide tu cotización
 
-Cuéntanos qué necesitas y te enviamos una cotización por escrito en el día hábil, con el precio en pesos mexicanos, el plazo y lo que incluye. Puedes empezar por el [cotizador](/cotizador) o ver primero los [planes y precios](/planes).
+Cuéntanos qué necesitas y te enviamos una cotización por escrito en el día hábil, con el precio en pesos mexicanos, el plazo y lo que incluye. Puedes ver primero los [planes y precios](/planes).

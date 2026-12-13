@@ -1,4 +1,4 @@
-**Una página web para una tienda de repuestos tiene que resolver una pregunta antes que ninguna otra: "¿esta pieza le sirve a mi carro?". Por eso necesita búsqueda por marca, modelo y año, búsqueda por número de parte, una ficha con su propia URL para cada repuesto, carga del inventario desde Excel y cotización por WhatsApp para lo que no está publicado.** Una tienda de repuestos a medida cuesta con Websy entre USD 1.800 y 3.500; un marketplace con varios vendedores se cotiza como sistema, desde USD 4.000.
+**Una página web para una tienda de repuestos tiene que resolver una pregunta antes que ninguna otra: "¿esta pieza le sirve a mi carro?". Por eso necesita búsqueda por marca, modelo y año, búsqueda por número de parte, una ficha con su propia URL para cada repuesto, carga del inventario desde Excel y cotización por WhatsApp para lo que no está publicado.** Con Websy, una tienda de repuestos parte de USD 850; con buscador por vehículo y un catálogo grande, o un marketplace con varios vendedores, va en el plan Empresa, desde USD 5.000.
 
 En esta guía te explicamos qué tiene que tener la web de una tienda de autopartes, cómo manejar un catálogo de miles de referencias y cómo lo resolvimos en un caso real.
 
@@ -58,11 +58,11 @@ Siempre va a faltar alguna pieza. Un formulario de "¿no encuentras tu repuesto?
 
 | Opción | Cuándo conviene | Precio de referencia (Websy) |
 | --- | --- | --- |
-| Tienda propia de repuestos | Vendes tu propio inventario | USD 1.800 a 3.500 |
-| Catálogo con cotización por WhatsApp | Precios que cambian mucho o venta mayorista | Desde USD 800 |
-| Marketplace con varios vendedores | Quieres que otras tiendas vendan en tu plataforma | Desde USD 4.000 |
+| Tienda propia de repuestos | Vendes tu propio inventario | Desde USD 850; con buscador por vehículo, desde USD 5.000 |
+| Catálogo con cotización por WhatsApp | Precios que cambian mucho o venta mayorista | Desde USD 400 |
+| Marketplace con varios vendedores | Quieres que otras tiendas vendan en tu plataforma | Desde USD 5.000 |
 
-En pesos, una tienda va de unos COP 6.800.000 a 13.300.000 o de MXN 33.500 a 65.000. Si piensas en un marketplace, lo explicamos en detalle en [cómo crear un marketplace multivendedor](/blog/como-crear-un-marketplace-multivendedor-a-medida-argentina-latam).
+En pesos, una tienda parte de unos COP 3.200.000 o MXN 15.700. Si piensas en un marketplace, lo explicamos en detalle en [cómo crear un marketplace multivendedor](/blog/como-crear-un-marketplace-multivendedor-a-medida-argentina-latam).
 
 ## SEO para tiendas de repuestos
 
@@ -72,7 +72,7 @@ La gente busca repuestos de forma muy específica: "pastillas de freno Chevrolet
 
 ### ¿Cuánto cuesta una página web para una tienda de repuestos?
 
-Con Websy, una tienda de repuestos a medida cuesta entre USD 1.800 y 3.500, y un marketplace con varios vendedores se cotiza como sistema desde USD 4.000. Un catálogo con cotización por WhatsApp arranca en USD 800.
+Con Websy, una tienda de repuestos parte de USD 850 (plan Emprendedor); con buscador por marca, modelo y año e inventario cargado desde Excel, o un marketplace con varios vendedores, va en el plan Empresa, desde USD 5.000. Un catálogo con cotización por WhatsApp arranca en USD 400.
 
 ### ¿Puedo cargar mi inventario desde Excel?
 

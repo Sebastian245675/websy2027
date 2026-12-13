@@ -75,10 +75,10 @@ Ver [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web con servicios y turnos por WhatsApp | Desde USD 800, lista en 2 a 3 semanas |
+| Web con servicios y turnos por WhatsApp | Desde USD 400, lista en 3 a 7 días |
 | Web con turnos online, señas y recordatorios | Según alcance |
-| Web con tienda de productos y gift cards | De USD 1.800 a 3.500 |
-| Sistema de gestión con fichas, caja y comisiones | De USD 4.000 a 8.000 según módulos |
+| Web con tienda de productos y gift cards | Desde USD 850 |
+| Sistema de gestión con fichas, caja y comisiones | Desde USD 5.000 según módulos |
 
 ## Errores comunes
 
@@ -103,7 +103,7 @@ Con recordatorios automáticos con opción de cancelar, seña online en servicio
 
 ### ¿Cuánto cuesta la web de un salón de belleza?
 
-En Websy, desde USD 800 con servicios y turnos por WhatsApp.
+En Websy, desde USD 400 con servicios y turnos por WhatsApp.
 
 ## Hagamos la web de tu salón
 

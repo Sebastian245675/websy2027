@@ -1,4 +1,4 @@
-**Una página web para un taller mecánico tiene que mostrar los servicios que hace (mecánica general, frenos, suspensión, electricidad, diagnóstico por computador, cambio de aceite), las marcas que atiende, dónde está y en qué horario, fotos reales del taller, reseñas y un botón para agendar o pedir un presupuesto por WhatsApp.** La mayoría de los clientes busca un taller cerca y con buenas opiniones, y decide en minutos. Con Websy una web así arranca en USD 800 (unos COP 3.000.000 o MXN 15.000).
+**Una página web para un taller mecánico tiene que mostrar los servicios que hace (mecánica general, frenos, suspensión, electricidad, diagnóstico por computador, cambio de aceite), las marcas que atiende, dónde está y en qué horario, fotos reales del taller, reseñas y un botón para agendar o pedir un presupuesto por WhatsApp.** La mayoría de los clientes busca un taller cerca y con buenas opiniones, y decide en minutos. Con Websy una web así arranca en USD 400 (unos COP 1.500.000 o MXN 7.500).
 
 En esta guía te explicamos cómo elige un cliente su taller, qué tiene que tener la web y cómo aparecer en Google cuando alguien busca un mecánico en tu zona.
 
@@ -60,12 +60,12 @@ El cliente de un taller vuelve cada cierto tiempo: cambio de aceite, revisión p
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Sitio con una página por servicio | Desde USD 800 | 2 a 3 semanas |
-| Catálogo de repuestos con pedido por WhatsApp | Desde USD 800 | 2 a 3 semanas |
-| Tienda de repuestos con pago en línea | USD 1.800 a 3.500 | 3 a 6 semanas |
+| Sitio con una página por servicio | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Catálogo de repuestos con pedido por WhatsApp | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Tienda de repuestos con pago en línea | Desde USD 850 | 7 días |
 | Recordatorios automáticos de mantenimiento | Según el alcance | Se cotiza aparte |
 
-En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final queda por escrito antes de empezar.
+En pesos, un sitio parte de unos COP 1.500.000 o MXN 7.500. El precio final queda por escrito antes de empezar.
 
 ## Errores comunes
 
@@ -79,7 +79,7 @@ En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final que
 
 ### ¿Cuánto cuesta una página web para un taller mecánico?
 
-Con Websy, un sitio con una página por servicio arranca en USD 800 (unos COP 3.000.000 o MXN 15.000). Si además vendes repuestos con pago en línea, la tienda va de USD 1.800 a 3.500.
+Con Websy, un sitio con una página por servicio arranca en USD 400 (unos COP 1.500.000 o MXN 7.500). Si además vendes repuestos con pago en línea, la tienda parte de USD 850.
 
 ### ¿Necesito web si ya tengo perfil de Google?
 

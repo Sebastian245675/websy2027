@@ -68,10 +68,10 @@ Ver [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web con planes, horarios e inscripción por WhatsApp | Desde USD 800, lista en 2 a 3 semanas |
+| Web con planes, horarios e inscripción por WhatsApp | Desde USD 400, lista en 3 a 7 días |
 | Web con reserva de clases y cobro online | Según alcance |
-| Sistema de gestión de socios, cuotas y acceso | De USD 4.000 a 8.000 según módulos |
-| App para socios | Desde USD 2.000 |
+| Sistema de gestión de socios, cuotas y acceso | Desde USD 5.000 según módulos |
+| App para socios | Desde USD 5.000 (plan Empresa) |
 
 ## Clase de prueba: el paso que más convierte
 
@@ -93,7 +93,7 @@ Con alertas de inasistencia, recordatorios, seguimiento de progreso, actividades
 
 ### ¿Cuánto cuesta la web de un gimnasio?
 
-En Websy, desde USD 800 con planes, horarios e inscripción por WhatsApp.
+En Websy, desde USD 400 con planes, horarios e inscripción por WhatsApp.
 
 ## Hagamos la web de tu gimnasio
 

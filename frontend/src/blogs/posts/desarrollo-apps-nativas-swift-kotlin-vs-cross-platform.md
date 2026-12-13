@@ -52,7 +52,7 @@ Cada año Apple y Google publican nuevas versiones de sus sistemas y exigen actu
 
 ## Costo y tiempo
 
-Con un solo código, el multiplataforma suele requerir bastante menos trabajo que dos apps nativas equivalentes. El ahorro continúa en el mantenimiento: cada mejora se hace una vez. En Websy, una app multiplataforma sencilla arranca en unos USD 2.000. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam) y [React Native vs Flutter](/blog/desarrollo-apps-moviles-react-native-vs-flutter-2026).
+Con un solo código, el multiplataforma suele requerir bastante menos trabajo que dos apps nativas equivalentes. El ahorro continúa en el mantenimiento: cada mejora se hace una vez. En Websy, las apps van en el plan Empresa, desde USD 5.000, con el panel y la publicación en las tiendas incluidos. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam) y [React Native vs Flutter](/blog/desarrollo-apps-moviles-react-native-vs-flutter-2026).
 
 ## Cómo decidir: preguntas clave
 

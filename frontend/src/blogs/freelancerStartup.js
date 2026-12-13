@@ -22,7 +22,7 @@ export const freelancerStartupPosts = [
     seoKeywords: 'hacer pagina web gratis, crear web gratis, pagina web gratis para mi negocio, hacer web sin pagar, crear sitio web gratis 2026',
     category: 'Desarrollo Web',
     date: '2026-07-31',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [902, 1011, 1210]
@@ -36,7 +36,7 @@ export const freelancerStartupPosts = [
     seoKeywords: 'automatizar procesos empresa, zapier automatizacion, make integromat, no code automatizacion, automatizar tareas repetitivas, automatizacion sin programar',
     category: 'IA & Automatización',
     date: '2026-07-30',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [909, 407, 1012]
@@ -134,7 +134,7 @@ export const freelancerStartupPosts = [
     seoKeywords: 'desarrollo web mexico, empresa desarrollo web cdmx, agencia web guadalajara, desarrollo software monterrey, programadores mexico',
     category: 'Desarrollo Web',
     date: '2026-07-23',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1207, 1103, 902]
@@ -176,7 +176,7 @@ export const freelancerStartupPosts = [
     seoKeywords: 'pagina web constructora, web empresa constructora, web constructora obras, diseño web constructoras, pagina web empresa construccion',
     category: 'Industrias & Tech',
     date: '2026-07-20',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1114, 1004, 706]

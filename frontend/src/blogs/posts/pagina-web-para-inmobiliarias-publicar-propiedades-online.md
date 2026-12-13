@@ -56,9 +56,9 @@ En la mayoría de los países la intermediación inmobiliaria está regulada: en
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web institucional con propiedades destacadas | Desde USD 800 |
+| Web institucional con propiedades destacadas | Desde USD 400 |
 | Web con buscador, fichas y captación de propietarios | Según alcance |
-| Plataforma con alertas, panel de gestión y CRM | De USD 4.000 a 8.000 según módulos |
+| Plataforma con alertas, panel de gestión y CRM | Desde USD 5.000 según módulos |
 
 ## Preguntas frecuentes
 
@@ -76,7 +76,7 @@ Con un formulario de tasación visible, contenido útil para quien quiere vender
 
 ### ¿Cuánto cuesta la web de una inmobiliaria?
 
-En Websy, desde USD 800 para una web institucional; con buscador, alertas y panel de gestión, según el alcance.
+En Websy, desde USD 400 para una web institucional; con buscador, alertas y panel de gestión, según el alcance.
 
 ## Hagamos la web de tu inmobiliaria
 

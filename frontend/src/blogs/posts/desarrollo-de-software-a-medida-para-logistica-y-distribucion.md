@@ -69,7 +69,7 @@ Un sistema que gestiona el recorrido de los pedidos: recepción, preparación en
 
 ### ¿Cuánto cuesta un sistema de logística a medida?
 
-Depende de los módulos. En Websy, los sistemas de gestión para pymes van de USD 4.000 a 8.000; una app para choferes se cotiza aparte según sus funciones.
+Depende de los módulos. En Websy, los sistemas de gestión para pymes van desde USD 5.000; una app para choferes se cotiza aparte según sus funciones.
 
 ### ¿Los choferes necesitan una app?
 

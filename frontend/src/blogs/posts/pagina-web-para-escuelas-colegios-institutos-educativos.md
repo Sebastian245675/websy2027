@@ -64,9 +64,9 @@ Ver [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web institucional con niveles y admisiones | Desde USD 800, lista en 2 a 3 semanas |
+| Web institucional con niveles y admisiones | Desde USD 400, lista en 3 a 7 días |
 | Web con preinscripción online y panel de secretaría | Según alcance |
-| Sistema de gestión escolar o plataforma de cursos | De USD 4.000 a 8.000 según módulos |
+| Sistema de gestión escolar o plataforma de cursos | Desde USD 5.000 según módulos |
 
 ## Errores comunes
 
@@ -93,7 +93,7 @@ Solo con autorización escrita de padres o tutores y cumpliendo la ley de protec
 
 ### ¿Cuánto cuesta la web de una institución educativa?
 
-En Websy, desde USD 800 para una web institucional, lista en 2 a 3 semanas.
+En Websy, desde USD 400 para una web institucional, lista en 3 a 7 días.
 
 ## Hagamos la web de tu institución
 

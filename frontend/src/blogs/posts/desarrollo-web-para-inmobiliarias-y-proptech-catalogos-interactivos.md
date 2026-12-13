@@ -63,11 +63,11 @@ Desarrollar por etapas permite usar el sistema desde el primer mes y ajustar con
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web inmobiliaria con buscador | Según alcance, desde USD 800 la versión institucional |
-| Software de gestión inmobiliaria | De USD 4.000 a 8.000 según módulos |
-| App para interesados o propietarios | Desde USD 2.000; apps complejas desde USD 5.000 |
+| Web inmobiliaria con buscador | Según alcance, desde USD 400 la versión institucional |
+| Software de gestión inmobiliaria | Desde USD 5.000 según módulos |
+| App para interesados o propietarios | Desde USD 5.000 (plan Empresa), con el panel y la publicación incluidos |
 
-Ver la [guía de precios de software](/blog/precios-desarrollo-web-apps-y-software-latam).
+El plan Empresa se paga en 3 partes (30 % para arrancar, 30 % a mitad y 40 % antes de publicar) y el precio de cada etapa queda cerrado por escrito antes de empezar. Ver la [guía de precios de software](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ## Preguntas frecuentes
 
@@ -85,7 +85,7 @@ Conviene cuando hay varias sucursales, administración de alquileres con reglas 
 
 ### ¿Cuánto cuesta un software para inmobiliarias?
 
-En Websy, de USD 4.000 a 8.000 según módulos, desarrollado por etapas.
+En Websy, desde USD 5.000 según módulos, desarrollado por etapas.
 
 ## Hagamos el software de tu inmobiliaria
 

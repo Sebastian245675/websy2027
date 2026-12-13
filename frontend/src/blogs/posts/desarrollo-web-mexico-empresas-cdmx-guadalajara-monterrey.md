@@ -1,4 +1,4 @@
-**Para contratar desarrollo web en México, una pyme suele elegir entre un freelancer, una agencia o una empresa de software grande; para webs, tiendas en línea y sistemas, la opción más equilibrada es una agencia con precio cerrado por escrito.** Una página web profesional parte de unos 14.600 pesos mexicanos (USD 800), una tienda en línea a medida va de unos 32.800 a 63.700 pesos (USD 1.800 a 3.500) y un sistema de gestión de unos 72.800 a 145.600 pesos (USD 4.000 a 8.000).
+**Para contratar desarrollo web en México, una pyme suele elegir entre un freelancer, una agencia o una empresa de software grande; para webs, tiendas en línea y sistemas, la opción más equilibrada es una agencia con precio cerrado por escrito.** Con Websy, una página web profesional parte de unos 7.300 pesos mexicanos (USD 400), una tienda en línea de unos 15.500 pesos (USD 850) y un sistema de gestión de unos 91.000 pesos (USD 5.000).
 
 México tiene el mercado de comercio electrónico más grande de Hispanoamérica y una oferta de desarrollo muy amplia, concentrada en la Ciudad de México, Guadalajara y Monterrey. En esta guía verás cómo contratar, qué necesita una web para operar en México (pagos, facturación CFDI, datos personales) y cómo elegir proveedor, con un ejemplo real de un proyecto que hicimos para una cadena mexicana.
 
@@ -17,13 +17,12 @@ Estos son los precios de Websy convertidos con el tipo de cambio FIX de Banxico 
 
 | Proyecto | USD | Pesos mexicanos (aprox.) | Plazo habitual |
 | --- | --- | --- | --- |
-| Landing page | Desde 800 | ≈ 14.600 | 5 a 7 días hábiles |
-| Sitio web institucional | Desde 800 | ≈ 14.600 | 2 a 3 semanas |
-| Tienda en línea a medida | 1.800 a 3.500 | ≈ 32.800 a 63.700 | 3 a 6 semanas |
-| App móvil Android e iOS | Desde 2.000 | ≈ 36.400 | Según funcionalidades |
-| Sistema de gestión | 4.000 a 8.000 | ≈ 72.800 a 145.600 | Según módulos |
+| Landing o sitio de hasta 5 secciones (plan Primer paso) | 400 | ≈ 7.300 | 3 días |
+| Sitio de hasta 15 secciones o tienda en línea (plan Emprendedor) | 850 | ≈ 15.500 | 7 días |
+| App móvil Android e iOS (plan Empresa) | Desde 5.000 | ≈ 91.000 | A acordar |
+| Sistema de gestión (plan Empresa) | Desde 5.000 | ≈ 91.000 | A acordar |
 
-Desde México se puede pagar con Dólar App o Binance, en 3 pagos: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega. La comparación con otros países está en la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
+Desde México se paga con ARQ, Stripe o PayPal, en 3 pagos: 30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar. La comparación con otros países está en la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ## Qué necesita una web para operar en México
 
@@ -65,7 +64,7 @@ Más señales de alerta en [cómo elegir una empresa de desarrollo de software](
 
 ### ¿Cuánto cuesta una página web en México?
 
-Una página web profesional parte de unos 14.600 pesos mexicanos (USD 800). Una tienda en línea a medida va de unos 32.800 a 63.700 pesos según productos, pagos y envíos.
+Con Websy, una landing o un sitio de hasta 5 secciones parte de unos 7.300 pesos mexicanos (USD 400). Con tienda en línea o hasta 15 secciones, unos 15.500 pesos (USD 850).
 
 ### ¿Puedo contratar una agencia de otro país?
 
@@ -73,7 +72,7 @@ Sí. El desarrollo se hace a distancia. Lo importante es que la agencia conozca 
 
 ### ¿Cómo se paga desde México?
 
-Con Dólar App o Binance, en 3 pagos: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega.
+Con ARQ, Stripe o PayPal, en 3 pagos: 30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar.
 
 ### ¿Mi tienda en línea tiene que aceptar pagos en OXXO?
 
@@ -81,7 +80,7 @@ No es obligatorio, pero una parte de los compradores prefiere pagar en efectivo.
 
 ### ¿Cuánto tarda hacer una tienda en línea?
 
-Entre 3 y 6 semanas, según la cantidad de productos, los medios de pago y las integraciones de envío y facturación.
+Con Websy, 7 días para una tienda del plan Emprendedor. Si hay que integrar facturación o un sistema de inventario, se trabaja por etapas.
 
 ## Cotiza tu proyecto desde México
 

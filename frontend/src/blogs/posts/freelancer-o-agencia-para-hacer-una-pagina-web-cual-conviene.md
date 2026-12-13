@@ -53,11 +53,11 @@ Si alguien no acepta estos puntos, es una señal de alerta, venga de un freelanc
 
 ## Cuánto cuesta cada opción
 
-Los precios de los freelancers varían muchísimo según la experiencia y el país, así que la única forma de comparar es pedir cotizaciones con el mismo alcance. Como referencia, en Websy una landing page o un sitio empresarial arranca en USD 800 (unos COP 3.000.000 o MXN 15.000), una tienda online va de USD 1.800 a 3.500 y un sistema de gestión de USD 4.000 a 8.000. Tienes los precios por país en [cuánto cuesta una página web en Colombia](/blog/cuanto-cuesta-una-pagina-web-en-colombia-2026), [en México](/blog/cuanto-cuesta-una-pagina-web-en-mexico-2026) y [en Argentina](/blog/cuanto-cuesta-pagina-web-argentina-2026).
+Los precios de los freelancers varían muchísimo según la experiencia y el país, así que la única forma de comparar es pedir cotizaciones con el mismo alcance. Como referencia, en Websy una landing page o un sitio empresarial arranca en USD 400 (unos COP 1.500.000 o MXN 7.500), una tienda online parte de USD 850 y un sistema de gestión desde USD 5.000. Tienes los precios por país en [cuánto cuesta una página web en Colombia](/blog/cuanto-cuesta-una-pagina-web-en-colombia-2026), [en México](/blog/cuanto-cuesta-una-pagina-web-en-mexico-2026) y [en Argentina](/blog/cuanto-cuesta-pagina-web-argentina-2026).
 
 ## Cómo trabajamos en Websy
 
-Somos una agencia chica con sede en Salta, Argentina, y trabajamos a distancia con empresas de Colombia, México, Estados Unidos y Argentina. Publicamos los precios, cerramos el alcance por escrito y se paga en 3 partes: 30% al empezar, 30% a mitad del proyecto y 40% en la entrega, cuando ya viste la web terminada. El dominio queda a tu nombre. Cada proyecto del portafolio tiene su ficha con la web real para revisarla en [casos de éxito](/casos-de-exito).
+Somos una agencia chica con sede en Salta, Argentina, y trabajamos a distancia con empresas de Colombia, México, Estados Unidos y Argentina. Publicamos los precios, cerramos el alcance por escrito y se paga en 3 partes: 30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar, cuando ya viste la web terminada. El dominio queda a tu nombre. Cada proyecto del portafolio tiene su ficha con la web real para revisarla en [casos de éxito](/casos-de-exito).
 
 ## Preguntas frecuentes
 

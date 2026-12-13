@@ -1,4 +1,4 @@
-**Una página web para un odontólogo o un consultorio dental tiene que mostrar en segundos quién atiende, qué tratamientos hace y dónde, con una página para cada tratamiento (ortodoncia, implantes, diseño de sonrisa, blanqueamiento), fotos reales de casos con consentimiento del paciente, reseñas y la valoración agendada por WhatsApp a un toque.** Con Websy una web así arranca en USD 800 (unos COP 3.000.000 o MXN 15.000) y suele estar lista en 2 a 3 semanas.
+**Una página web para un odontólogo o un consultorio dental tiene que mostrar en segundos quién atiende, qué tratamientos hace y dónde, con una página para cada tratamiento (ortodoncia, implantes, diseño de sonrisa, blanqueamiento), fotos reales de casos con consentimiento del paciente, reseñas y la valoración agendada por WhatsApp a un toque.** Con Websy una web así arranca en USD 400 (unos COP 1.500.000 o MXN 7.500) y suele estar lista en 3 a 7 días.
 
 En esta guía te explicamos qué tiene que tener la web de un consultorio dental para traer pacientes, cómo aparecer en Google en tu ciudad y qué errores evitar.
 
@@ -48,11 +48,11 @@ Los datos de un paciente son datos sensibles. El formulario de la web tiene que 
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Landing de un tratamiento (para anuncios) | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio del consultorio con una página por tratamiento | Desde USD 800 | 2 a 3 semanas |
+| Landing de un tratamiento (para anuncios) | USD 400 | 3 días |
+| Sitio del consultorio con una página por tratamiento | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
 | Sistema de turnos y pacientes | Se cotiza según el alcance | Por etapas |
 
-En pesos, una web parte de unos COP 3.000.000 o MXN 15.000. El precio final depende de cuántos tratamientos y sedes hay, y queda por escrito antes de empezar.
+En pesos, una web parte de unos COP 1.500.000 o MXN 7.500. El precio final depende de cuántos tratamientos y sedes hay, y queda por escrito antes de empezar.
 
 ## Más guías de salud
 
@@ -70,7 +70,7 @@ Todavía no tenemos un consultorio dental en el portafolio. Puedes ver la guía 
 
 ### ¿Cuánto cuesta una página web para un odontólogo?
 
-Con Websy, un sitio para un consultorio dental con una página por tratamiento arranca en USD 800 (unos COP 3.000.000 o MXN 15.000). Un sistema de turnos y pacientes se cotiza según el alcance.
+Con Websy, un sitio para un consultorio dental con una página por tratamiento arranca en USD 400 (unos COP 1.500.000 o MXN 7.500). Un sistema de turnos y pacientes se cotiza según el alcance.
 
 ### ¿Puedo mostrar fotos de antes y después?
 

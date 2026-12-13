@@ -8,7 +8,7 @@ export const mobileDevelopmentPosts = [
     seoKeywords: 'react native vs flutter, desarrollo apps moviles, desarrollar app ios android, cuanto cuesta app react native, crear app multiplataforma',
     category: 'Apps Móviles',
     date: '2026-07-12',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [202, 203, 205]
@@ -78,7 +78,7 @@ export const mobileDevelopmentPosts = [
     seoKeywords: 'swift kotlin vs react native, desarrollo nativo ios android, cuando desarrollar app nativa, rendimiento app movil nativa',
     category: 'Apps Móviles',
     date: '2026-07-19',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [201, 202, 205]

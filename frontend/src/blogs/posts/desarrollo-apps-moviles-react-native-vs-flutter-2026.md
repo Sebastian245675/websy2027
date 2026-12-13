@@ -63,7 +63,7 @@ Flutter tiene un catálogo de paquetes amplio y paquetes oficiales de Google par
 
 ## Costo
 
-El costo depende más del alcance que del framework: los dos permiten un solo código para dos plataformas, lo que reduce el trabajo frente a dos apps nativas. En Websy desarrollamos con React Native: una app sencilla arranca en unos USD 2.000. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
+El costo depende más del alcance que del framework: los dos permiten un solo código para dos plataformas, lo que reduce el trabajo frente a dos apps nativas. En Websy desarrollamos con React Native, en el plan Empresa, desde USD 5.000, con el panel y la publicación en las tiendas incluidos. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
 
 ## Y frente al desarrollo nativo
 

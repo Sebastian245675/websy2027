@@ -91,7 +91,7 @@ Depende del caso: Zapier para flujos simples, Make para procesos con varios paso
 
 ### ¿Cuánto cuesta automatizar procesos?
 
-Las herramientas tienen planes gratuitos para empezar y luego cobran según el volumen. A eso se suma el tiempo de diseño e implementación. En Websy las automatizaciones con IA arrancan en USD 200 por mes.
+Las herramientas tienen planes gratuitos para empezar y luego cobran según el volumen. A eso se suma el tiempo de diseño e implementación. En Websy el asistente de WhatsApp con IA va en el plan Empresa, desde USD 5.000, con la web a medida incluida.
 
 ### ¿Necesito un programador?
 

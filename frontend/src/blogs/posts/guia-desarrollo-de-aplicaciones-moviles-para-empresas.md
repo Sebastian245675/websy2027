@@ -54,7 +54,7 @@ El paso a paso completo está en [cómo crear una aplicación móvil](/blog/como
 | Con pagos y tiempo real | Desde USD 5.000 |
 | Marketplace o fintech | Según alcance |
 
-A esto se suman USD 99 por año de la cuenta de Apple, USD 25 por única vez de Google Play, el servidor y el mantenimiento. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam) y [cuánto cuesta mantener una app](/blog/cuanto-cuesta-mantener-una-aplicacion-movil-servidores-y-licencias).
+Son precios del mercado. En Websy, las apps van en el plan Empresa, desde USD 5.000, con el panel y la publicación en las tiendas incluidos. A esto se suman USD 99 por año de la cuenta de Apple, USD 25 por única vez de Google Play, el servidor y el mantenimiento. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam) y [cuánto cuesta mantener una app](/blog/cuanto-cuesta-mantener-una-aplicacion-movil-servidores-y-licencias).
 
 ## Publicación en las tiendas
 
@@ -82,7 +82,7 @@ Más señales en [cómo elegir una empresa de desarrollo de software](/blog/como
 
 ### ¿Cuánto cuesta hacer una app para mi empresa?
 
-Una app sencilla para Android e iOS arranca en unos USD 2.000; una con pagos o tiempo real, en unos USD 5.000. Se suman las cuentas de las tiendas, el servidor y el mantenimiento.
+En el mercado, una app sencilla para Android e iOS arranca en unos USD 2.000; una con pagos o tiempo real, en unos USD 5.000. En Websy, desde USD 5.000 en el plan Empresa. Se suman las cuentas de las tiendas, el servidor y el mantenimiento.
 
 ### ¿Cuánto tarda desarrollar una app?
 

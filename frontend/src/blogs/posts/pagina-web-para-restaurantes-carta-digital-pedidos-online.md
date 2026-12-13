@@ -57,9 +57,9 @@ Ver [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web con carta digital y reservas por WhatsApp | Desde USD 800 |
-| Web con pedidos online y pagos | De USD 1.800 a 3.500 |
-| Sistema de gestión gastronómica | De USD 4.000 a 8.000 según módulos |
+| Web con carta digital y reservas por WhatsApp | Desde USD 400 |
+| Web con pedidos online y pagos | Desde USD 850 |
+| Sistema de gestión gastronómica | Desde USD 5.000 según módulos |
 
 ## Fotos y diseño que abren el apetito
 
@@ -87,7 +87,7 @@ Conviene: en la web se actualiza al instante y además ayuda al posicionamiento 
 
 ### ¿Cuánto cuesta la web de un restaurante?
 
-En Websy, desde USD 800 con carta digital y reservas, y de USD 1.800 a 3.500 con pedidos y pagos online.
+En Websy, desde USD 400 con carta digital y reservas, y desde USD 850 con pedidos y pagos online.
 
 ## Hagamos la web de tu restaurante
 

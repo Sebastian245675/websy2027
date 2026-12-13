@@ -1,4 +1,4 @@
-**Conviene rediseñar una página web cuando no se ve bien en el celular, tarda más de unos segundos en cargar, no trae consultas, no puedes editarla sin depender de alguien o ya no explica lo que hoy vende tu empresa. Un rediseño profesional cuesta lo mismo que una web nueva (con Websy, desde USD 800) y, si se mantienen las URLs o se redirigen con 301, no tiene por qué hacerte perder posiciones en Google.**
+**Conviene rediseñar una página web cuando no se ve bien en el celular, tarda más de unos segundos en cargar, no trae consultas, no puedes editarla sin depender de alguien o ya no explica lo que hoy vende tu empresa. Un rediseño profesional cuesta lo mismo que una web nueva (con Websy, desde USD 400) y, si se mantienen las URLs o se redirigen con 301, no tiene por qué hacerte perder posiciones en Google.**
 
 En esta guía te explicamos cómo saber si tu web necesita un rediseño, qué cambiar y qué no tocar, cómo hacerlo sin perder lo que ya ganaste en Google y cuánto cuesta.
 
@@ -48,11 +48,11 @@ Un rediseño cuesta lo mismo que una web nueva del mismo tamaño, porque en la p
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Rediseño de landing page | Desde USD 800 | 5 a 7 días hábiles |
-| Rediseño de sitio web empresarial | Desde USD 800 | 2 a 3 semanas |
-| Rediseño de tienda online | USD 1.800 a 3.500 | 3 a 6 semanas |
+| Rediseño de landing page | USD 400 | 3 días |
+| Rediseño de sitio web empresarial | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Rediseño de tienda online | Desde USD 850 | 7 días |
 
-En pesos, una web parte de unos COP 3.000.000 o MXN 15.000. El precio final depende de cuántas páginas hay que migrar y redirigir, y queda por escrito antes de empezar. Si tu tienda está en otra plataforma, lo explicamos en [migrar una tienda online sin perder SEO](/blog/guia-de-migracion-de-tiendanube-woocommerce-a-shopify-nextjs).
+En pesos, una web parte de unos COP 1.500.000 o MXN 7.500. El precio final depende de cuántas páginas hay que migrar y redirigir, y queda por escrito antes de empezar. Si tu tienda está en otra plataforma, lo explicamos en [migrar una tienda online sin perder SEO](/blog/guia-de-migracion-de-tiendanube-woocommerce-a-shopify-nextjs).
 
 ## Qué pedirle a quien haga el rediseño
 
@@ -66,7 +66,7 @@ En pesos, una web parte de unos COP 3.000.000 o MXN 15.000. El precio final depe
 
 ### ¿Cuánto cuesta rediseñar una página web?
 
-Con Websy, un rediseño cuesta lo mismo que una web nueva del mismo tamaño: desde USD 800 una landing o un sitio empresarial, y de USD 1.800 a 3.500 una tienda online. El precio final depende de cuántas páginas hay que migrar.
+Con Websy, un rediseño cuesta lo mismo que una web nueva del mismo tamaño: desde USD 400 una landing o un sitio empresarial, y desde USD 850 una tienda online. El precio final depende de cuántas páginas hay que migrar.
 
 ### ¿Voy a perder posiciones en Google si rediseño mi web?
 

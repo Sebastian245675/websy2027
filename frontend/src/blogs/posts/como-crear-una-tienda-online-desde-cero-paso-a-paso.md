@@ -104,7 +104,7 @@ Algunas plataformas tienen planes gratuitos o pruebas, pero suelen cobrar comisi
 
 ### ¿Cuánto cuesta crear una tienda online?
 
-En una plataforma, un abono mensual más comisiones según el plan. A medida, en Websy, de USD 1.800 a 3.500.
+En una plataforma, un abono mensual más comisiones según el plan. A medida, en Websy, desde USD 850.
 
 ### ¿Cuánto tarda en estar lista?
 

@@ -1,4 +1,4 @@
-**Una empresa de construcción, remodelación o servicios para el hogar en Estados Unidos necesita una web en inglés (y en español si parte de su clientela lo prefiere) con una página por servicio, las ciudades donde trabaja, fotos reales de sus obras, reseñas, el número de licencia si su estado lo exige y un formulario corto para pedir presupuesto que se responda en minutos.** Con Websy una web así arranca en USD 800 y te atendemos en español.
+**Una empresa de construcción, remodelación o servicios para el hogar en Estados Unidos necesita una web en inglés (y en español si parte de su clientela lo prefiere) con una página por servicio, las ciudades donde trabaja, fotos reales de sus obras, reseñas, el número de licencia si su estado lo exige y un formulario corto para pedir presupuesto que se responda en minutos.** Con Websy una web así arranca en USD 400 y te atendemos en español.
 
 Si eres contratista hispano (roofing, remodelación de cocinas y baños, pintura, pisos, concreto, paisajismo), esta guía te explica qué tiene que tener tu web para conseguir trabajos y no depender solo de las recomendaciones.
 
@@ -52,11 +52,11 @@ La mayoría de las búsquedas de servicios para el hogar en Estados Unidos son e
 
 | Proyecto | Precio (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Landing de un servicio (para anuncios) | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio con una página por servicio | Desde USD 800 | 2 a 3 semanas |
+| Landing de un servicio (para anuncios) | USD 400 | 3 días |
+| Sitio con una página por servicio | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
 | Automatización de consultas | Según el alcance | Se cotiza aparte |
 
-El precio final depende de cuántos servicios y zonas tienes, y de si la web es bilingüe. Se paga en 3 partes: 30% al empezar, 30% a mitad y 40% en la entrega, con Dólar App o Binance. El dominio .com queda a tu nombre.
+El precio final depende de cuántos servicios y zonas tienes, y de si la web es bilingüe. Se paga en 3 partes: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar, con Stripe, PayPal o ARQ. El dominio .com queda a tu nombre.
 
 ## Errores comunes
 
@@ -70,7 +70,7 @@ El precio final depende de cuántos servicios y zonas tienes, y de si la web es 
 
 ### ¿Cuánto cuesta una página web para un contratista en Estados Unidos?
 
-Con Websy, un sitio con una página por servicio arranca en USD 800. Si quieres la web en inglés y español, o una automatización que responda las consultas, se suma según el alcance. El precio queda cerrado por escrito antes de empezar.
+Con Websy, un sitio con una página por servicio arranca en USD 400. Si quieres la web en inglés y español, o una automatización que responda las consultas, se suma según el alcance. El precio queda cerrado por escrito antes de empezar.
 
 ### ¿Necesito la web en inglés si mis clientes son hispanos?
 

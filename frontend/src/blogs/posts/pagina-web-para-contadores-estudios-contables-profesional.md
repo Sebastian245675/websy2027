@@ -52,9 +52,9 @@ Un estudio contable maneja información sensible de sus clientes. Si la web incl
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Sitio institucional | Desde USD 800, listo en 2 a 3 semanas |
+| Sitio institucional | Desde USD 400, listo en 3 a 7 días |
 | Sitio con área de clientes | Según alcance |
-| Sistema de gestión del estudio | De USD 4.000 a 8.000 según módulos |
+| Sistema de gestión del estudio | Desde USD 5.000 según módulos |
 
 ## Cómo convertir visitas en clientes
 

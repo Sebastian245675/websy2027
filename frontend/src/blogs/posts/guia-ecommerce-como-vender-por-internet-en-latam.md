@@ -18,9 +18,9 @@ Esta guía reúne todo lo que hay que decidir para lanzar o mejorar una tienda o
 
 | | Plataforma (Tiendanube, Shopify, WooCommerce) | Tienda a medida |
 | --- | --- | --- |
-| Costo inicial | Bajo | Mayor (en Websy, de USD 1.800 a 3.500) |
+| Costo inicial | Bajo | Mayor (en Websy, desde USD 850) |
 | Costo mensual | Abono y, en algunos planes, comisión por venta | Hosting y mantenimiento |
-| Tiempo para lanzar | Días | 3 a 6 semanas |
+| Tiempo para lanzar | Días | Desde 7 días (en Websy) |
 | Diseño | Plantillas personalizables | Propio |
 | Integraciones | Las de su catálogo de apps | Las que necesites (ERP, stock multisucursal, mayoristas) |
 | Conviene para | Empezar o catálogos simples | Marcas que quieren diferenciarse, catálogos grandes o reglas propias |
@@ -99,7 +99,7 @@ Una plataforma conviene para empezar rápido. Una tienda a medida conviene cuand
 
 ### ¿Cuánto cuesta una tienda online?
 
-En una plataforma, un abono mensual más comisiones según el plan. A medida, en Websy, de USD 1.800 a 3.500, lista en 3 a 6 semanas.
+En una plataforma, un abono mensual más comisiones según el plan. A medida, en Websy, desde USD 850, lista en 7 días.
 
 ### ¿Qué es el botón de arrepentimiento?
 

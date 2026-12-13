@@ -49,7 +49,7 @@ Antes de invertir en una app, pregúntate si tus clientes la van a instalar y us
 
 ## Cómo trabajamos en Websy
 
-Desarrollamos apps para Android e iPhone con React Native, con su panel de administración y la publicación en las dos tiendas incluidos, y el código a nombre del cliente. Trabajamos a distancia desde Argentina, en horario de Colombia, y se paga en 3 partes: 30% al empezar, 30% a mitad y 40% en la entrega.
+Desarrollamos apps para Android e iPhone con React Native, con su panel de administración y la publicación en las dos tiendas incluidos, y el código a nombre del cliente. Trabajamos a distancia desde Argentina, en horario de Colombia, y se paga en 3 partes: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar.
 
 Un ejemplo de esa tecnología es el marketplace de [R. Repuestos 24/7](/casos-de-exito/marketplace-repuestos-carros-colombia-r-repuestos-24-7), de Bogotá: está hecho con Expo, el framework de React Native, y en el celular funciona como una app, con búsqueda por vehículo, carrito y pagos con PSE y Nequi.
 
@@ -57,7 +57,7 @@ Un ejemplo de esa tecnología es el marketplace de [R. Repuestos 24/7](/casos-de
 
 ### ¿Cuánto cobra una empresa por hacer una app en Colombia?
 
-Con Websy, una app informativa para Android e iPhone parte de unos COP 7.600.000 (USD 2.000); una de turnos, pedidos o reservas va de COP 11.400.000 a 19.000.000; y una con pagos y operación en tiempo real, desde COP 19.000.000. El precio final queda por escrito antes de empezar.
+En el mercado, una app informativa para Android e iPhone parte de unos COP 7.600.000 (USD 2.000) y una con pagos y operación en tiempo real, de unos COP 19.000.000 (USD 5.000). Con Websy, las apps van en el plan Empresa, desde unos COP 19.000.000 (USD 5.000), con el panel, la publicación en las tiendas y la web conectada a la misma base de datos. El precio final queda por escrito antes de empezar.
 
 ### ¿Cuánto tarda desarrollar una app?
 

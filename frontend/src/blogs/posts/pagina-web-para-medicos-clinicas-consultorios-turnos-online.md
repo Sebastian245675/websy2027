@@ -58,9 +58,9 @@ Ver la guía de [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Sitio de consultorio o profesional | Desde USD 800, listo en 2 a 3 semanas |
+| Sitio de consultorio o profesional | Desde USD 400, listo en 3 a 7 días |
 | Sitio con agenda online integrada | Según alcance |
-| Sistema de turnos o gestión de clínica | De USD 4.000 a 8.000 según módulos |
+| Sistema de turnos o gestión de clínica | Desde USD 5.000 según módulos |
 
 ## Contenido que genera confianza
 
@@ -87,7 +87,7 @@ Solo los necesarios para el turno. Los datos de salud son sensibles y requieren 
 
 ### ¿Cuánto cuesta la web de un consultorio?
 
-En Websy, desde USD 800 para un sitio institucional, lista en 2 a 3 semanas.
+En Websy, desde USD 400 para un sitio institucional, lista en 3 a 7 días.
 
 ## Hagamos la web de tu consultorio
 

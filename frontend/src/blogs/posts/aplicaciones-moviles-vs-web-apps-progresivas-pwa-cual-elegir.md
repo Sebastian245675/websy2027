@@ -59,7 +59,7 @@ En iPhone el usuario tiene que hacerlo a mano, por eso conviene explicarlo con u
 
 ## Costos
 
-Una PWA cuesta en general menos que una app, porque es una sola web que funciona en todos los dispositivos y no requiere publicar ni mantener fichas en tiendas. Una app multiplataforma para Android e iOS arranca en Websy en unos USD 2.000. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
+Una PWA cuesta en general menos que una app, porque es una sola web que funciona en todos los dispositivos y no requiere publicar ni mantener fichas en tiendas. En el mercado, una app multiplataforma para Android e iOS arranca en unos USD 2.000. En Websy, las apps van en el plan Empresa, desde USD 5.000, con el panel y la publicación en las tiendas incluidos. Ver [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
 
 ## Opción intermedia: empezar con PWA y pasar a app
 

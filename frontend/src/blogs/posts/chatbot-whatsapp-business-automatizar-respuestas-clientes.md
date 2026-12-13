@@ -64,7 +64,7 @@ Antes de elegir, pregunta: ¿usa la API oficial de WhatsApp?, ¿se integra con t
 - **Inteligencia artificial**: se paga por uso, según los mensajes procesados.
 - **Implementación**: diseño de los flujos, integración y carga de la información.
 
-En Websy, las automatizaciones con IA arrancan en USD 200 por mes según la cantidad de flujos y de mensajes.
+En Websy, el asistente de WhatsApp con IA va en el plan Empresa, desde USD 5.000, con la web a medida incluida.
 
 ## Ejemplos por rubro
 

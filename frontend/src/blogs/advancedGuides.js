@@ -64,7 +64,7 @@ export const advancedGuidePosts = [
     seoKeywords: 'como crear un saas, crear software saas, emprender saas, startup saas, saas desde cero, desarrollo saas',
     category: 'SaaS & Software Nube',
     date: '2026-07-29',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1112, 501, 101]
@@ -92,7 +92,7 @@ export const advancedGuidePosts = [
     seoKeywords: 'pagina web para escuelas, web colegio, portal educativo, web instituto educativo, pagina web escuela, plataforma educativa online',
     category: 'Industrias & Tech',
     date: '2026-07-27',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [804, 1003, 501]
@@ -120,7 +120,7 @@ export const advancedGuidePosts = [
     seoKeywords: 'pagina web agencia viajes, web turismo, web agencia turismo, diseño web turismo, sistema reservas turismo, pagina web turismo',
     category: 'Industrias & Tech',
     date: '2026-07-25',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1203, 908, 1001]

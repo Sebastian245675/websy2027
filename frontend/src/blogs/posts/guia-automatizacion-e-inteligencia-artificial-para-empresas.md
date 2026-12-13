@@ -66,7 +66,7 @@ El costo tiene dos partes:
 - **Implementación**: el trabajo de diseñar los flujos, configurar las herramientas, conectar los sistemas y preparar al asistente con la información del negocio.
 - **Costo mensual**: las herramientas (n8n, Make, el CRM), el consumo del modelo de IA (se paga por uso) y los mensajes de WhatsApp que cobra Meta.
 
-En Websy, las automatizaciones con IA arrancan en USD 200 por mes, según la cantidad de flujos y de mensajes. Para saber si conviene, compara ese costo con las horas que tu equipo dedica hoy a esas tareas y con las ventas que se pierden por responder tarde.
+En Websy, el asistente de WhatsApp con IA va en el plan Empresa, desde USD 5.000, con la web a medida incluida. Para saber si conviene, compara ese costo con las horas que tu equipo dedica hoy a esas tareas y con las ventas que se pierden por responder tarde.
 
 ## Cómo medir si la automatización funciona
 
@@ -94,7 +94,7 @@ Responder preguntas frecuentes, calificar consultas, agendar turnos, enviar reco
 
 ### ¿Cuánto cuesta automatizar una pyme?
 
-Depende de la cantidad de flujos y del volumen de mensajes. En Websy las automatizaciones con IA arrancan en USD 200 por mes. A eso se suman las herramientas y los mensajes de WhatsApp que cobra Meta.
+Depende de la cantidad de flujos y del volumen de mensajes. En Websy el asistente de WhatsApp con IA va en el plan Empresa, desde USD 5.000, con la web a medida incluida. A eso se suman las herramientas y los mensajes de WhatsApp que cobra Meta.
 
 ### ¿La IA reemplaza a mi equipo de atención?
 

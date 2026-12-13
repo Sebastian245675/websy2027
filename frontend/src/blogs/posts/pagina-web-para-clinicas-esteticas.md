@@ -1,4 +1,4 @@
-**Una página web para una clínica estética tiene que mostrar quién hace cada procedimiento y con qué formación, explicar cada tratamiento en su propia página (qué es, para quién es, cuánto dura la recuperación), presentar resultados reales con el consentimiento de los pacientes, reseñas y una valoración agendada por WhatsApp a un toque.** En estética el paciente compara durante días y elige por confianza en el profesional, no por el precio más bajo. Con Websy un sitio así arranca en USD 800 (unos COP 3.000.000 o MXN 15.000).
+**Una página web para una clínica estética tiene que mostrar quién hace cada procedimiento y con qué formación, explicar cada tratamiento en su propia página (qué es, para quién es, cuánto dura la recuperación), presentar resultados reales con el consentimiento de los pacientes, reseñas y una valoración agendada por WhatsApp a un toque.** En estética el paciente compara durante días y elige por confianza en el profesional, no por el precio más bajo. Con Websy un sitio así arranca en USD 400 (unos COP 1.500.000 o MXN 7.500).
 
 En esta guía te explicamos cómo decide un paciente, qué tiene que tener la web, cómo atender a pacientes de otras ciudades o del exterior y qué cuidar con los datos de salud.
 
@@ -69,11 +69,11 @@ Si atiendes mucho volumen, un sistema de turnos online que confirme y recuerde l
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Landing de un tratamiento (para anuncios) | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio con una página por procedimiento | Desde USD 800 | 2 a 3 semanas |
+| Landing de un tratamiento (para anuncios) | USD 400 | 3 días |
+| Sitio con una página por procedimiento | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
 | Sistema de turnos y pacientes | Se cotiza según el alcance | Por etapas |
 
-En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final depende de cuántos procedimientos y sedes tienes, y queda por escrito antes de empezar.
+En pesos, un sitio parte de unos COP 1.500.000 o MXN 7.500. El precio final depende de cuántos procedimientos y sedes tienes, y queda por escrito antes de empezar.
 
 ## Lo que ya hicimos en salud
 
@@ -91,7 +91,7 @@ Todavía no tenemos una clínica estética en el portafolio. Mientras tanto, tie
 
 ### ¿Cuánto cuesta una página web para una clínica estética?
 
-Con Websy, un sitio con una página por procedimiento arranca en USD 800 (unos COP 3.000.000 o MXN 15.000). Un sistema de turnos se cotiza según el alcance.
+Con Websy, un sitio con una página por procedimiento arranca en USD 400 (unos COP 1.500.000 o MXN 7.500). Un sistema de turnos se cotiza según el alcance.
 
 ### ¿Puedo publicar fotos de antes y después?
 

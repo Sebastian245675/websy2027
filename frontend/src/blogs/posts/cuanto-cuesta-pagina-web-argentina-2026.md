@@ -1,19 +1,30 @@
-**En Argentina, una página web profesional para una pyme cuesta en 2026 desde USD 800 (unos $1.170.000 al tipo de cambio oficial de octubre de 2026), tanto para una landing page como para un sitio institucional. Una tienda online a medida va de USD 1.800 a 3.500 y un sistema de gestión de USD 4.000 a 8.000.** Los presupuestos más baratos que vas a encontrar suelen ser plantillas sin diseño propio, sin SEO y sin rondas de cambios definidas.
+**En Argentina, una página web profesional para una pyme cuesta en 2026 desde USD 400 (unos $585.000 al dólar oficial de octubre de 2026) para una landing o un sitio de hasta 5 secciones, y USD 850 (unos $1.240.000) con tienda online o hasta 15 secciones. Un sistema de gestión o una app parten de USD 5.000.** Los presupuestos más baratos que vas a encontrar suelen ser plantillas sin diseño propio, sin SEO y sin rondas de cambios definidas.
 
 En el mercado argentino hay cotizaciones de todo tipo para "una página web": desde ofertas de USD 50 en redes sociales hasta agencias que presupuestan varios miles de dólares. En esta guía te explicamos qué estás pagando en cada caso, qué factores mueven el precio, qué gastos vienen después y cómo pagar en pesos sin que el tipo de cambio te juegue en contra.
 
 ## Precios de una página web en Argentina (2026)
 
-Estos son los precios de Websy, que usamos como referencia. El valor en pesos está calculado con el dólar oficial del Banco Nación de octubre de 2026 (≈ $1.460) y es aproximado.
+Estos son los precios de Websy, con precio fijo por plan. El valor en pesos está calculado con el dólar oficial del Banco Nación de octubre de 2026 (≈ $1.460) y es aproximado: se paga en pesos al tipo de cambio del Banco Nación del día.
 
-| Tipo de proyecto | Precio en USD | En pesos (aprox.) | Plazo habitual | Para quién |
-| --- | --- | --- | --- | --- |
-| Landing page | Desde 800 | ≈ $1.170.000 | 5 a 7 días hábiles | Campañas, lanzamientos, captar consultas |
-| Sitio institucional | Desde 800 | ≈ $1.170.000 | 2 a 3 semanas | Estudios, consultoras, comercios, profesionales |
-| Tienda online a medida | 1.800 a 3.500 | ≈ $2.630.000 a $5.110.000 | 3 a 6 semanas | Marcas que venden online |
-| Sistema de gestión | 4.000 a 8.000 | ≈ $5.840.000 a $11.680.000 | Según módulos | Stock, CRM, ERP, multisucursal |
+| Plan | Qué incluye | Precio en USD | En pesos (aprox.) | Plazo | Para quién |
+| --- | --- | --- | --- | --- | --- |
+| Primer paso | Landing o sitio de hasta 5 secciones, WhatsApp, Search Console y Analytics | 400 | ≈ $585.000 | 3 días | Profesionales, servicios, captar consultas |
+| Emprendedor | Hasta 15 secciones, tienda con carrito y Mercado Pago, SEO completo | 850 | ≈ $1.240.000 | 7 días | Comercios, marcas que venden online |
+| Empresa | Web a medida, sistema de gestión, app o asistente de WhatsApp con IA | Desde 5.000 | ≈ $7.300.000 | A acordar | Stock, CRM, ERP, multisucursal |
 
-El detalle de qué incluye cada plan está en [Inversión](/planes). Si querés ver los precios de apps y la comparación entre países, mirá la [guía de precios de desarrollo web, apps y software](/blog/precios-desarrollo-web-apps-y-software-latam).
+Si no entregamos en el plazo del plan, te devolvemos el anticipo.
+
+### Precios del mercado argentino
+
+Como referencia, esto es lo que vas a encontrar al pedir presupuestos (rangos orientativos):
+
+| Quién la hace | Precio de referencia | Qué suele incluir |
+| --- | --- | --- |
+| Ofertas en redes o plantillas | USD 50 a 200 | Plantilla con tus datos, sin SEO ni medición |
+| Freelance | USD 200 a 800 | Diseño adaptado, pocas rondas de cambios |
+| Estudio o agencia | USD 400 a 3.000 o más | Diseño propio, SEO, integraciones, soporte |
+
+El detalle de qué incluye cada plan está en [planes y precios](/planes). Si querés ver los precios de apps y la comparación entre países, mirá la [guía de precios de desarrollo web, apps y software](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ## Por qué hay presupuestos de USD 50 y de USD 5.000
 
@@ -61,21 +72,21 @@ Si tu dominio vence y no lo renovás, cualquiera lo puede registrar. Poné la re
 
 ## Cómo pagar una web en Argentina
 
-Con la volatilidad del tipo de cambio, casi todos los proveedores cotizan en dólares. Eso no significa que tengas que pagar con dólares: en Websy se puede pagar en pesos al tipo de cambio del día, y el total se divide en 3 partes:
+Con la volatilidad del tipo de cambio, casi todos los proveedores cotizan en dólares. Eso no significa que tengas que pagar con dólares: en Websy se paga en pesos al tipo de cambio del Banco Nación del día, y el total se divide en 3 partes:
 
-- **30% al inicio** del proyecto.
-- **30% a mitad** del proyecto, cuando ves el avance.
-- **40% en la entrega**, con la web publicada y funcionando.
+- **30 % para arrancar** el proyecto.
+- **30 % a mitad** del proyecto, cuando ves el avance.
+- **40 % antes de publicar**, con la web terminada y revisada por vos.
 
-Se puede pagar con Mercado Pago o Naranja X, lo que te permite financiar en cuotas con tarjeta. Desde el exterior, con Dólar App o Binance.
+Se puede pagar por transferencia, con tarjeta de crédito o débito o con un link de Mercado Pago. Desde el exterior, con ARQ, Stripe o PayPal.
 
 ## Cuándo se paga sola una página web
 
 Hacé esta cuenta con los números de tu negocio:
 
 - Si cada cliente nuevo te deja, por ejemplo, USD 200 de ganancia,
-- y la web cuesta USD 800,
-- con 4 clientes que lleguen por la web recuperaste la inversión. Desde el quinto, es ganancia.
+- y la web cuesta USD 400,
+- con 2 clientes que lleguen por la web recuperaste la inversión. Desde el tercero, es ganancia.
 
 La clave es que la web traiga consultas, no solo que exista. Por eso importan el SEO y que el contacto sea fácil (WhatsApp a un toque, formulario corto). En [cómo conseguir clientes con una página web](/blog/como-conseguir-clientes-por-internet-para-mi-negocio) explicamos cómo hacerlo.
 
@@ -92,11 +103,11 @@ Más en [errores al crear una página web](/blog/errores-comunes-al-crear-pagina
 
 ### ¿Cuánto cuesta una página web en Argentina en 2026?
 
-En Websy, una landing page o un sitio institucional arranca en USD 800 (unos $1.170.000 al oficial de octubre de 2026). Una tienda online a medida va de USD 1.800 a 3.500.
+En Websy, una landing page o un sitio de hasta 5 secciones cuesta USD 400 (unos $585.000 al oficial de octubre de 2026). Con tienda online o hasta 15 secciones, USD 850 (unos $1.240.000). En el mercado vas a ver desde USD 50 por una plantilla hasta varios miles en agencias grandes.
 
 ### ¿Puedo pagar en pesos?
 
-Sí. Se cotiza en dólares para que el precio no cambie durante el proyecto, pero se paga en pesos al tipo de cambio del día, con Mercado Pago o Naranja X, en 3 pagos: 30% al inicio, 30% a mitad y 40% en la entrega.
+Sí. Se cotiza en dólares para que el precio no cambie durante el proyecto, pero se paga en pesos al tipo de cambio del Banco Nación del día, por transferencia, tarjeta o Mercado Pago, en 3 pagos: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar.
 
 ### ¿Puedo modificar los textos yo mismo después?
 
@@ -104,7 +115,7 @@ Sí. Se puede entregar la web con un panel para editar textos, fotos y precios s
 
 ### ¿Cuánto tarda en estar lista?
 
-Una landing page suele estar en 5 a 7 días hábiles; un sitio institucional, en 2 a 3 semanas; una tienda online, entre 3 y 6 semanas. El plazo exacto queda escrito en la cotización.
+Una landing o un sitio de hasta 5 secciones, en 3 días; un sitio de hasta 15 secciones o una tienda online, en 7 días. El plazo corre desde que nos mandás el formulario con toda la información, y si no lo cumplimos te devolvemos el anticipo.
 
 ### ¿Incluye el dominio y el hosting?
 

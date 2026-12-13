@@ -35,7 +35,7 @@ Comparaciones en [React vs WordPress](/blog/desarrollo-web-react-vs-wordpress-gu
 6. **Publicación**: dominio, HTTPS, Search Console, analítica.
 7. **Mejora continua**: medir consultas, ajustar textos, sumar contenido.
 
-En Websy, una landing page lleva 5 a 7 días hábiles y un sitio institucional 2 a 3 semanas, desde USD 800.
+En Websy, una landing page está lista en 3 días desde USD 400 y un sitio institucional en 7 días con el plan de USD 850.
 
 ## Diseño y experiencia de uso
 
@@ -81,11 +81,11 @@ Más en [errores al crear una página web](/blog/errores-comunes-al-crear-pagina
 
 ### ¿Cuánto cuesta desarrollar una página web para una empresa?
 
-En Websy, una landing page o un sitio institucional arranca en USD 800; una tienda online va de USD 1.800 a 3.500. Ver la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
+En Websy, una landing page o un sitio institucional arranca en USD 400; una tienda online parte de USD 850. Ver la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ### ¿Cuánto tarda hacer una página web?
 
-Una landing page, 5 a 7 días hábiles; un sitio institucional, 2 a 3 semanas; una tienda online, 3 a 6 semanas.
+Con Websy, una landing page o un sitio de hasta 5 secciones está listo en 3 días; un sitio de hasta 15 secciones o una tienda online, en 7 días. Los sistemas a medida se hacen por etapas.
 
 ### ¿WordPress o una web a medida?
 

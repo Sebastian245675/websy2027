@@ -26,7 +26,7 @@ Al terminar, deberías tener acceso al repositorio (por ejemplo en GitHub) o, co
 
 ### 6. Pide el 100% por adelantado
 
-Lo habitual es pagar por etapas: un anticipo, un pago intermedio y el saldo contra entrega. En Websy, por ejemplo, es 30% al inicio, 30% a mitad del proyecto y 40% en la entrega. Pagar todo por adelantado te deja sin margen si el proyecto se atrasa.
+Lo habitual es pagar por etapas: un anticipo, un pago intermedio y el saldo contra entrega. En Websy, por ejemplo, es 30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar. Pagar todo por adelantado te deja sin margen si el proyecto se atrasa.
 
 ### 7. No hay contrato
 

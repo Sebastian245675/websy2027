@@ -22,7 +22,7 @@ export const aiAndAutomationPosts = [
     seoKeywords: 'chatbot ia personalizado, entrenar chatbot datos empresa, openai api asistente virtual, crear chatbot ai argentina',
     category: 'IA & Automatización',
     date: '2026-06-30',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [3, 402, 404]

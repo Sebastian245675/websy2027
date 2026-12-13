@@ -65,7 +65,7 @@ Un producto fintech completo es un desarrollo complejo: requiere más seguridad,
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Sistema de cobranza o gestión de préstamos interno | De USD 4.000 a 8.000 según módulos |
+| Sistema de cobranza o gestión de préstamos interno | Desde USD 5.000 según módulos |
 | App fintech para usuarios | Apps complejas desde USD 5.000 |
 | Plataforma fintech completa | Se cotiza tras definir el alcance y el marco regulatorio |
 

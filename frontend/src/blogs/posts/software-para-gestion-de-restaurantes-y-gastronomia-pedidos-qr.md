@@ -63,9 +63,9 @@ El sistema debe emitir los comprobantes que exige cada país: factura electróni
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web con carta QR y pedidos online | De USD 1.800 a 3.500 |
-| Sistema de gestión gastronómica | De USD 4.000 a 8.000 según módulos |
-| App de fidelización | Desde USD 2.000 |
+| Web con carta QR y pedidos online | Desde USD 850 |
+| Sistema de gestión gastronómica | Desde USD 5.000 según módulos |
+| App de fidelización | Desde USD 5.000 (plan Empresa) |
 
 ## Cómo implementarlo sin frenar el servicio
 
@@ -91,7 +91,7 @@ No: los libera de tomar pedidos para que atiendan mejor. Conviene ofrecerlo como
 
 ### ¿Cuánto cuesta un sistema para un restaurante?
 
-En Websy, de USD 4.000 a 8.000 según módulos; una web con carta QR y pedidos, de USD 1.800 a 3.500.
+En Websy, desde USD 5.000 según módulos; una web con carta QR y pedidos, desde USD 850.
 
 ## Hagamos el sistema de tu restaurante
 

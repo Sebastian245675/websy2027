@@ -63,8 +63,8 @@ Respeta las normas de tu colegio profesional sobre publicidad y honorarios.
 
 | Proyecto | Precio en Websy | Plazo |
 | --- | --- | --- |
-| Web de portafolio | Desde USD 800 | 2 a 3 semanas |
-| Web con portafolio y blog | Desde USD 800 más el contenido | Según alcance |
+| Web de portafolio | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Web con portafolio y blog | USD 850, más el contenido | 7 días |
 | Web con presupuestador o área de clientes | Según alcance | Según funciones |
 
 ## Preguntas frecuentes
@@ -83,7 +83,7 @@ Con formatos modernos, varios tamaños por imagen, carga diferida y compresión 
 
 ### ¿Cuánto cuesta la web de un estudio de arquitectura?
 
-En Websy, desde USD 800 para una web de portafolio, lista en 2 a 3 semanas.
+En Websy, desde USD 400 para una web de portafolio, lista en 3 a 7 días.
 
 ## Hagamos la web de tu estudio
 

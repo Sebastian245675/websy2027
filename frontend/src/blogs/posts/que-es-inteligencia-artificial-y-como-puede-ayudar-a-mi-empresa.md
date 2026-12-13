@@ -53,7 +53,7 @@ Analiza ventas para prever qué stock reponer, detecta anomalías y resume infor
 | --- | --- | --- |
 | Uso individual | ChatGPT, Claude, Gemini o Copilot para el equipo | Planes gratuitos y suscripciones por usuario |
 | Automatizaciones con IA | Flujos que clasifican, extraen o redactan dentro de tus procesos | Consumo del modelo por uso más la herramienta de automatización |
-| Asistente para clientes | Chatbot con IA en WhatsApp o la web, con tu información | Implementación más costo mensual; en Websy desde USD 200 por mes |
+| Asistente para clientes | Chatbot con IA en WhatsApp o la web, con tu información | Implementación más costo mensual; en Websy, en el plan Empresa desde USD 5.000 |
 | Desarrollo a medida | IA integrada en tu sistema de gestión o tu app | Según el alcance |
 
 ## Cómo empezar sin riesgos
@@ -80,7 +80,7 @@ En una pyme, la IA se ocupa de tareas repetitivas y deja más tiempo para las qu
 
 ### ¿Es caro implementar inteligencia artificial?
 
-No necesariamente. Hay herramientas con planes gratuitos para empezar, y los modelos se pagan por uso. Un asistente para clientes integrado a WhatsApp arranca en Websy en USD 200 por mes.
+No necesariamente. Hay herramientas con planes gratuitos para empezar, y los modelos se pagan por uso. Un asistente para clientes integrado a WhatsApp va en Websy en el plan Empresa, desde USD 5.000.
 
 ### ¿Es seguro cargar datos de mi empresa en una IA?
 

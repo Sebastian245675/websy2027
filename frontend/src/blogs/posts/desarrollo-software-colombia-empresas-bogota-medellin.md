@@ -1,4 +1,4 @@
-**Para contratar desarrollo web o de software en Colombia tienes tres caminos: un freelancer, una agencia o una empresa de software grande.** Para una pyme de Bogotá, Medellín, Cali o Barranquilla, lo más habitual es una agencia que entregue el proyecto completo (diseño, desarrollo, SEO y soporte) con un precio cerrado por escrito. Una página web profesional parte de unos 2.600.000 pesos colombianos (USD 800) y una tienda online a medida va de unos 6 a 11,5 millones de pesos (USD 1.800 a 3.500).
+**Para contratar desarrollo web o de software en Colombia tienes tres caminos: un freelancer, una agencia o una empresa de software grande.** Para una pyme de Bogotá, Medellín, Cali o Barranquilla, lo más habitual es una agencia que entregue el proyecto completo (diseño, desarrollo, SEO y soporte) con un precio cerrado por escrito. Con Websy, una página web profesional parte de unos 1.320.000 pesos colombianos (USD 400) y una tienda online, de unos 2.800.000 pesos (USD 850).
 
 En esta guía verás cómo funciona el mercado colombiano, qué necesita una web para operar en Colombia (pagos, facturación, datos personales), cuánto cuesta cada tipo de proyecto y cómo elegir proveedor, con ejemplos de proyectos reales que hicimos en Colombia.
 
@@ -19,11 +19,10 @@ Estos son los precios de Websy, convertidos con la TRM de octubre de 2026 (1 USD
 
 | Proyecto | USD | Pesos colombianos (aprox.) | Plazo habitual |
 | --- | --- | --- | --- |
-| Landing page | Desde 800 | ≈ 2.640.000 | 5 a 7 días hábiles |
-| Sitio web institucional | Desde 800 | ≈ 2.640.000 | 2 a 3 semanas |
-| Tienda online a medida | 1.800 a 3.500 | ≈ 5.940.000 a 11.550.000 | 3 a 6 semanas |
-| App móvil Android e iOS | Desde 2.000 | ≈ 6.600.000 | Según funcionalidades |
-| Sistema de gestión (CRM, ERP, inventario) | 4.000 a 8.000 | ≈ 13.200.000 a 26.400.000 | Según módulos |
+| Landing o sitio de hasta 5 secciones (plan Primer paso) | 400 | ≈ 1.320.000 | 3 días |
+| Sitio de hasta 15 secciones o tienda online (plan Emprendedor) | 850 | ≈ 2.800.000 | 7 días |
+| App móvil Android e iOS (plan Empresa) | Desde 5.000 | ≈ 16.500.000 | A acordar |
+| Sistema de gestión (CRM, ERP, inventario) (plan Empresa) | Desde 5.000 | ≈ 16.500.000 | A acordar |
 
 El detalle de qué incluye cada precio y cómo comparar presupuestos está en la [guía de precios de desarrollo web, apps y software](/blog/precios-desarrollo-web-apps-y-software-latam).
 
@@ -81,7 +80,7 @@ Desarrollamos estas señales en [cómo elegir una empresa de desarrollo de softw
 
 ### ¿Cuánto cuesta una página web en Colombia?
 
-Una página web profesional parte de unos 2.640.000 pesos colombianos (USD 800) para un sitio institucional o una landing page. Una tienda online a medida va de unos 5,9 a 11,5 millones de pesos, según productos, pagos y envíos.
+Con Websy, una landing page o un sitio de hasta 5 secciones parte de unos 1.320.000 pesos colombianos (USD 400). Con tienda online o hasta 15 secciones, unos 2.800.000 pesos (USD 850).
 
 ### ¿Se puede contratar una agencia de otro país?
 
@@ -93,7 +92,7 @@ Depende del ticket y del volumen. Lo importante es aceptar PSE y billeteras como
 
 ### ¿Cuánto tarda hacer una página web?
 
-Una landing page suele estar lista en 5 a 7 días hábiles y un sitio institucional en 2 a 3 semanas. Una tienda online lleva de 3 a 6 semanas.
+Con Websy, una landing o un sitio de hasta 5 secciones está listo en 3 días; uno de hasta 15 secciones o una tienda online, en 7 días. Si no cumplimos el plazo, te devolvemos el anticipo.
 
 ### ¿Mi web tiene que cumplir la ley de datos personales?
 
@@ -101,4 +100,4 @@ Sí. Si recolectas nombres, correos o teléfonos, necesitas una política de tra
 
 ## Cotiza tu proyecto desde Colombia
 
-Mira cómo trabajamos con empresas colombianas en [Websy Colombia](/colombia), con los proyectos que hicimos en Bogotá, revisa los [precios y planes](/planes) o [escríbenos](/contacto) y te enviamos una cotización en pesos colombianos en el día hábil.
+Mira el [marketplace de repuestos que hicimos para R. Repuestos 24/7](/casos-de-exito/marketplace-repuestos-carros-colombia-r-repuestos-24-7) en Colombia, revisa los [precios y planes](/planes) o [escríbenos](/contacto) y te enviamos una cotización en pesos colombianos en el día hábil.

@@ -65,9 +65,9 @@ Muchos países exigen que los alojamientos estén inscritos en un registro turí
 
 | Proyecto | Precio en Websy | Plazo |
 | --- | --- | --- |
-| Web con reservas por WhatsApp | Desde USD 800 | 2 a 3 semanas |
+| Web con reservas por WhatsApp | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
 | Web con motor de reservas y pagos | Según alcance | Según integraciones |
-| Sistema de gestión hotelera a medida | De USD 4.000 a 8.000 según módulos | Por etapas |
+| Sistema de gestión hotelera a medida | Desde USD 5.000 según módulos | Por etapas |
 
 ## Preguntas frecuentes
 
@@ -85,7 +85,7 @@ Con una web rápida y confiable, un beneficio exclusivo para quien reserva direc
 
 ### ¿Cuánto cuesta la web de un alojamiento?
 
-En Websy, desde USD 800 con reservas por WhatsApp, lista en 2 a 3 semanas.
+En Websy, desde USD 400 con reservas por WhatsApp, lista en 3 a 7 días.
 
 ## Hagamos la web de tu alojamiento
 

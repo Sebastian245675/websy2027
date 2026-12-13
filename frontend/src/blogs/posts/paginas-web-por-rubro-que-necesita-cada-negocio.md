@@ -68,7 +68,7 @@ Schema.org tiene tipos específicos que ayudan a Google a entender tu negocio:
 
 ## Cuánto cuesta una web según el rubro
 
-La mayoría de los negocios de servicios necesita un sitio institucional (desde USD 800 en Websy). Los rubros que necesitan turnos, buscadores, reservas o venta online suman funciones, y en algunos casos conviene un sistema de gestión (de USD 4.000 a 8.000). Ver la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
+La mayoría de los negocios de servicios necesita un sitio institucional (desde USD 400 en Websy). Los rubros que necesitan turnos, buscadores, reservas o venta online suman funciones, y en algunos casos conviene un sistema de gestión (desde USD 5.000). Ver la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ## Preguntas frecuentes
 
@@ -82,7 +82,7 @@ Puede servir para empezar, pero pierde lo que diferencia a cada rubro: el recorr
 
 ### ¿Cuánto cuesta una página web para mi negocio?
 
-Un sitio institucional arranca en USD 800 en Websy; las funciones como turnos, reservas o venta online se cotizan según el alcance.
+Un sitio institucional arranca en USD 400 en Websy; las funciones como turnos, reservas o venta online se cotizan según el alcance.
 
 ### ¿Cómo hago que mi negocio aparezca en Google en mi ciudad?
 

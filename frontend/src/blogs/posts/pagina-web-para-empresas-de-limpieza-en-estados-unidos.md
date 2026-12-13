@@ -1,4 +1,4 @@
-**Una empresa de limpieza en Estados Unidos necesita una web en inglés, con versión en español si parte de su clientela la prefiere, que muestre cada servicio por separado (limpieza residencial, profunda, de mudanza, de oficinas), las zonas que cubre, cómo se calcula el precio, reseñas de clientes y un formulario de presupuesto rápido con respuesta inmediata.** Con Websy una web así arranca en USD 800 y te atendemos en español.
+**Una empresa de limpieza en Estados Unidos necesita una web en inglés, con versión en español si parte de su clientela la prefiere, que muestre cada servicio por separado (limpieza residencial, profunda, de mudanza, de oficinas), las zonas que cubre, cómo se calcula el precio, reseñas de clientes y un formulario de presupuesto rápido con respuesta inmediata.** Con Websy una web así arranca en USD 400 y te atendemos en español.
 
 En esta guía te explicamos qué tiene que tener la web de una empresa de limpieza para conseguir clientes fijos, cómo aparecer en las búsquedas de tu zona y cuánto cuesta.
 
@@ -53,11 +53,11 @@ Mientras tu equipo está limpiando, nadie contesta. Una automatización puede re
 
 | Proyecto | Precio (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Landing de un servicio | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio con una página por servicio | Desde USD 800 | 2 a 3 semanas |
+| Landing de un servicio | USD 400 | 3 días |
+| Sitio con una página por servicio | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
 | Automatización de consultas y reservas | Según el alcance | Se cotiza aparte |
 
-Se paga en 3 partes: 30% al empezar, 30% a mitad y 40% en la entrega, con Dólar App o Binance. El dominio .com queda a tu nombre.
+Se paga en 3 partes: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar, con Stripe, PayPal o ARQ. El dominio .com queda a tu nombre.
 
 ## Errores comunes
 
@@ -71,7 +71,7 @@ Se paga en 3 partes: 30% al empezar, 30% a mitad y 40% en la entrega, con Dólar
 
 ### ¿Cuánto cuesta una página web para una empresa de limpieza?
 
-Con Websy, un sitio con una página por servicio arranca en USD 800. La versión en español y la automatización de consultas se suman según el alcance. El precio queda cerrado por escrito antes de empezar.
+Con Websy, un sitio con una página por servicio arranca en USD 400. La versión en español y la automatización de consultas se suman según el alcance. El precio queda cerrado por escrito antes de empezar.
 
 ### ¿Tengo que publicar mis precios en la web?
 

@@ -36,7 +36,7 @@ export const localBusinessPosts = [
     seoKeywords: 'pagina web para hoteles, web hotel reservas online, sistema reservas hotel, diseño web alojamiento, web posada turismo',
     category: 'Industrias & Tech',
     date: '2026-07-31',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1001, 908, 706]
@@ -78,7 +78,7 @@ export const localBusinessPosts = [
     seoKeywords: 'pagina web peluqueria, web salon belleza, turnos online peluqueria, web barberia, sistema turnos peluqueria, agenda peluqueria online',
     category: 'Industrias & Tech',
     date: '2026-07-28',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1009, 1005, 908]
@@ -92,7 +92,7 @@ export const localBusinessPosts = [
     seoKeywords: 'desarrollo software colombia, empresa desarrollo web bogota, desarrollo web medellin, programadores colombia, agencia web colombia',
     category: 'Desarrollo Web',
     date: '2026-07-27',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1103, 1101, 902]
@@ -120,7 +120,7 @@ export const localBusinessPosts = [
     seoKeywords: 'pagina web veterinaria, web veterinaria turnos, sistema turnos veterinaria, web clinica veterinaria, tienda veterinaria online',
     category: 'Industrias & Tech',
     date: '2026-07-25',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1003, 1009, 908]

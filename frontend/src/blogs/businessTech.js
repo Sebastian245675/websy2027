@@ -8,7 +8,7 @@ export const businessTechPosts = [
     seoKeywords: 'elegir empresa desarrollo software, como contratar programador, empresa software confiable, desarrollo software estafa, contratar desarrollo web',
     category: 'Desarrollo Web',
     date: '2026-08-02',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1, 907, 902]
@@ -22,7 +22,7 @@ export const businessTechPosts = [
     seoKeywords: 'transformacion digital pymes, digitalizar empresa, como digitalizar mi negocio, transformacion digital que es, digitalizacion pymes',
     category: 'Sistemas & ERP',
     date: '2026-08-01',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [501, 909, 906]
@@ -36,7 +36,7 @@ export const businessTechPosts = [
     seoKeywords: 'desarrollo web argentina, empresa desarrollo web argentina, contratar desarrolladores argentina, agencia web argentina, programadores web argentina',
     category: 'Desarrollo Web',
     date: '2026-07-31',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1101, 1, 902]
@@ -50,7 +50,7 @@ export const businessTechPosts = [
     seoKeywords: 'app nativa vs pwa, progressive web app, que es pwa, app movil o web app, desarrollo app movil vs pwa, pwa vs nativa',
     category: 'Apps Móviles',
     date: '2026-07-30',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [201, 202, 203]
@@ -134,7 +134,7 @@ export const businessTechPosts = [
     seoKeywords: 'pagina web para contadores, web estudio contable, diseño web contadores, marketing digital contadores, pagina contador publico',
     category: 'Industrias & Tech',
     date: '2026-07-24',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1002, 908, 1009]
@@ -190,7 +190,7 @@ export const businessTechPosts = [
     seoKeywords: 'pagina web para arquitectos, portafolio arquitecto online, web estudio arquitectura, diseño web arquitectos, galeria proyectos arquitectura',
     category: 'Industrias & Tech',
     date: '2026-07-20',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [706, 1010, 905]

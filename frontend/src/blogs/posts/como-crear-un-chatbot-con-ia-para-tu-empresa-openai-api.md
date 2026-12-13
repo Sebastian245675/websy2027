@@ -91,7 +91,7 @@ Fíjate en tres detalles: confirma lo que entendió, siempre propone un siguient
 - **Plataforma o infraestructura**: abono de la plataforma o servidor propio.
 - **Implementación y mantenimiento**: armado de la base de conocimiento, integraciones y revisión.
 
-En Websy, las automatizaciones con IA arrancan en USD 200 por mes según el volumen y las integraciones.
+En Websy, el asistente de WhatsApp con IA va en el plan Empresa, desde USD 5.000, con la web a medida incluida.
 
 ## Cómo medir si funciona
 

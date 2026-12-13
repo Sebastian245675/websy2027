@@ -72,9 +72,9 @@ Una desarrolladora con varios proyectos necesita seguir cada interesado, reserva
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web institucional con portafolio de obras | Desde USD 800, lista en 2 a 3 semanas |
-| Landing de un desarrollo en venta | Desde USD 800, lista en 5 a 7 días hábiles |
-| Sistema de ventas con unidades, reservas y cuotas | De USD 4.000 a 8.000 según módulos |
+| Web institucional con portafolio de obras | Desde USD 400, lista en 3 a 7 días |
+| Landing de un desarrollo en venta | USD 400, lista en 3 días |
+| Sistema de ventas con unidades, reservas y cuotas | Desde USD 5.000 según módulos |
 
 ## Preguntas frecuentes
 
@@ -92,7 +92,7 @@ Con galerías mensuales, porcentaje de avance por etapa, videos y, para comprado
 
 ### ¿Cuánto cuesta la web de una constructora?
 
-En Websy, desde USD 800 para una web institucional con portafolio.
+En Websy, desde USD 400 para una web institucional con portafolio.
 
 ## Hagamos la web de tu constructora
 

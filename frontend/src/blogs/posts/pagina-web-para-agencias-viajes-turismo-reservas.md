@@ -72,9 +72,9 @@ Mira la guía de [página web para hoteles y alojamientos](/blog/pagina-web-para
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web con paquetes y consultas por WhatsApp | Desde USD 800, lista en 2 a 3 semanas |
-| Web con reservas y pagos online | De USD 1.800 a 3.500 |
-| Sistema de gestión de reservas y proveedores | De USD 4.000 a 8.000 según módulos |
+| Web con paquetes y consultas por WhatsApp | Desde USD 400, lista en 3 a 7 días |
+| Web con reservas y pagos online | Desde USD 850 |
+| Sistema de gestión de reservas y proveedores | Desde USD 5.000 según módulos |
 
 ## Preguntas frecuentes
 
@@ -92,7 +92,7 @@ En varios países es obligatorio mostrarlo en la publicidad; en Colombia, por ej
 
 ### ¿Cuánto cuesta la web de una agencia de viajes?
 
-En Websy, desde USD 800 con consultas por WhatsApp y de USD 1.800 a 3.500 con reservas y pagos online.
+En Websy, desde USD 400 con consultas por WhatsApp y desde USD 850 con reservas y pagos online.
 
 ## Hagamos la web de tu agencia
 

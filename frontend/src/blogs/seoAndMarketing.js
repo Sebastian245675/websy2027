@@ -36,7 +36,7 @@ export const seoAndMarketingPosts = [
     seoKeywords: 'como crear una tienda online, vender por internet, crear ecommerce desde cero, montar tienda online argentina, vender productos por internet',
     category: 'E-commerce',
     date: '2026-07-31',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [2, 301, 302]
@@ -78,7 +78,7 @@ export const seoAndMarketingPosts = [
     seoKeywords: 'diferencia pagina web aplicacion web, que es una web app, sitio web vs aplicacion, necesito pagina web o app, desarrollo web app a medida',
     category: 'Desarrollo Web',
     date: '2026-07-28',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [1, 101, 501]
@@ -106,7 +106,7 @@ export const seoAndMarketingPosts = [
     seoKeywords: 'que es inteligencia artificial, ia para empresas pymes, como usar chatgpt en mi negocio, inteligencia artificial ventas, automatizacion ia empresa',
     category: 'IA & Automatización',
     date: '2026-07-26',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [407, 406, 405]

@@ -1,4 +1,4 @@
-**Para crear una tienda en línea en México necesitas un catálogo con fotos y precios, una pasarela que cobre con tarjeta, SPEI y OXXO (como Mercado Pago o Stripe), una paquetería con guía de rastreo, la facturación CFDI resuelta, un dominio .mx o .com a tu nombre y un panel para cargar productos y ver pedidos.** Una tienda a medida cuesta entre MXN 33.500 y 65.000 y suele estar lista en 3 a 6 semanas.
+**Para crear una tienda en línea en México necesitas un catálogo con fotos y precios, una pasarela que cobre con tarjeta, SPEI y OXXO (como Mercado Pago o Stripe), una paquetería con guía de rastreo, la facturación CFDI resuelta, un dominio .mx o .com a tu nombre y un panel para cargar productos y ver pedidos.** Con Websy, una tienda propia cuesta unos MXN 15.700 (USD 850) y está lista en 7 días.
 
 En esta guía te explicamos cómo elegir la plataforma, cómo cobrar, cómo resolver envíos y facturas, qué cambia si tienes sucursales y cuánto cuesta todo.
 
@@ -55,8 +55,8 @@ Es lo que hicimos para una [cadena mexicana de bicicletas con 4 sucursales](/cas
 
 | Concepto | Costo de referencia | Cada cuánto |
 | --- | --- | --- |
-| Tienda en línea a medida (Websy) | MXN 33.500 a 65.000 | Una vez |
-| Sistema multisucursal conectado a la tienda | MXN 74.000 a 148.000 | Una vez, por etapas |
+| Tienda en línea (Websy, plan Emprendedor) | MXN 15.700 (USD 850) | Una vez |
+| Sistema multisucursal conectado a la tienda (plan Empresa) | Desde MXN 92.500 (USD 5.000) | Una vez, por etapas |
 | Comisión de la pasarela | Porcentaje por venta, según la pasarela | Por venta |
 | Dominio .mx, .com.mx o .com | Según el registrador | Anual |
 | Hosting o servidor | Según el tráfico | Mensual o anual |
@@ -75,7 +75,7 @@ Tienes todos los precios en [cuánto cuesta una página web en México](/blog/cu
 
 ### ¿Cuánto cuesta crear una tienda en línea en México?
 
-Con Websy, una tienda en línea a medida con catálogo, carrito, pagos con tarjeta, SPEI u OXXO según la pasarela, envíos y panel cuesta entre MXN 33.500 y 65.000. A eso se suma la comisión de la pasarela en cada venta, el dominio y el hosting.
+Con Websy, una tienda en línea a medida con catálogo, carrito, pagos con tarjeta, SPEI u OXXO según la pasarela, envíos y panel cuesta unos MXN 15.700 (USD 850, plan Emprendedor). Si necesitas integrar facturación CFDI automática o varias sucursales, pasa al plan Empresa. A eso se suma la comisión de la pasarela en cada venta, el dominio y el hosting.
 
 ### ¿Puedo cobrar con OXXO y SPEI?
 
@@ -87,7 +87,7 @@ Puede conectarse con tu proveedor de facturación para que el cliente cargue sus
 
 ### ¿Cuánto tarda una tienda en línea?
 
-Entre 3 y 6 semanas, según la cantidad de productos y las integraciones. Si hay sucursales que conectar, se trabaja por etapas.
+Con Websy, 7 días para una tienda del plan Emprendedor. Si hay sucursales o facturación que conectar, se trabaja por etapas.
 
 ### ¿Trabajan con negocios de México?
 

@@ -1,4 +1,4 @@
-**Un CRM o ERP a medida conviene cuando tu forma de trabajar no entra en un software estándar sin forzarla, cuando pagas licencias por muchos usuarios o cuando necesitas integrar sistemas que las plataformas no conectan bien.** Cuesta más al inicio que un abono mensual (en Websy, un sistema de gestión para pymes va de USD 4.000 a 8.000), pero no tiene costo por usuario, el sistema es tuyo y crece con tu empresa.
+**Un CRM o ERP a medida conviene cuando tu forma de trabajar no entra en un software estándar sin forzarla, cuando pagas licencias por muchos usuarios o cuando necesitas integrar sistemas que las plataformas no conectan bien.** Cuesta más al inicio que un abono mensual (en Websy, un sistema de gestión para pymes parte de USD 5.000), pero no tiene costo por usuario, el sistema es tuyo y crece con tu empresa.
 
 En esta guía comparamos sistemas estándar y a medida con números, vemos en qué casos conviene cada uno, cómo es el proceso de desarrollo y qué preguntas hacer antes de decidir.
 
@@ -79,7 +79,7 @@ A eso hay que sumar lo que no figura en la tabla: las horas que tu equipo pierde
 
 ### ¿Cuánto cuesta un CRM a medida?
 
-Depende de los módulos e integraciones. En Websy, un sistema de gestión para pymes va de USD 4.000 a 8.000, más hosting y mantenimiento.
+Depende de los módulos e integraciones. En Websy, un sistema de gestión para pymes parte de USD 5.000, más hosting y mantenimiento.
 
 ### ¿Es mejor un CRM a medida o uno estándar?
 

@@ -41,7 +41,7 @@ Una aplicación web funciona en el navegador; una app móvil se descarga de Goog
 
 ## Cuánto cuesta cada una
 
-En Websy, una página web (landing o institucional) arranca en USD 800; una tienda online va de USD 1.800 a 3.500 y un sistema de gestión (una aplicación web completa) de USD 4.000 a 8.000. Ver la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
+En Websy, una página web (landing o institucional) arranca en USD 400; una tienda online parte de USD 850 y un sistema de gestión (una aplicación web completa) desde USD 5.000. Ver la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ## Cómo se combinan
 
@@ -78,7 +78,7 @@ Es una aplicación web: tiene catálogo, carrito, pagos, cuentas de usuario y ba
 
 ### ¿Qué es más caro?
 
-La aplicación web, porque tiene lógica, base de datos, usuarios y permisos. Una página web arranca en USD 800 en Websy; un sistema de gestión, en USD 4.000.
+La aplicación web, porque tiene lógica, base de datos, usuarios y permisos. Una página web arranca en USD 400 en Websy; un sistema de gestión, en USD 5.000.
 
 ### ¿Puedo empezar con una página y sumar la aplicación después?
 

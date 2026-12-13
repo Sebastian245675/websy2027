@@ -8,7 +8,7 @@ export const customSystemsAndEnterprisePosts = [
     seoKeywords: 'sistema crm a medida, desarrollo erp personalizado, crm para pymes argentina, software de gestion empresas',
     category: 'Sistemas & ERP',
     date: '2026-07-08',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [502, 503, 504]
@@ -64,7 +64,7 @@ export const customSystemsAndEnterprisePosts = [
     seoKeywords: 'software logistica a medida, sistema control de flotas gps, trazabilidad envios web, software distribuidoras argentina, optimizacion de rutas entrega',
     category: 'Sistemas & ERP',
     date: '2026-07-13',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [501, 503, 504]

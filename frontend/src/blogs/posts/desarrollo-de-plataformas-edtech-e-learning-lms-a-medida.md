@@ -69,11 +69,11 @@ Lanzar con lo esencial permite vender desde el principio y sumar funciones con l
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Landing de venta de un curso | Desde USD 800, lista en 5 a 7 días hábiles |
-| Plataforma e-learning a medida | De USD 4.000 a 8.000 según módulos |
-| App móvil para estudiantes | Desde USD 2.000; apps complejas desde USD 5.000 |
+| Landing de venta de un curso | USD 400, lista en 3 días |
+| Plataforma e-learning a medida | Desde USD 5.000 según módulos |
+| App móvil para estudiantes | Desde USD 5.000 (plan Empresa), con el panel y la publicación incluidos |
 
-Ver la [guía de precios de software](/blog/precios-desarrollo-web-apps-y-software-latam).
+El plan Empresa se paga en 3 partes (30 % para arrancar, 30 % a mitad y 40 % antes de publicar) y el precio de cada etapa queda cerrado por escrito antes de empezar. Ver la [guía de precios de software](/blog/precios-desarrollo-web-apps-y-software-latam).
 
 ## Preguntas frecuentes
 
@@ -91,7 +91,7 @@ Con alojamiento especializado, URLs firmadas, restricción de dominio y sesiones
 
 ### ¿Cuánto cuesta una plataforma e-learning?
 
-En Websy, de USD 4.000 a 8.000 según módulos, desarrollada por etapas.
+En Websy, desde USD 5.000 según módulos, desarrollada por etapas.
 
 ## Hagamos tu plataforma de cursos
 

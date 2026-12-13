@@ -8,7 +8,7 @@ export const ecommerceDevelopmentPosts = [
     seoKeywords: 'ecommerce latinoamerica, tienda online pymes, shopify vs woocommerce, tiendanube, plataforma venta online, mejor ecommerce argentina',
     category: 'E-commerce',
     date: '2026-07-10',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [301, 302, 303]

@@ -1,4 +1,4 @@
-**En Colombia, una página web profesional para una empresa cuesta en 2026 desde unos COP 3.000.000 (USD 800), tanto para una landing page como para un sitio empresarial. Una tienda virtual a medida va de COP 6.800.000 a 13.300.000 y un sistema de gestión de COP 15.200.000 a 30.400.000.** Las ofertas mucho más baratas suelen ser plantillas sin diseño propio, sin SEO y sin el dominio a tu nombre.
+**En Colombia, una página web profesional para una empresa cuesta en 2026 desde unos COP 1.500.000 (USD 400) para una landing o un sitio de hasta 5 secciones, y unos COP 3.200.000 (USD 850) con tienda virtual o hasta 15 secciones. Un sistema de gestión o una app parten de unos COP 19.000.000 (USD 5.000).** Las ofertas mucho más baratas suelen ser plantillas sin diseño propio, sin SEO y sin el dominio a tu nombre.
 
 Si pides cotizaciones en Bogotá, Medellín, Cali o Barranquilla vas a recibir de todo: desde ofertas muy baratas en redes sociales hasta agencias que no te dan un precio sin una reunión. En esta guía te explicamos qué estás pagando en cada caso, qué mueve el precio, qué gastos vienen después y cómo pagar desde Colombia.
 
@@ -6,14 +6,25 @@ Si pides cotizaciones en Bogotá, Medellín, Cali o Barranquilla vas a recibir d
 
 Estos son los precios publicados de Websy, que puedes usar como referencia. El valor en pesos está calculado con una referencia de COP 3.800 por dólar y redondeado; el precio final queda por escrito antes de empezar.
 
-| Tipo de proyecto | Precio en COP (aprox.) | En USD | Plazo habitual | Para quién |
-| --- | --- | --- | --- | --- |
-| Landing page | Desde 3.000.000 | Desde 800 | 5 a 7 días hábiles | Campañas, lanzamientos, captar consultas por WhatsApp |
-| Sitio web empresarial | Desde 3.000.000 | Desde 800 | 2 a 3 semanas | Empresas de servicios, consultorios, despachos, comercios |
-| Tienda virtual | 6.800.000 a 13.300.000 | 1.800 a 3.500 | 3 a 6 semanas | Vender productos con pagos y envíos |
-| Sistema de gestión | 15.200.000 a 30.400.000 | 4.000 a 8.000 | Por etapas | Inventario, turnos, clientes o varias sedes |
+| Plan | Qué incluye | Precio en COP (aprox.) | En USD | Plazo | Para quién |
+| --- | --- | --- | --- | --- | --- |
+| Primer paso | Landing o sitio de hasta 5 secciones, WhatsApp, Search Console y Analytics | 1.500.000 | 400 | 3 días | Profesionales, consultorios, despachos, captar consultas |
+| Emprendedor | Hasta 15 secciones, tienda virtual con carrito, Mercado Pago y una pasarela más, SEO completo | 3.200.000 | 850 | 7 días | Comercios y marcas que venden en línea |
+| Empresa | Web a medida, sistema de gestión, app o asistente de WhatsApp con IA | Desde 19.000.000 | Desde 5.000 | A acordar | Inventario, turnos, clientes o varias sedes |
 
-Si quieres un número para tu caso en un minuto, usa el [cotizador](/cotizador): te da el rango según lo que necesitas, sin registrarte.
+Si no entregamos en el plazo del plan, te devolvemos el anticipo.
+
+### Precios del mercado en Colombia
+
+Como referencia, esto es lo que vas a encontrar al cotizar (rangos orientativos):
+
+| Quién la hace | Precio de referencia | Qué suele incluir |
+| --- | --- | --- |
+| Ofertas en redes o plantillas | COP 200.000 a 800.000 | Plantilla con tus datos, sin SEO ni medición |
+| Freelance | COP 800.000 a 3.000.000 | Diseño adaptado, pocas rondas de cambios |
+| Agencia | COP 1.500.000 a 12.000.000 o más | Diseño propio, SEO, integraciones, soporte |
+
+El detalle de cada plan está en [planes y precios](/planes).
 
 ## Por qué hay presupuestos tan distintos
 
@@ -56,11 +67,11 @@ El precio de la web no es lo único que vas a pagar. Antes de comparar cotizacio
 | Mantenimiento y cambios | Según uso | ¿Qué cambios puedo hacer yo desde un panel? |
 | SEO mensual | Mensual, opcional | ¿Qué se entrega cada mes y cómo se mide? |
 
-En Websy el plan de SEO mensual cuesta unos COP 635.000 al mes (USD 200) e incluye mejoras técnicas, contenido y un informe de resultados.
+En Websy, el SEO completo viene incluido en el plan Emprendedor; el plan mensual de SEO y contenido es opcional y se cotiza según tu rubro. Lo explicamos en [cuánto cuesta el SEO](/blog/cuanto-cuesta-el-seo-precio-servicio-seo-mensual).
 
 ## Cómo pagar una página web desde Colombia
 
-Con Websy el proyecto se paga en 3 partes: **30% al empezar, 30% a mitad del proyecto y 40% en la entrega**, cuando ya viste la web terminada. Mostramos la referencia en pesos colombianos y coordinamos el pago mediante Dólar App o Binance.
+Con Websy el proyecto se paga en 3 partes: **30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar**, cuando ya viste la web terminada. El precio es fijo en dólares; te mostramos la referencia en pesos colombianos y cobramos desde Colombia con ARQ, Stripe o PayPal.
 
 Trabajamos a distancia por videollamada y WhatsApp, en horario de Colombia. Ya publicamos proyectos para clientes de Colombia: una firma de abogados penalistas, una fábrica de protección industrial y un marketplace de repuestos para carros. Puedes ver cada uno en los [casos de éxito](/casos-de-exito).
 
@@ -86,15 +97,15 @@ Tienes más criterios en [cómo elegir una empresa de desarrollo de software](/b
 
 ### ¿Cuánto cuesta una página web en Colombia en 2026?
 
-Una landing page o un sitio empresarial profesional parte de unos COP 3.000.000 (USD 800). Una tienda virtual cuesta entre COP 6.800.000 y 13.300.000, y un sistema de gestión entre COP 15.200.000 y 30.400.000. Son valores de referencia de Websy; el precio final depende del alcance y queda por escrito antes de empezar.
+Con Websy, una landing o un sitio de hasta 5 secciones cuesta unos COP 1.500.000 (USD 400); con tienda virtual o hasta 15 secciones, unos COP 3.200.000 (USD 850); un sistema de gestión, desde unos COP 19.000.000 (USD 5.000). En el mercado vas a ver desde COP 200.000 por una plantilla hasta más de COP 12.000.000 en agencias grandes; el precio final depende del alcance y queda por escrito antes de empezar.
 
 ### ¿Cuánto cuesta una tienda virtual en Colombia?
 
-Una tienda virtual a medida, con catálogo, carrito, pagos con PSE, tarjeta o Nequi según la pasarela, y un panel para cargar productos, cuesta entre COP 6.800.000 y 13.300.000. A eso se suma la comisión de la pasarela en cada venta.
+Una tienda virtual a medida, con catálogo, carrito, pagos con PSE, tarjeta o Nequi según la pasarela, y un panel para cargar productos, cuesta con Websy unos COP 3.200.000 (USD 850, plan Emprendedor). A eso se suma la comisión de la pasarela en cada venta. Catálogos muy grandes o integraciones con un ERP pasan al plan Empresa.
 
 ### ¿Cuánto tarda en estar lista una página web?
 
-Una landing page, de 5 a 7 días hábiles; un sitio empresarial, de 2 a 3 semanas; una tienda virtual, de 3 a 6 semanas. El plazo depende sobre todo de que los textos y las fotos estén listos.
+Con Websy, una landing o un sitio de hasta 5 secciones, en 3 días; un sitio de hasta 15 secciones o una tienda virtual, en 7 días. El plazo corre desde que nos envías el formulario con toda la información, y si no lo cumplimos te devolvemos el anticipo.
 
 ### ¿Puedo modificar la página yo mismo después?
 
@@ -106,4 +117,4 @@ Sí. Nuestra sede está en Salta, Argentina, y trabajamos a distancia por videol
 
 ## Pide tu cotización
 
-Cuéntanos qué necesitas y te enviamos una cotización por escrito en el día hábil, con el precio en pesos colombianos, el plazo y lo que incluye. Puedes empezar por el [cotizador](/cotizador) o ver primero los [planes y precios](/planes).
+Cuéntanos qué necesitas y te enviamos una cotización por escrito en el día hábil, con el precio en pesos colombianos, el plazo y lo que incluye. Puedes ver primero los [planes y precios](/planes).

@@ -22,7 +22,7 @@ export const techNicheIndustriesPosts = [
     seoKeywords: 'desarrollo web inmobiliarias, proptech argentina, pagina web para inmobiliaria, buscador de propiedades mapas, crm inmobiliario a medida',
     category: 'Industrias & Tech',
     date: '2026-06-26',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [801, 803, 805]
@@ -36,7 +36,7 @@ export const techNicheIndustriesPosts = [
     seoKeywords: 'desarrollo software fintech, crear billetera virtual argentina, sistema de prestamos web, desarrollo aplicaciones bancarias',
     category: 'Industrias & Tech',
     date: '2026-06-03',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [801, 802, 804]
@@ -50,7 +50,7 @@ export const techNicheIndustriesPosts = [
     seoKeywords: 'software salud clinicas healthtech, sistema turnos medicos online, historia clinica digital argentina, software centros medicos',
     category: 'Industrias & Tech',
     date: '2026-07-23',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [801, 802, 803]
@@ -64,7 +64,7 @@ export const techNicheIndustriesPosts = [
     seoKeywords: 'plataforma edtech lms a medida, crear academia de cursos online, software elearning argentina, desarrollo aula virtual, drm video cursos',
     category: 'Industrias & Tech',
     date: '2026-07-15',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [801, 802, 803]
@@ -92,7 +92,7 @@ export const techNicheIndustriesPosts = [
     seoKeywords: 'software para restaurantes argentina, menu qr para restaurante, sistema pedidos mesa delivery, comandera digital cocina, desarrollo software gastronomico',
     category: 'Industrias & Tech',
     date: '2026-07-30',
-    updated: '2026-10-08',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [801, 506, 2]

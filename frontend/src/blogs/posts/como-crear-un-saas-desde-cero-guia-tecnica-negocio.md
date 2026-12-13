@@ -67,7 +67,7 @@ Un SaaS sano tiene un LTV varias veces mayor que el CAC y un churn bajo y establ
 
 ## 6. Cuánto cuesta lanzar un SaaS
 
-Depende del alcance del MVP. Como referencia, un sistema de gestión a medida para pymes en Websy va de USD 4.000 a 8.000; un SaaS suma la parte multi-tenant, los cobros recurrentes y el panel de administración de la plataforma, por lo que se cotiza según el alcance. A eso se agregan hosting, servicios externos, soporte y marketing.
+Depende del alcance del MVP. Como referencia, un sistema de gestión a medida para pymes en Websy parte de USD 5.000; un SaaS suma la parte multi-tenant, los cobros recurrentes y el panel de administración de la plataforma, por lo que se cotiza según el alcance. A eso se agregan hosting, servicios externos, soporte y marketing.
 
 ## Hoja de ruta de 90 días para el MVP
 

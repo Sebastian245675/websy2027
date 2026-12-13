@@ -63,9 +63,9 @@ Empezar por la agenda da resultados rápidos (menos ausencias, menos llamadas) m
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Web del centro con turnos online | Desde USD 800 más la agenda según alcance |
-| Sistema de gestión clínica | De USD 4.000 a 8.000 según módulos |
-| App para pacientes | Desde USD 2.000; apps complejas desde USD 5.000 |
+| Web del centro con turnos online | Desde USD 400, más la agenda según alcance |
+| Sistema de gestión clínica | Desde USD 5.000 según módulos |
+| App para pacientes | Desde USD 5.000 (plan Empresa), con el panel y la publicación incluidos |
 
 Ver [la guía de precios de software](/blog/precios-desarrollo-web-apps-y-software-latam).
 
@@ -85,7 +85,7 @@ Con permisos por rol, registro de accesos, cifrado, copias de seguridad y consen
 
 ### ¿Cuánto cuesta un sistema para una clínica?
 
-En Websy, de USD 4.000 a 8.000 según los módulos, desarrollado por etapas.
+En Websy, desde USD 5.000 según los módulos, desarrollado por etapas.
 
 ## Hagamos el sistema de tu clínica
 

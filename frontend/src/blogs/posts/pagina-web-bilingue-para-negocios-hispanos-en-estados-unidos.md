@@ -1,4 +1,4 @@
-**Un negocio hispano en Estados Unidos necesita, en la mayoría de los casos, una página web en inglés para aparecer en Google ante la mayoría de sus clientes y una versión en español para quienes prefieren hablar en su idioma, con el teléfono, WhatsApp y el formulario de presupuesto a un toque en las dos versiones.** Con Websy una web bilingüe arranca en USD 800, te atendemos en español y el precio queda cerrado por escrito antes de empezar.
+**Un negocio hispano en Estados Unidos necesita, en la mayoría de los casos, una página web en inglés para aparecer en Google ante la mayoría de sus clientes y una versión en español para quienes prefieren hablar en su idioma, con el teléfono, WhatsApp y el formulario de presupuesto a un toque en las dos versiones.** Con Websy una web bilingüe arranca en USD 400, te atendemos en español y el precio queda cerrado por escrito antes de empezar.
 
 Si tienes una empresa de paisajismo, construcción, limpieza, remodelación, mudanzas o un restaurante, esta guía te explica qué tiene que tener tu web, cómo manejar los dos idiomas sin perder posiciones en Google y cuánto cuesta.
 
@@ -48,14 +48,14 @@ Lo explicamos en [cómo automatizar WhatsApp Business](/blog/automatizacion-what
 
 | Proyecto | Precio | Plazo habitual |
 | --- | --- | --- |
-| Landing page de un servicio | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio web de servicios (inglés o bilingüe) | Desde USD 800 | 2 a 3 semanas |
-| Tienda en línea | USD 1.800 a 3.500 | 3 a 6 semanas |
+| Landing page de un servicio | USD 400 | 3 días |
+| Sitio web de servicios (inglés o bilingüe) | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Tienda en línea | Desde USD 850 | 7 días |
 | Automatización de consultas | Según el alcance | Se cotiza aparte |
 
 Si la web es bilingüe, el precio depende de cuántas páginas tiene cada versión y de quién escribe los textos. Para cobrar en línea, la web se conecta con Stripe, Square o PayPal.
 
-Se paga en 3 partes: 30% al empezar, 30% a mitad del proyecto y 40% en la entrega, con Dólar App o Binance. El dominio .com queda registrado a tu nombre.
+Se paga en 3 partes: 30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar, con Stripe, PayPal o ARQ. El dominio .com queda registrado a tu nombre.
 
 ## Por qué trabajar con una agencia latinoamericana
 
@@ -71,7 +71,7 @@ Si todos tus clientes son hispanos y te buscan en español, puedes empezar solo 
 
 ### ¿Cuánto cuesta una página web bilingüe?
 
-Una web de servicios arranca en USD 800. El precio final depende de cuántas páginas tiene cada idioma y de quién escribe los textos, y queda cerrado por escrito antes de empezar.
+Una web de servicios arranca en USD 400. El precio final depende de cuántas páginas tiene cada idioma y de quién escribe los textos, y queda cerrado por escrito antes de empezar.
 
 ### ¿Traducir con Google Translate sirve?
 
@@ -83,7 +83,7 @@ Sí. STL Gold Landscaping es de St. Louis, Missouri. Trabajamos a distancia, en 
 
 ### ¿Cómo pago desde Estados Unidos?
 
-En 3 partes, con Dólar App o Binance: 30% al empezar, 30% a mitad y 40% en la entrega.
+En 3 partes, con Stripe, PayPal o ARQ: 30 % para arrancar, 30 % a mitad y 40 % antes de publicar.
 
 ## Pide tu presupuesto
 

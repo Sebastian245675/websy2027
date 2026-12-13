@@ -1,4 +1,4 @@
-**Una página web para una empresa de logística o transporte tiene que mostrar en segundos qué carga mueve, en qué rutas y con qué garantías de seguridad y cumplimiento, con una página por servicio (transporte de carga, distribución, almacenamiento, comercio exterior), la flota y las certificaciones, y una cotización simple por formulario o WhatsApp.** Quien contrata logística es casi siempre otra empresa, y la web es muchas veces el primer filtro. Con Websy un sitio así arranca en USD 800.
+**Una página web para una empresa de logística o transporte tiene que mostrar en segundos qué carga mueve, en qué rutas y con qué garantías de seguridad y cumplimiento, con una página por servicio (transporte de carga, distribución, almacenamiento, comercio exterior), la flota y las certificaciones, y una cotización simple por formulario o WhatsApp.** Quien contrata logística es casi siempre otra empresa, y la web es muchas veces el primer filtro. Con Websy un sitio así arranca en USD 400.
 
 En esta guía te explicamos qué busca un cliente de logística, qué tiene que tener la web y cómo lo resolvimos para una empresa de transporte de litio.
 
@@ -56,11 +56,11 @@ La web sirve para conseguir clientes. Si además necesitas gestionar la operaci�
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Sitio corporativo con una página por servicio | Desde USD 800 | 2 a 3 semanas |
-| Portal de seguimiento de envíos para clientes | Se cotiza como sistema, desde USD 4.000 | Por etapas |
-| Sistema de gestión logística | USD 4.000 a 8.000 | Por etapas |
+| Sitio corporativo con una página por servicio | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Portal de seguimiento de envíos para clientes | Se cotiza como sistema, desde USD 5.000 | Por etapas |
+| Sistema de gestión logística | Desde USD 5.000 | Por etapas |
 
-En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final queda por escrito antes de empezar.
+En pesos, un sitio parte de unos COP 1.500.000 o MXN 7.500. El precio final queda por escrito antes de empezar.
 
 ## Errores comunes
 
@@ -74,7 +74,7 @@ En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final que
 
 ### ¿Cuánto cuesta una página web para una empresa de logística?
 
-Con Websy, un sitio corporativo con una página por servicio arranca en USD 800 (unos COP 3.000.000 o MXN 15.000). Un portal de seguimiento o un sistema de gestión se cotizan como sistema, desde USD 4.000.
+Con Websy, un sitio corporativo con una página por servicio arranca en USD 400 (unos COP 1.500.000 o MXN 7.500). Un portal de seguimiento o un sistema de gestión se cotizan como sistema, desde USD 5.000.
 
 ### ¿La web puede mostrar el seguimiento de envíos?
 

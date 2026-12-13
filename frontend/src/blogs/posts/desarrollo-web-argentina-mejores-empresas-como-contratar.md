@@ -1,4 +1,4 @@
-**Para contratar desarrollo web en Argentina tenés cuatro opciones: un freelancer, una agencia chica o mediana, una software factory grande o una plataforma para hacerlo vos mismo.** Para una pyme que necesita una web, una tienda o un sistema, lo más habitual es una agencia que cotice en dólares con precio cerrado, permita pagar en pesos y entregue el dominio y el código a tu nombre. Una web profesional arranca en USD 800 (unos $1.170.000 al oficial de octubre de 2026).
+**Para contratar desarrollo web en Argentina tenés cuatro opciones: un freelancer, una agencia chica o mediana, una software factory grande o una plataforma para hacerlo vos mismo.** Para una pyme que necesita una web, una tienda o un sistema, lo más habitual es una agencia que cotice en dólares con precio cerrado, permita pagar en pesos y entregue el dominio y el código a tu nombre. Una web profesional arranca en USD 400 (unos $585.000 al oficial de octubre de 2026) y una con tienda online, en USD 850.
 
 Argentina tiene una industria de software reconocida en todo el mundo, y eso hace que la oferta sea enorme y muy despareja. En esta guía te contamos cómo se contrata desarrollo web en el país, cuánto cuesta cada modalidad, qué tiene que resolver una web para operar en Argentina y cómo distinguir un buen proveedor.
 
@@ -17,10 +17,9 @@ Los proveedores serios cotizan en dólares: con la inflación y el tipo de cambi
 
 | Proyecto | USD | Pesos (aprox.) |
 | --- | --- | --- |
-| Landing page o sitio institucional | Desde 800 | ≈ $1.170.000 |
-| Tienda online a medida | 1.800 a 3.500 | ≈ $2.630.000 a $5.110.000 |
-| App móvil | Desde 2.000 | ≈ $2.920.000 |
-| Sistema de gestión | 4.000 a 8.000 | ≈ $5.840.000 a $11.680.000 |
+| Landing o sitio de hasta 5 secciones (plan Primer paso, 3 días) | 400 | ≈ $585.000 |
+| Sitio de hasta 15 secciones o tienda online (plan Emprendedor, 7 días) | 850 | ≈ $1.240.000 |
+| App móvil, sistema de gestión o asistente de WhatsApp con IA (plan Empresa) | Desde 5.000 | ≈ $7.300.000 |
 
 El desglose completo está en [cuánto cuesta una página web en Argentina](/blog/cuanto-cuesta-pagina-web-argentina-2026).
 
@@ -68,7 +67,7 @@ Las señales de alerta están en [cómo elegir una empresa de desarrollo de soft
 
 ### ¿Cuánto cobra una agencia de desarrollo web en Argentina?
 
-Depende del proyecto. En Websy una web profesional arranca en USD 800, una tienda online va de USD 1.800 a 3.500 y un sistema de gestión de USD 4.000 a 8.000, con pago en pesos al tipo de cambio del día.
+Depende del proyecto. En Websy una web profesional cuesta USD 400 (hasta 5 secciones), con tienda online o hasta 15 secciones USD 850, y un sistema de gestión o una app parten de USD 5.000, con pago en pesos al tipo de cambio del Banco Nación del día.
 
 ### ¿Conviene un freelancer o una agencia?
 
@@ -76,7 +75,7 @@ Un freelancer conviene para trabajos chicos y acotados. Para una web que tiene q
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. En Websy se paga en 3 partes (30% al inicio, 30% a mitad y 40% en la entrega) y se puede usar Mercado Pago o Naranja X para financiar con tarjeta.
+Sí. En Websy se paga en 3 partes (30 % para arrancar, 30 % a mitad y 40 % antes de publicar), por transferencia, tarjeta o link de Mercado Pago.
 
 ### ¿Tengo que estar en la misma ciudad que la agencia?
 

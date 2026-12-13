@@ -53,7 +53,7 @@ Entre lo gratis y una web a medida hay un punto medio: un plan pago de un constr
 | --- | --- | --- | --- | --- |
 | Web gratis | Nada | Nada | Bajo | Validar una idea |
 | Constructor pago con dominio | Bajo | Abono mensual | Medio | Presencia simple que tú mismo editas |
-| Web a medida | Desde USD 800 | Hosting y dominio | Alto | Negocios que quieren clientes desde Google |
+| Web a medida | Desde USD 400 | Hosting y dominio | Alto | Negocios que quieren clientes desde Google |
 
 ## Cómo hacer una web gratis paso a paso
 
@@ -85,4 +85,4 @@ Sí, pero en general hay que rehacerla. Lo que conviene conservar es el dominio:
 
 ## Si decides dar el paso
 
-Una web profesional en Websy arranca en USD 800, con diseño propio, SEO técnico y tu dominio a tu nombre. Mira cuánto cuesta cada tipo de proyecto en la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam), el servicio de [desarrollo web](/servicios/desarrollo-web) o [escríbenos](/contacto).
+Una web profesional en Websy arranca en USD 400, con diseño propio, SEO técnico y tu dominio a tu nombre. Mira cuánto cuesta cada tipo de proyecto en la [guía de precios](/blog/precios-desarrollo-web-apps-y-software-latam), el servicio de [desarrollo web](/servicios/desarrollo-web) o [escríbenos](/contacto).

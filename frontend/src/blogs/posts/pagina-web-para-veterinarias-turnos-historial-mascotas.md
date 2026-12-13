@@ -55,9 +55,9 @@ Ver [SEO local](/blog/como-posicionar-mi-negocio-local-en-google-seo-local).
 
 | Proyecto | Precio en Websy |
 | --- | --- |
-| Sitio institucional con turnos por WhatsApp | Desde USD 800, listo en 2 a 3 semanas |
-| Sitio con tienda online | De USD 1.800 a 3.500 |
-| Sistema con fichas de mascotas y recordatorios | De USD 4.000 a 8.000 según módulos |
+| Sitio institucional con turnos por WhatsApp | Desde USD 400, listo en 3 a 7 días |
+| Sitio con tienda online | Desde USD 850 |
+| Sistema con fichas de mascotas y recordatorios | Desde USD 5.000 según módulos |
 
 ## Cómo organizar los turnos
 
@@ -86,7 +86,7 @@ Con recordatorios automáticos de vacunas y desparasitación, y una ficha de la 
 
 ### ¿Cuánto cuesta la web de una veterinaria?
 
-En Websy, desde USD 800 para un sitio institucional y de USD 1.800 a 3.500 con tienda online.
+En Websy, desde USD 400 para un sitio institucional y desde USD 850 con tienda online.
 
 ## Hagamos la web de tu veterinaria
 

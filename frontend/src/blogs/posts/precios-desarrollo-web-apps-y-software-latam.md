@@ -1,18 +1,18 @@
-**Una página web profesional para una pyme en Latinoamérica cuesta, en 2026, desde unos USD 800 (sitio institucional o landing page), una tienda online a medida entre USD 1.800 y 3.500, una app móvil desde USD 2.000 y un sistema de gestión entre USD 4.000 y 8.000.** El precio final depende del alcance, no del país: lo que cambia entre Argentina, Colombia y México es la moneda en la que pagas y los medios de pago disponibles.
+**En Websy, una página web profesional para una pyme cuesta en 2026 USD 400 (landing o sitio de hasta 5 secciones, lista en 3 días), USD 850 con tienda online o hasta 15 secciones (lista en 7 días) y desde USD 5.000 una app móvil, un sistema de gestión o un asistente de WhatsApp con IA.** En el mercado latinoamericano, una app sencilla parte de unos USD 2.000. El precio final depende del alcance, no del país: lo que cambia entre Argentina, Colombia y México es la moneda en la que pagas y los medios de pago disponibles.
 
 Esta guía reúne todo lo que necesitas saber antes de pedir presupuestos: qué incluye cada tipo de proyecto, qué hace subir o bajar el precio, cuánto cuesta mantenerlo después y cómo comparar cotizaciones sin caer en trampas. Al final encontrarás los artículos de esta guía con el detalle de cada caso.
 
 ## Resumen de precios por tipo de proyecto
 
-Estos son los precios de Websy en 2026, que usamos como referencia en toda la guía. Los equivalentes en moneda local son aproximados y se calcularon con el tipo de cambio de octubre de 2026: 1 USD ≈ 1.460 pesos argentinos (oficial Banco Nación), ≈ 3.300 pesos colombianos (TRM) y ≈ 18,2 pesos mexicanos (FIX de Banxico).
+Estos son los precios de Websy en 2026, organizados en tres planes con precio fijo. Los equivalentes en moneda local son aproximados y se calcularon con el tipo de cambio de octubre de 2026: 1 USD ≈ 1.460 pesos argentinos (oficial Banco Nación), ≈ 3.300 pesos colombianos (TRM) y ≈ 18,2 pesos mexicanos (FIX de Banxico).
 
-| Proyecto | Precio en USD | Argentina (ARS) | Colombia (COP) | México (MXN) | Plazo habitual |
-| --- | --- | --- | --- | --- | --- |
-| Landing page | Desde 800 | ≈ 1.170.000 | ≈ 2.640.000 | ≈ 14.600 | 5 a 7 días hábiles |
-| Sitio institucional | Desde 800 | ≈ 1.170.000 | ≈ 2.640.000 | ≈ 14.600 | 2 a 3 semanas |
-| Tienda online a medida | 1.800 a 3.500 | ≈ 2.630.000 a 5.110.000 | ≈ 5.940.000 a 11.550.000 | ≈ 32.800 a 63.700 | 3 a 6 semanas |
-| App móvil (Android e iOS) | Desde 2.000 | ≈ 2.920.000 | ≈ 6.600.000 | ≈ 36.400 | Según funcionalidades |
-| Sistema de gestión (CRM, ERP, stock) | 4.000 a 8.000 | ≈ 5.840.000 a 11.680.000 | ≈ 13.200.000 a 26.400.000 | ≈ 72.800 a 145.600 | Según módulos |
+| Proyecto | Plan | Precio en USD | Argentina (ARS) | Colombia (COP) | México (MXN) | Plazo |
+| --- | --- | --- | --- | --- | --- | --- |
+| Landing page o sitio de hasta 5 secciones | Primer paso | 400 | ≈ 585.000 | ≈ 1.320.000 | ≈ 7.300 | 3 días |
+| Sitio de hasta 15 secciones o tienda online con Mercado Pago | Emprendedor | 850 | ≈ 1.240.000 | ≈ 2.800.000 | ≈ 15.500 | 7 días |
+| App móvil, sistema de gestión (CRM, ERP, stock) o asistente de WhatsApp con IA | Empresa | Desde 5.000 | ≈ 7.300.000 | ≈ 16.500.000 | ≈ 91.000 | A acordar |
+
+Si no entregamos en el plazo del plan, devolvemos el anticipo. El detalle de qué incluye cada plan está en [planes y precios](/planes).
 
 Los precios se facturan en dólares porque así se evitan los saltos del tipo de cambio durante el proyecto, sobre todo en Argentina. Si cotizas en otra agencia, pide siempre el precio en la misma moneda para poder comparar.
 
@@ -44,19 +44,19 @@ Que el sitio aparezca en Google requiere trabajo técnico desde el inicio: estru
 
 ### Página web o landing page
 
-Una landing page es una sola página pensada para que el visitante haga una acción: escribir por WhatsApp, pedir una cotización o comprar. Un sitio institucional tiene varias secciones (servicios, nosotros, casos, contacto) y suele ser la carta de presentación de la empresa. Ambos arrancan en USD 800 en Websy; el detalle de qué incluye cada uno y cómo se comparan las ofertas del mercado está en [cuánto cuesta una página web en Argentina](/blog/cuanto-cuesta-pagina-web-argentina-2026).
+Una landing page es una sola página pensada para que el visitante haga una acción: escribir por WhatsApp, pedir una cotización o comprar. Un sitio institucional tiene varias secciones (servicios, nosotros, casos, contacto) y suele ser la carta de presentación de la empresa. En Websy, los dos entran en el plan Primer paso, de USD 400, si tienen hasta 5 secciones; con hasta 15 secciones, en el Emprendedor, de USD 850. El detalle de qué incluye cada uno y cómo se comparan las ofertas del mercado está en [cuánto cuesta una página web en Argentina](/blog/cuanto-cuesta-pagina-web-argentina-2026).
 
 ### Tienda online
 
-Va de USD 1.800 a 3.500 según la cantidad de productos, variantes, medios de pago y envíos. La alternativa son plataformas como Tiendanube o Shopify, que tienen un costo inicial bajo pero cobran abono mensual y, en algunos planes, comisión por venta. La comparación completa está en [mejores plataformas de e-commerce para pymes](/blog/mejores-plataformas-ecommerce-pymes-latinoamerica).
+En Websy, la tienda con carrito, Mercado Pago y una pasarela más va en el plan Emprendedor, de USD 850, lista en 7 días. Catálogos muy grandes, varios depósitos o integraciones con un ERP pasan al plan Empresa. La alternativa son plataformas como Tiendanube o Shopify, que tienen un costo inicial bajo pero cobran abono mensual y, en algunos planes, comisión por venta. La comparación completa está en [mejores plataformas de e-commerce para pymes](/blog/mejores-plataformas-ecommerce-pymes-latinoamerica).
 
 ### Aplicación móvil
 
-Una app sencilla para Android e iOS arranca en USD 2.000; las que tienen pagos, mapas en tiempo real o mensajería empiezan alrededor de USD 5.000. A eso hay que sumar las cuentas de desarrollador (USD 99 por año en Apple y USD 25 por única vez en Google). El desglose completo está en [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
+En el mercado, una app sencilla para Android e iOS arranca en unos USD 2.000; las que tienen pagos, mapas en tiempo real o mensajería empiezan alrededor de USD 5.000. En Websy, las apps van en el plan Empresa, desde USD 5.000, con el panel, la publicación en las tiendas y la web conectada a la misma base de datos. A eso hay que sumar las cuentas de desarrollador (USD 99 por año en Apple y USD 25 por única vez en Google). El desglose completo está en [cuánto cuesta desarrollar una app](/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam).
 
 ### Sistema de gestión a medida
 
-Un CRM, un ERP o un sistema de stock multisucursal va de USD 4.000 a 8.000. Es más caro que pagar una licencia mensual el primer año, pero no tiene costo por usuario y se adapta a cómo trabaja tu empresa. Por ejemplo, hicimos un sistema de gestión compartido por las 4 sucursales de una cadena de bicicletas en México, con la tienda online conectada al mismo stock.
+Un CRM, un ERP o un sistema de stock multisucursal va en el plan Empresa, desde USD 5.000. Es más caro que pagar una licencia mensual el primer año, pero no tiene costo por usuario y se adapta a cómo trabaja tu empresa. Por ejemplo, hicimos un sistema de gestión compartido por las 4 sucursales de una cadena de bicicletas en México, con la tienda online conectada al mismo stock.
 
 ## Los costos que no aparecen en el presupuesto
 
@@ -79,7 +79,7 @@ Cuando tengas dos o tres cotizaciones, ponlas en una tabla y revisa punto por pu
 | ¿Quién es dueño del código y del dominio? | El dominio debe estar a tu nombre y deberías poder llevarte el código |
 | ¿Incluye SEO técnico y datos estructurados? | Sin eso, el sitio existe pero Google no lo muestra |
 | ¿Qué pasa después de la entrega? | Soporte, capacitación y costo de los cambios futuros |
-| ¿Cómo se paga? | Un esquema por hitos (por ejemplo 30% al inicio, 30% a mitad y 40% en la entrega) protege a las dos partes |
+| ¿Cómo se paga? | Un esquema por hitos (por ejemplo 30 % al inicio, 30 % a mitad y 40 % antes de publicar) protege a las dos partes |
 
 Si una cotización es mucho más barata que las demás, casi siempre es porque no incluye alguno de estos puntos. En [cómo elegir una empresa de desarrollo de software](/blog/como-elegir-empresa-de-desarrollo-de-software-sin-ser-estafado) explicamos las señales de alerta más comunes.
 
@@ -91,7 +91,7 @@ Existen constructores gratuitos y para validar una idea pueden servir. El proble
 
 El trabajo es el mismo en cualquier país, pero hay diferencias prácticas que conviene conocer:
 
-- **Argentina**: la inflación y el tipo de cambio hacen que casi todos los proveedores coticen en dólares. Se puede pagar en pesos al tipo de cambio del día y en cuotas con Mercado Pago o Naranja X. Ver [empresas de desarrollo web en Argentina](/blog/desarrollo-web-argentina-mejores-empresas-como-contratar).
+- **Argentina**: la inflación y el tipo de cambio hacen que casi todos los proveedores coticen en dólares. En Websy se paga en pesos al tipo de cambio del Banco Nación del día, por transferencia, tarjeta o link de Mercado Pago. Ver [empresas de desarrollo web en Argentina](/blog/desarrollo-web-argentina-mejores-empresas-como-contratar).
 - **Colombia**: es habitual cotizar en pesos colombianos y la facturación electrónica de la DIAN es obligatoria para la mayoría de las empresas, algo a tener en cuenta si tu web vende. Ver [desarrollo de software en Colombia](/blog/desarrollo-software-colombia-empresas-bogota-medellin).
 - **México**: las tiendas online suelen necesitar emitir CFDI y aceptar pagos en efectivo en tiendas de conveniencia, además de tarjeta. Ver [desarrollo web en México](/blog/desarrollo-web-mexico-empresas-cdmx-guadalajara-monterrey).
 
@@ -109,7 +109,7 @@ Dos ejemplos de proyectos reales: Konnect, una empresa de importación desde Chi
 
 ### ¿Cuánto cuesta una página web profesional en 2026?
 
-En Websy, una landing page o un sitio institucional arranca en USD 800 y suele estar listo entre 5 días hábiles y 3 semanas. En el mercado hay ofertas más baratas, pero en general usan plantillas, no incluyen SEO ni rondas de cambios definidas.
+En Websy, una landing page o un sitio de hasta 5 secciones cuesta USD 400 y está listo en 3 días; con hasta 15 secciones o tienda online, USD 850 en 7 días. En el mercado hay ofertas más baratas, pero en general usan plantillas, no incluyen SEO ni rondas de cambios definidas.
 
 ### ¿Por qué los precios están en dólares?
 
@@ -121,7 +121,7 @@ Un sitio institucional puede costar muy poco: dominio anual y un hosting económ
 
 ### ¿Se puede pagar en cuotas?
 
-Sí. En Websy se paga en 3 partes: 30% al inicio, 30% a mitad del proyecto y 40% en la entrega. En Argentina se puede usar Naranja X o Mercado Pago; desde el exterior, Dólar App o Binance.
+Sí. En Websy se paga en 3 partes: 30 % para arrancar, 30 % a mitad del proyecto y 40 % antes de publicar, por transferencia, tarjeta o link de Mercado Pago. Desde el exterior, con ARQ, Stripe o PayPal.
 
 ### ¿Qué es más caro, una app o una página web?
 
@@ -129,4 +129,4 @@ Una app móvil. Además del desarrollo, requiere publicarla y mantenerla en dos 
 
 ## Pide tu presupuesto
 
-Si ya sabes qué necesitas, en [Inversión](/planes) tienes los planes con el detalle de qué incluye cada uno. Si todavía no lo tienes claro, [cuéntanos tu proyecto](/contacto) y te enviamos una cotización por escrito en el día hábil. Somos de Salta, Argentina, y trabajamos a distancia con empresas de toda Latinoamérica.
+Si ya sabes qué necesitas, en [planes y precios](/planes) tienes los tres planes con el detalle de qué incluye cada uno. Si todavía no lo tienes claro, [cuéntanos tu proyecto](/contacto) y te enviamos una cotización por escrito en el día hábil. Somos de Salta, Argentina, y trabajamos a distancia con empresas de toda Latinoamérica.

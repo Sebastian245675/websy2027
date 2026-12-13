@@ -1,4 +1,4 @@
-**Una página web para una productora de eventos tiene que mostrar cada servicio en su propia página (sonido, iluminación, pantallas LED, tarimas, logística), las ciudades y regiones donde trabaja, fotos y videos de eventos reales, el tipo de eventos que cubre (corporativos, conciertos, bodas, ferias) y una cotización rápida por WhatsApp con la fecha y el lugar del evento.** Con Websy una web así arranca en USD 800 (unos COP 3.000.000 o MXN 15.000).
+**Una página web para una productora de eventos tiene que mostrar cada servicio en su propia página (sonido, iluminación, pantallas LED, tarimas, logística), las ciudades y regiones donde trabaja, fotos y videos de eventos reales, el tipo de eventos que cubre (corporativos, conciertos, bodas, ferias) y una cotización rápida por WhatsApp con la fecha y el lugar del evento.** Con Websy una web así arranca en USD 400 (unos COP 1.500.000 o MXN 7.500).
 
 En esta guía te explicamos cómo busca un cliente a una productora, qué tiene que tener la web y cómo la armamos en Websy.
 
@@ -62,11 +62,11 @@ Tienes la guía completa en [SEO local](/blog/como-posicionar-mi-negocio-local-e
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Landing de un servicio o temporada | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio con una página por servicio | Desde USD 800 | 2 a 3 semanas |
-| Sistema de reservas de equipo y fechas | Se cotiza como sistema, desde USD 4.000 | Por etapas |
+| Landing de un servicio o temporada | USD 400 | 3 días |
+| Sitio con una página por servicio | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Sistema de reservas de equipo y fechas | Se cotiza como sistema, desde USD 5.000 | Por etapas |
 
-En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final depende de cuántos servicios y ciudades tienes y queda por escrito antes de empezar.
+En pesos, un sitio parte de unos COP 1.500.000 o MXN 7.500. El precio final depende de cuántos servicios y ciudades tienes y queda por escrito antes de empezar.
 
 ## Errores comunes
 
@@ -80,7 +80,7 @@ En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final dep
 
 ### ¿Cuánto cuesta una página web para una productora de eventos?
 
-Con Websy, un sitio con una página por servicio arranca en USD 800 (unos COP 3.000.000 o MXN 15.000). Un sistema para gestionar reservas de equipos y fechas se cotiza como sistema, desde USD 4.000.
+Con Websy, un sitio con una página por servicio arranca en USD 400 (unos COP 1.500.000 o MXN 7.500). Un sistema para gestionar reservas de equipos y fechas se cotiza como sistema, desde USD 5.000.
 
 ### ¿La web puede mostrar si tengo disponible una fecha?
 

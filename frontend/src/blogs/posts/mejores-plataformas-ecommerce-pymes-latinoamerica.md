@@ -26,7 +26,7 @@ No compares solo el abono mensual. Suma a 12 meses:
 | Apps o extensiones pagas | Suscripciones adicionales | Incluidas en el desarrollo |
 | Tema o diseño | Gratis o pago | Incluido |
 | Comisión de pasarela | Igual en ambos | Igual en ambos |
-| Desarrollo inicial | Bajo | En Websy, USD 1.800 a 3.500 |
+| Desarrollo inicial | Bajo | En Websy, desde USD 850 |
 
 Con ventas chicas, la plataforma suele ser más económica. A medida que crecen las ventas y las apps, la tienda propia puede salir más barata y, sobre todo, más adaptada.
 

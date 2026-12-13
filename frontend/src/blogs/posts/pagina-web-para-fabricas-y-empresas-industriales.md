@@ -1,4 +1,4 @@
-**Una página web para una fábrica o empresa industrial tiene que presentar cada línea de producto o servicio en su propia página, con especificaciones técnicas, aplicaciones y sectores que atiende, mostrar la planta, las certificaciones y los clientes, y permitir pedir una cotización por formulario o WhatsApp sin llamar.** Para un fabricante que hoy vende solo por recomendación y visitas comerciales, la web es la forma de que un comprador nuevo lo encuentre. Con Websy un sitio así arranca en USD 800.
+**Una página web para una fábrica o empresa industrial tiene que presentar cada línea de producto o servicio en su propia página, con especificaciones técnicas, aplicaciones y sectores que atiende, mostrar la planta, las certificaciones y los clientes, y permitir pedir una cotización por formulario o WhatsApp sin llamar.** Para un fabricante que hoy vende solo por recomendación y visitas comerciales, la web es la forma de que un comprador nuevo lo encuentre. Con Websy un sitio así arranca en USD 400.
 
 En esta guía te explicamos qué busca un comprador industrial, qué tiene que tener la web y tres casos reales: una fábrica en Colombia, un distribuidor de materiales eléctricos y una empresa de seguridad contra incendios.
 
@@ -54,11 +54,11 @@ Para [Covenant](/casos-de-exito/ecommerce-materiales-electricos-odoo-covenant), 
 
 | Proyecto | Precio de referencia (Websy) | Plazo habitual |
 | --- | --- | --- |
-| Sitio corporativo con una página por línea | Desde USD 800 | 2 a 3 semanas |
-| Tienda B2B o catálogo con cotización en línea | USD 1.800 a 3.500 | 3 a 6 semanas |
+| Sitio corporativo con una página por línea | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
+| Tienda B2B o catálogo con cotización en línea | Desde USD 850 | 7 días |
 | Integración con ERP o sistema de gestión | Se cotiza según el sistema | Por etapas |
 
-En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final depende de cuántas líneas de producto hay y queda por escrito antes de empezar.
+En pesos, un sitio parte de unos COP 1.500.000 o MXN 7.500. El precio final depende de cuántas líneas de producto hay y queda por escrito antes de empezar.
 
 ## Errores comunes
 
@@ -72,7 +72,7 @@ En pesos, un sitio parte de unos COP 3.000.000 o MXN 15.000. El precio final dep
 
 ### ¿Cuánto cuesta una página web para una fábrica?
 
-Con Websy, un sitio corporativo con una página por línea de producto arranca en USD 800 (unos COP 3.000.000 o MXN 15.000). Una tienda B2B va de USD 1.800 a 3.500.
+Con Websy, un sitio corporativo con una página por línea de producto arranca en USD 400 (unos COP 1.500.000 o MXN 7.500). Una tienda B2B parte de USD 850.
 
 ### ¿Sirve una web si vendo solo a empresas?
 

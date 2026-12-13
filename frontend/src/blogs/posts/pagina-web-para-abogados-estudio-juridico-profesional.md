@@ -1,4 +1,4 @@
-**Una página web para abogados tiene que lograr que una persona con un problema legal entienda en segundos que el estudio puede ayudarla y la contacte: para eso necesita una página por cada área de práctica, el perfil de los abogados con su matrícula y formación, un contacto inmediato (WhatsApp o llamada, sobre todo en urgencias), la zona que atiende, preguntas frecuentes y datos estructurados de servicio legal para aparecer en búsquedas locales.** En Websy, un sitio de este tipo arranca en USD 800 y está listo en 2 a 3 semanas.
+**Una página web para abogados tiene que lograr que una persona con un problema legal entienda en segundos que el estudio puede ayudarla y la contacte: para eso necesita una página por cada área de práctica, el perfil de los abogados con su matrícula y formación, un contacto inmediato (WhatsApp o llamada, sobre todo en urgencias), la zona que atiende, preguntas frecuentes y datos estructurados de servicio legal para aparecer en búsquedas locales.** En Websy, un sitio de este tipo arranca en USD 400 y está listo en 3 a 7 días.
 
 En esta guía verás qué secciones debe tener la web de un estudio jurídico, cómo escribir para el cliente (y no para otros abogados), cómo posicionar en Google, qué cuidar respecto de las normas de ética profesional y cuánto cuesta, con ejemplos de estudios reales.
 
@@ -53,8 +53,8 @@ Los colegios y consejos de abogados de cada país y jurisdicción tienen normas 
 
 | Proyecto | Precio en Websy | Plazo |
 | --- | --- | --- |
-| Landing de un área de práctica | Desde USD 800 | 5 a 7 días hábiles |
-| Sitio institucional con varias áreas | Desde USD 800 | 2 a 3 semanas |
+| Landing de un área de práctica | USD 400 | 3 días |
+| Sitio institucional con varias áreas | USD 400 (hasta 5 secciones) o USD 850 (hasta 15) | 3 a 7 días |
 | Sitio con área de clientes o agenda integrada | Según alcance | Según funciones |
 
 Mira los [ejemplos de páginas web para abogados](/casos-de-exito/paginas-web-para-abogados) que hicimos en Salta, Bogotá y Cali.
@@ -67,7 +67,7 @@ Una página por área de práctica, el perfil de los abogados con matrícula y f
 
 ### ¿Cuánto cuesta una página web para un estudio jurídico?
 
-En Websy, desde USD 800 para un sitio institucional, listo en 2 a 3 semanas.
+En Websy, desde USD 400 para un sitio institucional, listo en 3 a 7 días.
 
 ### ¿Puedo publicar casos ganados en la web?
 
