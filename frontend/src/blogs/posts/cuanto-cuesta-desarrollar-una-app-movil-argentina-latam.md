@@ -84,15 +84,7 @@ Para la mayoría de las pymes y emprendimientos, lo más eficiente es una [empre
 
 ## Cómo pedir un presupuesto de app y comparar cotizaciones
 
-Los precios entre desarrolladores varían mucho porque cada uno incluye cosas distintas. Para que las cotizaciones sean comparables, envía a todos la misma información y pide que respondan los mismos puntos.
-
-**Qué enviar al pedir el presupuesto:**
-
-1. Qué problema resuelve la app y quién la va a usar (clientes, tu equipo, repartidores).
-2. Las 5 a 10 funciones imprescindibles para la primera versión, separadas de las que pueden esperar.
-3. Si necesitas cobrar dentro de la app y con qué medio de pago.
-4. Si la app tiene que conectarse con algo que ya usas: tu sistema de gestión, tu web, tu CRM, tu facturación.
-5. Si ya tienes diseño, marca o un ejemplo de app parecida a lo que buscas.
+Los precios entre desarrolladores varían mucho porque cada uno incluye cosas distintas. Para que las cotizaciones sean comparables, envía a todos la misma información y pide que respondan los mismos puntos. Las partidas de un presupuesto con su peso, tres ejemplos desglosados (app sencilla, mediana y compleja) y la lista de qué enviar están en [presupuesto para hacer una app: ejemplo desglosado](/blog/presupuesto-para-hacer-una-app-ejemplo-desglosado).
 
 **Qué tiene que responder cada cotización:**
 
@@ -107,26 +99,13 @@ Los precios entre desarrolladores varían mucho porque cada uno incluye cosas di
 
 Si una cotización es mucho más barata que las demás, revisa cuál de estos puntos deja afuera. Tienes más criterios en [cómo elegir una empresa de desarrollo de software](/blog/como-elegir-empresa-de-desarrollo-de-software-sin-ser-estafado).
 
-## Ejemplo de presupuesto de una app, desglosado
-
-Así se ve, partida por partida, el presupuesto orientativo de una app de turnos o pedidos para Android e iOS, con usuarios, panel de administración y notificaciones. Es un ejemplo para que veas dónde va el dinero; el precio real depende de las funciones de tu app.
-
-| Partida | Qué incluye | Precio orientativo (USD) |
-| --- | --- | --- |
-| Diseño de la app | Pantallas en Figma, flujo de uso y prototipo navegable, aprobado antes de programar | 500 |
-| App para Android e iOS | Una sola base de código multiplataforma: registro, reservas o pedidos, perfil y notificaciones | 1.600 |
-| Servidor y base de datos | Usuarios, reservas, pedidos y avisos; la parte que no se ve | 900 |
-| Panel de administración web | Para gestionar turnos, pedidos, contenido y usuarios sin depender del desarrollador | 600 |
-| Pruebas y publicación | Pruebas en teléfonos reales, ficha en las tiendas y revisión de Google y Apple | 400 |
-| **Total del desarrollo** | | **4.000** |
-
 **Costos que van aparte del presupuesto de desarrollo:**
 
 - Cuenta de desarrollador de Apple: USD 99 por año. La de Google: USD 25, por única vez.
 - Servidor: desde unos USD 20 a 60 por mes para una app que empieza, según el uso.
 - Mantenimiento: actualizaciones de Android e iOS, correcciones y mejoras. Lo vemos en [cuánto cuesta mantener una app](/blog/cuanto-cuesta-mantener-una-aplicacion-movil-servidores-y-licencias).
 
-Con este desglose puedes comparar cotizaciones partida por partida: si una no incluye el panel o el servidor, no es más barata, es más incompleta. Para un rango según tu caso, usa la [calculadora](#calculadora).
+Si una cotización no incluye el panel o el servidor, no es más barata, es más incompleta. Para un rango según tu caso, usa la [calculadora](#calculadora).
 
 ## Cuánto tarda desarrollar una app
 
@@ -144,19 +123,19 @@ Una aplicación web (un sistema que se usa desde el navegador, como un panel de 
 
 ### ¿Cuánto cobra un desarrollador de apps?
 
-Depende de qué incluye. Un desarrollador independiente suele cobrar por hora o por proyecto y muchas veces deja afuera el diseño, el servidor y la publicación en las tiendas. Una empresa de desarrollo cotiza el proyecto cerrado: en Websy, desde USD 2.000 una app informativa, de USD 3.000 a 5.000 una de turnos o pedidos y desde USD 5.000 una con pagos o mapas, con el panel y la publicación incluidos.
+Depende de qué incluye. Un desarrollador independiente suele cobrar por hora o por proyecto y muchas veces deja afuera el diseño, el servidor y la publicación en las tiendas. Una empresa de desarrollo cotiza el proyecto cerrado, con el panel y la publicación incluidos. En Websy, las apps van en el plan Empresa, desde USD 5.000.
 
 ### ¿Cómo hago un presupuesto para una aplicación móvil?
 
-Define primero las 5 a 10 funciones imprescindibles de la primera versión, quién va a usar la app y si necesitas cobrar dentro de ella. Con eso puedes usar la [calculadora](#calculadora) para tener un rango y pedir cotizaciones comparables: envía a todos la misma lista y pide que respondan si incluyen panel, servidor y publicación.
+Define primero las 5 a 10 funciones imprescindibles de la primera versión, quién va a usar la app y si necesitas cobrar dentro de ella. Con eso puedes usar la [calculadora](#calculadora) para tener un rango y pedir cotizaciones comparables: envía a todos la misma lista y pide que respondan si incluyen panel, servidor y publicación. Tienes un modelo con las partidas y tres ejemplos en [presupuesto para hacer una app](/blog/presupuesto-para-hacer-una-app-ejemplo-desglosado).
 
 ### ¿Cuál es el precio de una app móvil en Colombia y México?
 
-Con los precios de Websy, una app sencilla parte de unos COP 7.600.000 o MXN 37.000 (USD 2.000), y una con pagos o mapas en tiempo real, de unos COP 19.000.000 o MXN 92.500 (USD 5.000). Si buscas proveedor en Colombia, revisa [cómo elegir una empresa de desarrollo de apps en Colombia](/blog/empresa-de-desarrollo-de-aplicaciones-moviles-en-colombia).
+Como referencia del mercado, una app sencilla parte de unos COP 7.600.000 o MXN 37.000 (USD 2.000), y una con pagos o mapas en tiempo real, de unos COP 19.000.000 o MXN 92.500 (USD 5.000). Si buscas proveedor en Colombia, revisa [cómo elegir una empresa de desarrollo de apps en Colombia](/blog/empresa-de-desarrollo-de-aplicaciones-moviles-en-colombia).
 
 ### ¿Cuánto cuesta crear una app en España, en euros?
 
-Con los precios de Websy, una app sencilla para Android e iOS parte de unos 1.850 € (USD 2.000) y una con pagos o mapas en tiempo real, de unos 4.600 € (USD 5.000). Trabajamos a distancia y el precio queda cerrado por escrito antes de empezar.
+Como referencia, una app sencilla para Android e iOS parte de unos 1.850 € (USD 2.000) y una con pagos o mapas en tiempo real, de unos 4.600 € (USD 5.000). En Websy trabajamos a distancia, desde USD 5.000, y el precio queda cerrado por escrito antes de empezar.
 
 ### ¿Cuánto cuesta una app como Uber o Rappi?
 
@@ -176,4 +155,4 @@ Sí. Se puede integrar Mercado Pago en Argentina y otros países de la región, 
 
 ## Cotiza tu app
 
-En Websy desarrollamos apps para Android e iOS con React Native, con su panel de administración y la publicación en las tiendas incluidos. [Mira el servicio de desarrollo de apps](/servicios/aplicaciones-moviles) o [cuéntanos tu idea](/contacto) y te enviamos una cotización por escrito en el día hábil. También tienes la guía completa de [precios de desarrollo web, apps y software](/blog/precios-desarrollo-web-apps-y-software-latam).
+En Websy desarrollamos apps para Android e iOS con React Native, con su panel de administración y la publicación en las tiendas incluidos, en el plan Empresa desde USD 5.000, pagado en 3 partes (30 %, 30 % y 40 %). [Mira el servicio de desarrollo de apps](/servicios/aplicaciones-moviles) o [cuéntanos tu idea](/contacto) y te enviamos una cotización por escrito en el día hábil. También tienes la guía completa de [precios de desarrollo web, apps y software](/blog/precios-desarrollo-web-apps-y-software-latam).

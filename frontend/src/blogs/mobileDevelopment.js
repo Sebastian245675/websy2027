@@ -22,10 +22,10 @@ export const mobileDevelopmentPosts = [
     seoKeywords: 'cuanto cuesta crear una app, precio desarrollo app movil argentina, costo app ios android, presupuesto aplicacion movil',
     category: 'Apps Móviles',
     date: '2026-06-20',
-    updated: '2026-11-29',
+    updated: '2026-12-12',
     image: null,
     author: 'Agustín Dávila',
-    relatedPosts: [201, 203, 205]
+    relatedPosts: [9028, 207, 201]
   },
   {
     id: 203,
@@ -110,5 +110,19 @@ export const mobileDevelopmentPosts = [
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [201, 205, 602]
+  },
+  {
+    id: 9028,
+    slug: 'presupuesto-para-hacer-una-app-ejemplo-desglosado',
+    title: 'Presupuesto para hacer una app: partidas, 3 ejemplos desglosados y cómo pedirlo',
+    seoTitle: 'Presupuesto para hacer una app: ejemplo desglosado 2026',
+    seoDescription: 'Qué partidas lleva el presupuesto de una app, 3 ejemplos con montos (desde USD 3.200), qué enviar para pedirlo y cómo comparar dos cotizaciones.',
+    seoKeywords: 'presupuesto para hacer una app, presupuesto desarrollo app, presupuesto aplicacion movil, presupuesto crear app, ejemplo presupuesto app',
+    category: 'Apps Móviles',
+    date: '2026-12-12',
+    updated: '2026-12-12',
+    image: null,
+    author: 'Sebastian Aguirre',
+    relatedPosts: [202, 207, 1101]
   }
 ];

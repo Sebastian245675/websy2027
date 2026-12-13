@@ -28,6 +28,7 @@ export const clusters = [
       { slug: 'mejor-hosting-para-paginas-web-en-argentina-colombia-mexico', kw: 'mejor hosting para páginas web', intent: 'comercial', country: 'LATAM', service: '/servicios/desarrollo-web' },
       { slug: 'cuanto-cuesta-una-landing-page-precio-2026', kw: 'cuánto cuesta una landing page', intent: 'comercial', country: 'LATAM' },
       { slug: 'freelancer-o-agencia-para-hacer-una-pagina-web-cual-conviene', kw: 'freelancer o agencia para hacer una página web', intent: 'comercial', country: 'LATAM' },
+      { slug: 'presupuesto-para-hacer-una-app-ejemplo-desglosado', kw: 'presupuesto para hacer una app', intent: 'comercial', country: 'LATAM', service: '/servicios/aplicaciones-moviles' },
     ],
   },
   {
@@ -174,6 +175,8 @@ export const clusters = [
       { slug: 'cro-conversion-rate-optimization-guia-testing-ab', kw: 'qué es CRO', intent: 'info', country: 'LATAM' },
       { slug: 'metricas-web-que-medir-google-analytics-kpis-sitio-web', kw: 'métricas de un sitio web', intent: 'info', country: 'LATAM' },
       { slug: 'mejores-herramientas-gratis-emprendedores-productividad', kw: 'herramientas gratis para emprendedores', intent: 'info', country: 'LATAM' },
+      { slug: 'cuanto-cuesta-el-seo-precio-servicio-seo-mensual', kw: 'cuánto cuesta el SEO', intent: 'comercial', country: 'LATAM' },
+      { slug: 'estructura-de-una-landing-page-secciones-y-ejemplo', kw: 'estructura de una landing page', intent: 'info', country: 'LATAM', service: '/servicios/desarrollo-web' },
     ],
   },
   {
@@ -197,6 +200,7 @@ export const clusters = [
       { slug: 'que-es-saas-software-como-servicio-ventajas-para-empresas', kw: 'qué es SaaS', intent: 'info', country: 'LATAM' },
       { slug: 'como-crear-un-saas-desde-cero-guia-tecnica-negocio', kw: 'cómo crear un SaaS', intent: 'info', country: 'LATAM' },
       { slug: 'desarrollo-de-software-saas-multi-tenant-guia-arquitectura', kw: 'arquitectura multi-tenant', intent: 'info', country: 'LATAM' },
+      { slug: 'erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida', kw: 'ERP para pymes', intent: 'comercial', country: 'LATAM' },
     ],
   },
   {

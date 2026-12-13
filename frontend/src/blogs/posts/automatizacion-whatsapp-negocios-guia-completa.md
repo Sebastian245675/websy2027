@@ -115,7 +115,7 @@ El asistente con IA tiene que responder solo con la información de tu negocio: 
 
 - **App WhatsApp Business**: gratis.
 - **API oficial**: Meta cobra por mensaje de plantilla entregado (marketing, utilidad o autenticación), con precios que varían según el país del cliente. Las respuestas que envías dentro de las 24 horas desde el último mensaje del cliente (la ventana de servicio) no tienen ese cargo. Revisa la tabla vigente en la documentación de Meta, porque cambia.
-- **Plataforma o desarrollo**: el chatbot o asistente, el CRM y la integración. En Websy las automatizaciones con IA arrancan en USD 200 por mes.
+- **Plataforma o desarrollo**: el chatbot o asistente, el CRM y la integración. En Websy, el asistente de WhatsApp con IA va en el plan Empresa, desde USD 5.000, con la web a medida y el registro de cada consulta incluidos.
 - **Modelo de IA**: si usas IA, se paga por uso según la cantidad de mensajes procesados.
 
 ## Reglas para no perder tu número
@@ -129,6 +129,18 @@ El asistente con IA tiene que responder solo con la información de tu negocio: 
 ## Cómo medir los resultados
 
 Antes de automatizar, anota cuánto tardas en responder, cuántas consultas recibes por día y cuántas terminan en venta. Después compara: tiempo de primera respuesta, porcentaje de consultas resueltas sin una persona, conversión y horas que tu equipo dejó de dedicar a responder lo mismo.
+
+## Un caso real: 40 consultas calificadas por mes
+
+[STL Gold Landscaping](/casos-de-exito/web-y-automatizacion-paisajismo-estados-unidos-stl-gold), una empresa de paisajismo de St. Louis, en Estados Unidos, tenía el problema típico: las consultas llegaban mientras el equipo estaba trabajando en los jardines y se respondían tarde. Le hicimos un sitio de servicios con una automatización que responde y califica cada consulta en el momento, y el contacto por WhatsApp.
+
+| Resultado | Por mes |
+| --- | --- |
+| Consultas calificadas | Unas 40 |
+| Clientes cerrados | 5 |
+| Facturación neta sumada | Más de USD 5.000 |
+
+La clave no fue el chatbot en sí, sino lo que hace antes de que una persona intervenga: responder en el momento, hacer las preguntas que separan a un cliente real de un curioso y dejar la consulta registrada para el seguimiento.
 
 ## Preguntas frecuentes
 
@@ -147,6 +159,10 @@ Sí, si usas herramientas no oficiales que automatizan la app o si envías mensa
 ### ¿Cuánto cobra WhatsApp por usar la API?
 
 Meta cobra por cada mensaje de plantilla entregado, con precios según la categoría (marketing, utilidad, autenticación) y el país del destinatario. Las respuestas dentro de la ventana de 24 horas no tienen ese cargo.
+
+### ¿Cuánto cuesta automatizar WhatsApp en una empresa?
+
+La app WhatsApp Business es gratis. Con la API oficial pagas los mensajes de plantilla a Meta, la plataforma o el desarrollo del asistente y, si usa IA, el consumo del modelo. En Websy, el asistente con IA va en el plan Empresa, desde USD 5.000.
 
 ### ¿Puedo seguir usando mi número actual?
 

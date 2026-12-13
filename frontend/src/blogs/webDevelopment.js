@@ -101,15 +101,15 @@ export const webDevelopmentPosts = [
     id: 9016,
     slug: 'cuanto-cuesta-una-landing-page-precio-2026',
     title: '¿Cuánto cuesta una landing page en 2026? Precio, qué incluye y cuándo conviene',
-    seoTitle: 'Cuánto cuesta una landing page en 2026: precio real',
-    seoDescription: 'Una landing page profesional cuesta desde USD 800 (COP 3.000.000 o MXN 15.000) y está lista en 5 a 7 días. Qué incluye y qué revisar antes.',
+    seoTitle: 'Cuánto cuesta una landing page en 2026: precios reales',
+    seoDescription: 'Una landing page cuesta entre USD 300 y 2.000 según quién la haga. Con Websy, USD 400 y lista en 3 días. Qué incluye y qué revisar antes.',
     seoKeywords: 'cuanto cuesta una landing page, precio landing page, landing page precio 2026, cuanto cobrar por una landing page',
     category: 'Desarrollo Web',
     date: '2026-11-07',
-    updated: '2026-11-07',
+    updated: '2026-12-12',
     image: null,
     author: 'Agustín Dávila',
-    relatedPosts: [905, 9010, 9011]
+    relatedPosts: [9031, 905, 9010]
   },
   {
     id: 9017,

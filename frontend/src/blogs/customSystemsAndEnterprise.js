@@ -96,5 +96,19 @@ export const customSystemsAndEnterprisePosts = [
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [501, 502, 602]
+  },
+  {
+    id: 9030,
+    slug: 'erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida',
+    title: 'ERP para pymes: opciones por país, cómo se cobra y cuándo conviene uno a medida',
+    seoTitle: 'ERP para pymes en 2026: opciones, precios y cuál elegir',
+    seoDescription: 'ERP para pymes en Argentina, Colombia y México: opciones, cómo se cobra cada modelo, cuándo conviene uno a medida y 3 casos reales.',
+    seoKeywords: 'erp para pymes, erp para medianas empresas, mejor erp para pymes, sistema erp pymes precio, erp a medida, odoo para pymes',
+    category: 'Sistemas & ERP',
+    date: '2026-12-12',
+    updated: '2026-12-12',
+    image: null,
+    author: 'Sebastian Aguirre',
+    relatedPosts: [501, 1012, 504]
   }
 ];

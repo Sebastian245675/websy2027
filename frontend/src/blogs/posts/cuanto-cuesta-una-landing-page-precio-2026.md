@@ -1,18 +1,28 @@
-**Una landing page profesional cuesta en 2026 desde USD 800 con Websy (unos COP 3.000.000, MXN 15.000 o $1.170.000 argentinos) y suele estar lista en 5 a 7 días hábiles.** El precio incluye el diseño, los textos de venta organizados en secciones, el botón de WhatsApp y el formulario, la medición de conversiones y la base técnica de SEO. Las landings mucho más baratas suelen ser plantillas sin medición ni textos pensados para vender.
+**Una landing page profesional cuesta en 2026 entre USD 300 y 2.000 según quién la haga y qué incluya; con Websy, desde USD 400 (plan Primer paso), lista en 3 días.** Una plantilla armada por un freelance puede costar menos de USD 300, pero rara vez incluye textos de venta ni medición. El precio de Websy incluye el diseño, los textos de venta organizados en secciones, el botón de WhatsApp y el formulario, la medición de conversiones y la base técnica de SEO. Las landings mucho más baratas suelen ser plantillas sin medición ni textos pensados para vender.
 
-En esta guía te explicamos qué estás pagando, qué mueve el precio, cuándo conviene una landing y cuándo un sitio completo, y qué revisar antes de contratar.
+En esta guía te explicamos cuánto cobra cada tipo de proveedor, qué estás pagando, qué mueve el precio, cuándo conviene una landing y cuándo un sitio completo, y qué revisar antes de contratar.
 
 ## Precio de una landing page en 2026
 
-| Concepto | Precio de referencia (Websy) |
-| --- | --- |
-| Landing page profesional | Desde USD 800 |
-| En pesos colombianos (aprox.) | Desde COP 3.000.000 |
-| En pesos mexicanos (aprox.) | Desde MXN 15.000 |
-| En pesos argentinos (aprox., dólar oficial de octubre de 2026) | Desde $1.170.000 |
-| Plazo habitual | 5 a 7 días hábiles |
+Rangos orientativos del mercado latinoamericano:
 
-El precio final depende del alcance y queda por escrito antes de empezar. Si quieres un rango para tu caso, usa el [cotizador](/cotizador).
+| Quién la hace | Precio de referencia | Qué suele incluir |
+| --- | --- | --- |
+| Tú mismo con un constructor (Wix, Carrd, etc.) | USD 10 a 40 por mes | Plantilla; textos, medición y velocidad corren por tu cuenta |
+| Freelance con plantilla | USD 100 a 300 | Diseño adaptado de una plantilla, pocos ajustes |
+| Freelance o estudio con diseño propio | USD 300 a 800 | Diseño a medida, WhatsApp, formulario |
+| Agencia con textos y medición | USD 500 a 2.000 o más | Textos de venta, conversiones conectadas a Google Ads o Meta, pruebas |
+
+Y el precio con Websy:
+
+| Concepto | Precio (Websy) |
+| --- | --- |
+| Landing page profesional (plan Primer paso) | USD 400 |
+| Plazo | 3 días |
+| Forma de pago | 30 % para arrancar, 30 % a mitad y 40 % antes de publicar |
+| En Argentina | En pesos, al tipo de cambio del Banco Nación del día |
+
+El precio queda por escrito antes de empezar. Si la landing necesita tienda, pagos o más de 5 secciones, pasa al plan Emprendedor, de USD 850. Los detalles están en [planes y precios](/planes).
 
 ## Qué incluye una landing profesional
 
@@ -41,7 +51,7 @@ El precio final depende del alcance y queda por escrito antes de empezar. Si qui
 | Aparecer en Google por varios servicios | Sitio web con una página por servicio |
 | Mostrar la empresa, el equipo y varios casos | Sitio web |
 
-Muchas empresas empiezan con una landing para una campaña y después suman el sitio completo. Si todavía no sabes qué es exactamente una landing, lo explicamos en [qué es una landing page y cómo crear una que convierta](/blog/landing-page-que-es-y-como-crear-una-que-convierta-clientes).
+Muchas empresas empiezan con una landing para una campaña y después suman el sitio completo. Si todavía no sabes qué es exactamente una landing, lo explicamos en [qué es una landing page y cómo crear una que convierta](/blog/landing-page-que-es-y-como-crear-una-que-convierta-clientes); y qué secciones lleva, con ejemplos, en [estructura de una landing page](/blog/estructura-de-una-landing-page-secciones-y-ejemplo).
 
 ## Ejemplos
 
@@ -60,11 +70,11 @@ Muchas empresas empiezan con una landing para una campaña y después suman el s
 
 ### ¿Cuánto cuesta una landing page?
 
-Con Websy, una landing page profesional cuesta desde USD 800 (unos COP 3.000.000, MXN 15.000 o $1.170.000 argentinos), con diseño propio, WhatsApp, formulario, medición de conversiones y base de SEO. El precio final depende del alcance y queda por escrito antes de empezar.
+En el mercado, entre USD 300 y 2.000 según quién la haga y qué incluya. Con Websy, USD 400 en el plan Primer paso, con diseño propio, WhatsApp, medición de conversiones y base de SEO, lista en 3 días.
 
 ### ¿Cuánto tarda en estar lista una landing page?
 
-Entre 5 y 7 días hábiles desde que tenemos los textos y las imágenes. Si hay que escribir los textos, se suman unos días.
+Con Websy, 3 días desde que nos mandas el formulario con toda la información. Si no la entregamos en ese plazo, te devolvemos el anticipo.
 
 ### ¿Una landing page sirve para aparecer en Google?
 
@@ -73,6 +83,10 @@ Puede aparecer para la búsqueda de su producto o servicio, pero una sola págin
 ### ¿Puedo usar la landing con Google Ads y Meta?
 
 Sí. Es su uso principal. Se configuran las conversiones para que las plataformas sepan qué anuncios traen contactos y optimicen el presupuesto.
+
+### ¿Por qué hay landings de USD 100 y otras de USD 2.000?
+
+Por lo que incluyen: una plantilla con tus datos cuesta poco; una landing con textos de venta escritos para tu cliente, medición de conversiones y velocidad cuesta más, y es la que suele recuperar la inversión con los anuncios.
 
 ### ¿Puedo cambiar los textos yo mismo?
 

@@ -1,6 +1,6 @@
 **Para vender por Instagram necesitas una cuenta profesional con la bio clara y un enlace de contacto o compra, contenido que muestre el producto en uso (Reels, carruseles, historias), un catálogo conectado si vendes productos, respuestas rápidas por mensajes directos y un camino simple para pagar: tu tienda online, un link de pago o WhatsApp.** Instagram genera interés y confianza; la venta se cierra mejor en un lugar donde el cliente puede ver precio, stock y pagar sin fricción.
 
-En esta guía verás cómo configurar la cuenta para vender, qué contenido funciona, cómo usar el catálogo y las etiquetas de productos, cómo llevar a la compra, cuándo invertir en anuncios y qué métricas mirar.
+En esta guía verás cómo configurar la cuenta para vender, qué contenido funciona, cómo usar el catálogo y las etiquetas de productos, cómo llevar a la compra (con o sin página web), cuándo invertir en anuncios y qué métricas mirar.
 
 ## Configurar la cuenta para vender
 
@@ -36,6 +36,22 @@ Si vendes productos físicos, puedes conectar un catálogo (desde Meta Commerce 
 | WhatsApp | Productos que requieren asesoramiento | Conversación cercana | No escala sin automatización |
 
 Lo ideal es combinarlos: Instagram genera la consulta, la tienda permite comprar sin esperar y WhatsApp resuelve dudas. Ver [cómo crear una tienda online](/blog/como-crear-una-tienda-online-desde-cero-paso-a-paso) y [cómo automatizar WhatsApp Business](/blog/automatizacion-whatsapp-negocios-guia-completa).
+
+## Vender por Instagram sin página web: hasta dónde alcanza
+
+Para empezar, no necesitas una web: con la cuenta profesional, el catálogo, WhatsApp y un link de pago (Mercado Pago u otro) ya puedes vender. Es la forma más rápida de validar si tu producto se vende.
+
+Estas son las señales de que llegó el momento de sumar una página web o una tienda online:
+
+| Señal | Por qué importa |
+| --- | --- |
+| Respondes la misma pregunta de precio y stock muchas veces por día | Una tienda muestra precio y stock y cobra sola, aunque sean las 23 h |
+| Tienes más de 20 o 30 productos | Ordenarlos y actualizarlos en Instagram se vuelve inmanejable |
+| Tus ventas dependen de cuánto alcance te da el algoritmo esa semana | Una web aparece en Google y recibe visitas que no dependen de Instagram |
+| Quieres hacer anuncios y medir cuánto cuesta cada venta | Con una tienda, el píxel de Meta mide compras reales, no solo mensajes |
+| Te da miedo perder la cuenta | Si Instagram la suspende, tus clientes y tu catálogo siguen en tu web |
+
+Instagram sigue siendo la vidriera: la web no lo reemplaza, cierra las ventas que hoy se pierden en los mensajes.
 
 ## Responder mensajes directos a tiempo
 
@@ -90,7 +106,11 @@ Con una cuenta profesional bien configurada, contenido que muestre el producto e
 
 ### ¿Necesito una tienda online para vender por Instagram?
 
-No es obligatorio, pero ayuda mucho: el cliente ve precio y stock y compra sin esperar respuesta. Con pocos productos, un link de pago puede alcanzar.
+No es obligatorio: para empezar alcanzan el catálogo, WhatsApp y un link de pago. La tienda conviene cuando tienes muchos productos o respondes todo el día las mismas preguntas, porque el cliente ve precio y stock y compra sin esperar respuesta.
+
+### ¿Se puede vender por Instagram sin página web?
+
+Sí. Con una cuenta profesional, el catálogo, WhatsApp y un link de pago puedes vender desde el primer día. La web se vuelve necesaria cuando el volumen crece o quieres recibir clientes desde Google.
 
 ### ¿Cuántas veces por semana publicar?
 
@@ -110,4 +130,4 @@ Responde siempre con el precio y un siguiente paso ("¿Te paso el link para comp
 
 ## Conecta Instagram con tu tienda
 
-En Websy desarrollamos tiendas online conectadas a Instagram, WhatsApp y Mercado Pago. Mira la [guía de e-commerce](/blog/guia-ecommerce-como-vender-por-internet-en-latam), el servicio de [tiendas online](/servicios/ecommerce) o [escríbenos](/contacto).
+En Websy desarrollamos tiendas online conectadas a Instagram, WhatsApp y Mercado Pago: el plan Emprendedor, de USD 850, incluye la tienda con carrito, Mercado Pago y SEO, lista en 7 días. Mira la [guía de e-commerce](/blog/guia-ecommerce-como-vender-por-internet-en-latam), el servicio de [tiendas online](/servicios/ecommerce) o [escríbenos](/contacto).

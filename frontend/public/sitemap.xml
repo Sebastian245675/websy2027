@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.websysrl.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/planes</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/casos-de-exito</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,37 +44,37 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/servicios/desarrollo-web</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/servicios/ecommerce</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/servicios/aplicaciones-moviles</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/servicios/automatizaciones-ia</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/servicios/seo-marketing</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/servicios/sistemas-gestion</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -212,15 +212,39 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/autores/agustin-davila</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/autores/sebastian-aguirre</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.websysrl.com/blog/erp-para-pymes-opciones-precios-y-cuando-conviene-a-medida</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.websysrl.com/blog/presupuesto-para-hacer-una-app-ejemplo-desglosado</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.websysrl.com/blog/cuanto-cuesta-el-seo-precio-servicio-seo-mensual</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.websysrl.com/blog/estructura-de-una-landing-page-secciones-y-ejemplo</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.websysrl.com/blog/cuanto-cuesta-una-pagina-web-en-colombia-2026</loc>
@@ -260,7 +284,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/blog/cuanto-cuesta-una-landing-page-precio-2026</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -560,7 +584,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/blog/landing-page-que-es-y-como-crear-una-que-convierta-clientes</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -770,7 +794,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/blog/como-vender-por-instagram-tienda-online-estrategia</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1040,7 +1064,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/blog/automatizacion-whatsapp-negocios-guia-completa</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1094,7 +1118,7 @@
   </url>
   <url>
     <loc>https://www.websysrl.com/blog/cuanto-cuesta-desarrollar-una-app-movil-argentina-latam</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -45,15 +45,15 @@ export const seoAndMarketingPosts = [
     id: 905,
     slug: 'landing-page-que-es-y-como-crear-una-que-convierta-clientes',
     title: 'Qué es una landing page y cómo crear una que convierta',
-    seoTitle: 'Landing page: qué es, estructura y ejemplo que convierte',
-    seoDescription: 'Qué es una landing page, su estructura en 9 partes con un ejemplo real, cómo escribir cada sección, qué medir y cuánto cuesta.',
+    seoTitle: 'Qué es una landing page y cómo crear una que convierta',
+    seoDescription: 'Qué es una landing page (página de aterrizaje), en qué se diferencia de un sitio web, cómo escribirla, qué medir y los errores que hacen que no venda.',
     seoKeywords: 'que es una landing page, como crear landing page, landing page para ventas, pagina de aterrizaje, diseño landing page profesional',
     category: 'SEO & Marketing',
     date: '2026-07-30',
-    updated: '2026-11-14',
+    updated: '2026-12-12',
     image: null,
     author: 'Sebastian Aguirre',
-    relatedPosts: [706, 704, 1]
+    relatedPosts: [9031, 9016, 706]
   },
   {
     id: 906,
@@ -124,5 +124,33 @@ export const seoAndMarketingPosts = [
     image: null,
     author: 'Sebastian Aguirre',
     relatedPosts: [601, 605, 104]
+  },
+  {
+    id: 9029,
+    slug: 'cuanto-cuesta-el-seo-precio-servicio-seo-mensual',
+    title: '¿Cuánto cuesta el SEO en 2026? Precios de un servicio mensual para pymes',
+    seoTitle: 'Cuánto cuesta el SEO en 2026: precios de un servicio mensual',
+    seoDescription: 'Precios del SEO para pymes: de USD 150 a 1.500 por mes según quién lo haga. Qué incluye un servicio mensual, cuánto tarda y cómo detectar humo.',
+    seoKeywords: 'cuanto cuesta el seo, precio seo mensual, servicio seo mensual, seo para pymes precio, precios seo argentina, cuanto cuesta el seo en colombia',
+    category: 'SEO & Marketing',
+    date: '2026-12-12',
+    updated: '2026-12-12',
+    image: null,
+    author: 'Sebastian Aguirre',
+    relatedPosts: [1201, 901, 1006]
+  },
+  {
+    id: 9031,
+    slug: 'estructura-de-una-landing-page-secciones-y-ejemplo',
+    title: 'Estructura de una landing page: las 9 secciones, la primera pantalla y 3 ejemplos',
+    seoTitle: 'Estructura de una landing page: 9 secciones con ejemplo',
+    seoDescription: 'Las 9 secciones de una landing page en orden, qué va en la primera pantalla, cómo se adapta al celular y 3 ejemplos: servicio, producto y guía.',
+    seoKeywords: 'estructura de una landing page, partes de una landing page, secciones landing page, ejemplo de landing page, estructura landing page producto',
+    category: 'SEO & Marketing',
+    date: '2026-12-12',
+    updated: '2026-12-12',
+    image: null,
+    author: 'Sebastian Aguirre',
+    relatedPosts: [905, 9016, 706]
   }
 ];
