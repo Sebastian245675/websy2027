@@ -5,7 +5,7 @@ import { StaticHtml } from './StaticHtml';
 import { RedesignNotFound } from './RedesignCases';
 import { HOME, PLANS, HOME_LD, PLANS_LD, SERVICES, ABOUT, CONTACT } from './fragments';
 import { saveLead } from '../lib/api';
-import { trackFormSubmit } from '../lib/tracking';
+import { trackFormSubmit, trackFormError } from '../lib/tracking';
 import './redesign-extra.css';
 
 const SITE_URL = 'https://www.websysrl.com';
@@ -15,7 +15,7 @@ const SITE_URL = 'https://www.websysrl.com';
 export const RedesignHome = () => (
   <>
     <SEOHead
-      title="Diseño y desarrollo de páginas web en Argentina | Websy"
+      title="Websy | Páginas web y automatizaciones en Argentina"
       description="Páginas web, tiendas online y sistemas para negocios de toda Argentina, desde Salta. Listas en 3 a 7 días, con precio fijo. También en Colombia, México, Perú y EE. UU."
       url={`${SITE_URL}/`}
       jsonLd={HOME_LD}
@@ -90,6 +90,7 @@ const ContactForm = () => {
       setState('ok');
       setForm({ name: '', phone: '', need: '', message: '' });
     } catch (err) {
+      trackFormError('contacto');
       setState('error');
     }
   };
