@@ -14,7 +14,7 @@
   <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- Title Tag - Critical for SEO -->
-  <title>Diseño y desarrollo de páginas web en Argentina | Websy</title>
+  <title>Websy | Páginas web y automatizaciones en Argentina</title>
 
   <!-- Enhanced SEO Meta Tags -->
   <meta name="description"
@@ -376,6 +376,15 @@
       const trackingId = '%REACT_APP_GA_TRACKING_ID%';
       // En el prerender no: react-snap guardaba el <script> de gtag en el HTML y cada visita lo cargaba dos veces
       if (/ReactSnap/.test(navigator.userAgent)) return;
+      // Tráfico interno: quien entra a /panel (Agustín, Seba) queda marcado en ese navegador y sus visitas
+      // al sitio público van con traffic_type=internal (activar el filtro "Internal Traffic" en GA4 > Administrar >
+      // Filtros de datos). El panel en sí no se mide en GA.
+      var websyInterno = false;
+      try {
+        if (location.pathname.indexOf('/panel') === 0) localStorage.setItem('websy_interno', '1');
+        websyInterno = localStorage.getItem('websy_interno') === '1';
+      } catch (e) {}
+      if (location.pathname.indexOf('/panel') === 0) return;
       if (trackingId && trackingId !== 'undefined' && trackingId !== 'G-XXXXXXXXXX') {
         const script = document.createElement('script');
         script.async = true;
@@ -385,6 +394,7 @@
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () { dataLayer.push(arguments); };
         window.gtag('js', new Date());
+        if (websyInterno) window.gtag('set', { traffic_type: 'internal' });
         window.gtag('config', trackingId, {
           page_path: window.location.pathname,
         });

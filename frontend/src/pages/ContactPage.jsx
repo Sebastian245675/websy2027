@@ -6,7 +6,7 @@ import { SEOHead } from '../components/SEOHead';
 // Use lazy Firebase loader - only loads Firebase when form is submitted
 import { saveLead } from '../lib/api';
 import { AuditForm } from '../components/AuditForm';
-import { trackFormSubmit } from '../lib/tracking';
+import { trackFormSubmit, trackFormError } from '../lib/tracking';
 import { BUDGET_RANGES, COUNTRIES, PROJECT_NEEDS, whatsappUrl } from '../siteConfig';
 
 const CONTACT_COPY = {
@@ -138,6 +138,7 @@ export const ContactPage = () => {
       setFormData((prev) => ({ ...prev, name: '', phone: '', projectType: '', budget: '', message: '' }));
     } catch (err) {
       console.error('Error saving cotizacion:', err);
+      trackFormError('contacto');
       alert(copy.error);
     } finally {
       setIsSubmitting(false);

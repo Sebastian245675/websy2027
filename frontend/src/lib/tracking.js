@@ -11,7 +11,11 @@ import { whatsappUrl, contactForCountry, countryCodeForPath, CONTACT } from '../
 import { logWhatsAppClick } from './api';
 import { detectCountry } from './geo';
 
+// El panel interno (/panel) no suma eventos: ensuciaba los clics a WhatsApp y formularios del sitio público
+const isInternalPage = () => window.location.pathname.indexOf('/panel') === 0;
+
 const gaEvent = (name, params) => {
+  if (isInternalPage()) return;
   if (window.gtag) window.gtag('event', name, params);
 };
 
@@ -39,6 +43,11 @@ export const trackFormSubmit = (form) => {
   gaEvent(isAudit ? 'envio_formulario_auditoria' : 'envio_formulario_contacto', { form_name: form });
   metaTrack('Lead', { content_name: form });
   tiktokTrack('SubmitForm', { content_name: form });
+};
+
+// Formulario que falló al enviarse: Clarity ve clics en "Enviar" que GA no registra como envío; así se ve si fallan
+export const trackFormError = (form) => {
+  gaEvent('error_formulario', { form_name: form });
 };
 
 // Page views en navegación SPA (la primera la envía el snippet de cada píxel en index.html)

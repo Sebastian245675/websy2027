@@ -71,7 +71,7 @@ export const HomePage = () => {
   return (
     <>
       <SEOHead
-        title={isEnglish ? 'Web Development, E-commerce and Apps | Websy' : 'Desarrollo Web, E-commerce y Apps en Salta, Argentina | Websy'}
+        title={isEnglish ? 'Web Development, E-commerce and Apps | Websy' : 'Websy | Páginas web y automatizaciones en Argentina'}
         description={isEnglish
           ? 'Web development agency creating websites, online stores, apps, business systems and AI automations. Reply within one business day.'
           : 'Agencia de desarrollo web en Salta: páginas web desde USD 800, tiendas online, apps, sistemas y automatización con IA. Respuesta en el día hábil.'}

@@ -13,6 +13,11 @@ export const useAnalytics = () => {
       isFirstLoad.current = false;
       return;
     }
+    // El panel interno no se mide (ver index.html: marca el navegador como tráfico interno)
+    if (location.pathname.indexOf('/panel') === 0) {
+      try { localStorage.setItem('websy_interno', '1'); } catch (e) {}
+      return;
+    }
     trackPageView();
     if (window.gtag) {
       window.gtag('config', process.env.REACT_APP_GA_TRACKING_ID, {
