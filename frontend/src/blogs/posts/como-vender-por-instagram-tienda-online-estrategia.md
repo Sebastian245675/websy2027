@@ -53,9 +53,17 @@ Estas son las señales de que llegó el momento de sumar una página web o una t
 
 Instagram sigue siendo la vidriera: la web no lo reemplaza, cierra las ventas que hoy se pierden en los mensajes.
 
+La pregunta que más nos hacen es "ya tengo Instagram, ¿para qué quiero una web?". La respondemos en este video:
+
+[[video:instagram:Dg7m_eEKt4C|Ya tengo Instagram, ¿para qué quiero una web?]]
+
 ## Responder mensajes directos a tiempo
 
 Muchas ventas se pierden en los mensajes sin responder. Usa respuestas guardadas para las preguntas frecuentes, configura respuestas automáticas para el primer contacto y define horarios de atención. Para volumen alto, se pueden conectar los mensajes de Instagram a la misma bandeja que WhatsApp.
+
+Pensalo así: son las 11 de la noche, alguien quiere saber el precio y vos estás durmiendo. Si no le contesta nadie, compra en otro lado.
+
+[[video:tiktok:7694734427263405320|Si solo vendés por Instagram, esto te va a doler]]
 
 ## Calendario semanal de contenido
 

@@ -121,6 +121,12 @@ Una landing o un sitio de hasta 5 secciones, en 3 días; un sitio de hasta 15 se
 
 El hosting está incluido en los planes. El dominio se registra a tu nombre (por ejemplo en NIC Argentina para .com.ar) y te asesoramos para hacerlo.
 
+## Cómo trabajamos en Websy, en un minuto
+
+Precio fijo en dólares, pago en 3 partes y la web lista en 3 a 7 días. Si no la entregamos a tiempo, te devolvemos el anticipo. Lo contamos en este video y los precios de cada plan están en [planes](/planes).
+
+[[video:instagram:Dg50D9eKti8|Qué es Websy y cómo trabajamos]]
+
 ## Pedí tu presupuesto
 
 Somos de Salta y trabajamos con empresas de todo el país. Mirá el servicio de [desarrollo web](/servicios/desarrollo-web), nuestros [casos de éxito](/casos-de-exito) o [pedí tu presupuesto](/contacto) y te respondemos en el día hábil.

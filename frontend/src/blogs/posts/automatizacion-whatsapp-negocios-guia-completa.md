@@ -111,6 +111,10 @@ Para tiendas online: aviso de pago confirmado, pedido despachado y número de se
 
 El asistente con IA tiene que responder solo con la información de tu negocio: catálogo, precios, políticas. Para eso se usa una técnica llamada RAG, que explicamos en [qué es RAG](/blog/que-es-rag-retrieval-augmented-generation-ia-empresas). Y siempre debe poder derivar a una persona. Comparamos opciones en [chatbot para WhatsApp](/blog/chatbot-whatsapp-business-automatizar-respuestas-clientes).
 
+En este video resumimos las 3 maneras de poner un bot en tu WhatsApp y cuál te puede hacer perder el número:
+
+[[video:instagram:Dg_IRGEKoFp|3 maneras de poner un bot en tu WhatsApp]]
+
 ## Cuánto cuesta automatizar WhatsApp
 
 - **App WhatsApp Business**: gratis.
