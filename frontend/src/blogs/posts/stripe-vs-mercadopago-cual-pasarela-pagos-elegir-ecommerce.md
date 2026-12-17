@@ -55,6 +55,10 @@ Más allá de la comisión, compara:
 - **Rechazos**: una pasarela con mejor aprobación de tarjetas locales vende más.
 - **Cuotas visibles en el producto**: "6 cuotas sin interés de X" vende más que el precio total.
 
+Si hoy cobrás solo por transferencia y te mandan el comprobante por WhatsApp, este video explica por qué una plataforma de pagos vende más:
+
+[[video:instagram:Dg8ZkUsKrgH|Transferencia o plataforma de pagos: por qué perdés ventas]]
+
 ## Integración técnica
 
 Las dos ofrecen SDK, checkout prearmado, webhooks para confirmar pagos y entornos de prueba. Lo importante en cualquier integración:

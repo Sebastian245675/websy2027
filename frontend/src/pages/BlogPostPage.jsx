@@ -54,6 +54,51 @@ const FiShare2 = ({ size = 16 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
 );
 
+// Video de Instagram o TikTok dentro de la nota. En el markdown, una línea sola:
+//   [[video:instagram:<id del reel>|Título]]   o   [[video:tiktok:<id del video>|Título]]
+// Muestra una tarjeta liviana y carga el reproductor recién al tocarla: no suma peso ni demora la carga.
+const VIDEO_LINE = /^\[\[video:(instagram|tiktok):([A-Za-z0-9_-]+)(?:\|(.+))?\]\]$/;
+const VIDEO_SOURCES = {
+  instagram: { name: 'Instagram', embed: (id) => `https://www.instagram.com/reel/${id}/embed/`, page: (id) => `https://www.instagram.com/reel/${id}/` },
+  tiktok: { name: 'TikTok', embed: (id) => `https://www.tiktok.com/embed/v2/${id}`, page: (id) => `https://www.tiktok.com/@websyarg1/video/${id}` },
+};
+
+const VideoEmbed = ({ network, id, title }) => {
+  const [open, setOpen] = useState(false);
+  const src = VIDEO_SOURCES[network];
+  return (
+    <figure className="my-8 mx-auto max-w-[340px]">
+      <div className="relative w-full overflow-hidden rounded-xl border border-gray-200 bg-[#182A2C]" style={{ aspectRatio: '9 / 16' }}>
+        {open ? (
+          <iframe
+            src={src.embed(id)}
+            title={title || `Video de Websy en ${src.name}`}
+            className="absolute inset-0 w-full h-full"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowFullScreen
+          />
+        ) : (
+          <button
+            type="button"
+            onClick={() => setOpen(true)}
+            className="absolute inset-0 w-full h-full flex flex-col items-center justify-center gap-4 px-6 text-center text-white"
+            aria-label={`Reproducir: ${title || 'video'}`}
+          >
+            <span className="w-16 h-16 rounded-full bg-[#d9fb06] flex items-center justify-center">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#182A2C" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" /></svg>
+            </span>
+            {title && <span className="text-base font-bold leading-snug">{title}</span>}
+            <span className="text-xs uppercase tracking-[0.15em] text-[#d9fb06]">Ver en {src.name}</span>
+          </button>
+        )}
+      </div>
+      <figcaption className="mt-2 text-xs text-gray-500 text-center">
+        <a href={src.page(id)} target="_blank" rel="noopener noreferrer" className="underline">Abrir en {src.name}</a>
+      </figcaption>
+    </figure>
+  );
+};
+
 // Simple markdown renderer without dependency
 const MarkdownContent = ({ content }) => {
   if (!content) return null;
@@ -192,6 +237,14 @@ const MarkdownContent = ({ content }) => {
           <span dangerouslySetInnerHTML={{ __html: processInline(trimmed.replace('> ', '')) }} />
         </blockquote>
       );
+      return;
+    }
+
+    // Video de Instagram o TikTok
+    const video = trimmed.match(VIDEO_LINE);
+    if (video) {
+      flushList();
+      elements.push(<VideoEmbed key={idx} network={video[1]} id={video[2]} title={video[3]} />);
       return;
     }
 

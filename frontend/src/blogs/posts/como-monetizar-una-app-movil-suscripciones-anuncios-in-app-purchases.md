@@ -120,3 +120,5 @@ Sí, si vendes bienes o servicios físicos. Para contenido digital consumido en 
 ## Diseñamos tu modelo de negocio móvil
 
 En Websy desarrollamos apps con suscripciones, compras y pagos integrados. Mira la [guía de desarrollo de apps](/blog/guia-desarrollo-de-aplicaciones-moviles-para-empresas) o [escríbenos](/contacto).
+
+Si antes de una app necesitás una web o una tienda que cobre online, mirá nuestros [planes con precio fijo](/planes): la tenés lista en 3 a 7 días.
